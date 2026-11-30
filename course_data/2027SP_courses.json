@@ -121,7 +121,7 @@
       "schedule_raw": "T R | 08:00 - 08:50 | T | 14:00 - 15:50",
       "instructor": "I Ul Haq",
       "capacity": "35",
-      "available": "3"
+      "available": "1"
     },
     {
       "course_code": "BIOL 100",
@@ -337,7 +337,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50 | F | 14:00 - 15:50",
       "instructor": "M Yousaf",
       "capacity": "35",
-      "available": "12"
+      "available": "11"
     },
     {
       "course_code": "BIOT 314",
@@ -349,7 +349,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "A Khan",
       "capacity": "35",
-      "available": "14"
+      "available": "13"
     },
     {
       "course_code": "BIOT 408",
@@ -2509,7 +2509,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "Z Kexin",
       "capacity": "20",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "CHIN 101",
@@ -2521,7 +2521,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "Z Kexin",
       "capacity": "20",
-      "available": "0"
+      "available": "2"
     },
     {
       "course_code": "CHIN 101",
@@ -4261,7 +4261,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "T Ahmed",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ECON 100",
@@ -4525,7 +4525,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "R Ahmed",
       "capacity": "35",
-      "available": "29"
+      "available": "28"
     },
     {
       "course_code": "ECON 210",
@@ -7801,7 +7801,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "KORN 102",
@@ -8701,7 +8701,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "F Jabeen",
       "capacity": "35",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "MCOM 415",
@@ -8989,7 +8989,7 @@
       "schedule_raw": "T R | 11:00 - 11:50 | R | 09:00 - 10:50",
       "instructor": "S Shah",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "PHYS 101",
@@ -9181,7 +9181,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "S Zaheer",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "PHYS 504",
@@ -9193,7 +9193,7 @@
       "schedule_raw": "M W | 16:00 - 17:15",
       "instructor": "A Tayyab",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "PHYS 510",
@@ -9205,7 +9205,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "S Shah",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "PHYS 524",
@@ -9217,7 +9217,7 @@
       "schedule_raw": "M W | 17:15 - 18:30",
       "instructor": "Dr  H Shah",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "PHYS 696",
