@@ -169,7 +169,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50 | R | 11:00 - 12:50",
       "instructor": "M Hussain",
       "capacity": "35",
-      "available": "19"
+      "available": "21"
     },
     {
       "course_code": "BIOL 105",
@@ -6325,7 +6325,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "M Shahbaz",
       "capacity": "35",
-      "available": "20"
+      "available": "18"
     },
     {
       "course_code": "ENVR 415",
