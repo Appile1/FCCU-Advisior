@@ -2797,7 +2797,7 @@
       "schedule_raw": "M W | 11:00 - 12:50",
       "instructor": "I Iqbal",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "COMP 301",
@@ -3661,7 +3661,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "F Jamil",
       "capacity": "35",
-      "available": "19"
+      "available": "20"
     },
     {
       "course_code": "CSCS 201",
@@ -3757,7 +3757,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "N Shahid",
       "capacity": "35",
-      "available": "29"
+      "available": "30"
     },
     {
       "course_code": "CSCS 320",
