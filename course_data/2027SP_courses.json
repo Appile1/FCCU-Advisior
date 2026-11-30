@@ -1717,7 +1717,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "Q Zafar",
       "capacity": "35",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "BUSN 490",
@@ -2701,7 +2701,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50 | F | 09:00 - 11:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "2"
     },
     {
       "course_code": "COMP 213",
@@ -6469,7 +6469,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "6"
+      "available": "5"
     },
     {
       "course_code": "FREN 310",
@@ -10585,7 +10585,7 @@
       "schedule_raw": "M W | 14:00 - 15:30",
       "instructor": "B AKRAM",
       "capacity": "30",
-      "available": "24"
+      "available": "23"
     },
     {
       "course_code": "PSYC 635",
@@ -10597,7 +10597,7 @@
       "schedule_raw": "T R | 14:00 - 15:30",
       "instructor": "B M Butt",
       "capacity": "30",
-      "available": "24"
+      "available": "23"
     },
     {
       "course_code": "PSYC 670",
@@ -10621,7 +10621,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "A  Nazim",
       "capacity": "30",
-      "available": "24"
+      "available": "23"
     },
     {
       "course_code": "PSYC 699A",
