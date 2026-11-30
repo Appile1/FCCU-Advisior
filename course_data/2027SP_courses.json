@@ -709,7 +709,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "2"
+      "available": "3"
     },
     {
       "course_code": "BUSN 170",
@@ -2677,7 +2677,7 @@
       "schedule_raw": "T R | 14:00 - 15:15 | W | 08:00 - 10:50",
       "instructor": "I Iqbal",
       "capacity": "35",
-      "available": "16"
+      "available": "17"
     },
     {
       "course_code": "COMP 206",
@@ -5281,7 +5281,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "F Aftab",
       "capacity": "25",
-      "available": "8"
+      "available": "3"
     },
     {
       "course_code": "ENGL 106",
@@ -6397,7 +6397,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "FREN 101",
@@ -6409,7 +6409,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "FREN 101",
@@ -6793,7 +6793,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "K Shafiqu",
       "capacity": "35",
-      "available": "5"
+      "available": "6"
     },
     {
       "course_code": "GEOG 101",
@@ -7129,7 +7129,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "U Ibad",
       "capacity": "35",
-      "available": "31"
+      "available": "30"
     },
     {
       "course_code": "HIST 312",
@@ -9373,7 +9373,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "M Mirza",
       "capacity": "35",
-      "available": "32"
+      "available": "33"
     },
     {
       "course_code": "PLSC 102",
@@ -10729,7 +10729,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "A Amjad",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "SOCL 104",
@@ -10993,7 +10993,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "3"
     },
     {
       "course_code": "STAT 101",
@@ -11449,7 +11449,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "S Ashraf",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "URDU 101",
@@ -11521,7 +11521,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A Virk",
       "capacity": "35",
-      "available": "6"
+      "available": "5"
     },
     {
       "course_code": "URDU 106",
