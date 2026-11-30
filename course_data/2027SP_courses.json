@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 973,
+  "total_courses": 972,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -265,7 +265,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "S Butt",
       "capacity": "35",
-      "available": "3"
+      "available": "4"
     },
     {
       "course_code": "BIOL 415",
@@ -3733,7 +3733,7 @@
       "schedule_raw": "M   F | 14:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "30"
+      "available": "29"
     },
     {
       "course_code": "CSCS 313",
@@ -6913,7 +6913,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "H Mahmood",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "GRMN 101",
@@ -8977,7 +8977,7 @@
       "schedule_raw": "M W | 12:00 - 12:50 | R | 14:00 - 15:50",
       "instructor": "A Rehman",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "PHYS 101",
@@ -9289,7 +9289,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "A Qureshi",
       "capacity": "35",
-      "available": "8"
+      "available": "9"
     },
     {
       "course_code": "PLSC 101",
@@ -10022,18 +10022,6 @@
       "instructor": "A  Ateeq",
       "capacity": "35",
       "available": "20"
-    },
-    {
-      "course_code": "PSYC 300",
-      "section": "B",
-      "unique": "PSYC 300/B",
-      "course_name": "Positive Psychology",
-      "credits": "3.00",
-      "classroom": "",
-      "schedule_raw": "",
-      "instructor": "",
-      "capacity": "35",
-      "available": "31"
     },
     {
       "course_code": "PSYC 301",
