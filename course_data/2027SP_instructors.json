@@ -1951,7 +1951,7 @@
         "section": "A",
         "course_name": "Applied Theology 9: The Mission",
         "schedule": "F | 12:00 - 12:50",
-        "classroom": "XBLOCKX020",
+        "classroom": "XBLOCKX002",
         "unique": "CRST 413/A"
       }
     ],
@@ -1992,12 +1992,21 @@
         "schedule": "T R | 12:30 - 13:45",
         "classroom": "EBLOCKE243",
         "unique": "CRST 471E/A"
+      },
+      {
+        "course_code": "CRST 499",
+        "section": "A",
+        "course_name": "Research Project",
+        "schedule": "MTWRF",
+        "classroom": "XBLOCKX002",
+        "unique": "CRST 499/A"
       }
     ],
     "all_courses": [
       "CRST 152",
       "CRST 381",
-      "CRST 471E"
+      "CRST 471E",
+      "CRST 499"
     ]
   },
   {
@@ -2041,10 +2050,19 @@
         "schedule": "F | 12:00 - 12:50",
         "classroom": "EBLOCKE243",
         "unique": "CRST 213/A"
+      },
+      {
+        "course_code": "CRST 498",
+        "section": "A",
+        "course_name": "Christian Capstone",
+        "schedule": "M W F | 09:00 - 09:50",
+        "classroom": "TBDTBD",
+        "unique": "CRST 498/A"
       }
     ],
     "all_courses": [
-      "CRST 213"
+      "CRST 213",
+      "CRST 498"
     ]
   },
   {

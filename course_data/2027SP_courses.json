@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 974,
+  "total_courses": 976,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -2149,7 +2149,7 @@
       "schedule_raw": "M | 09:00 - 09:50 | F | 09:00 - 09:50 | F | 14:00 - 15:50",
       "instructor": "M Qamar",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "CHEM 150",
@@ -2521,7 +2521,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "Z Kexin",
       "capacity": "20",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "CHIN 101",
@@ -3477,11 +3477,11 @@
       "unique": "CRST 413/A",
       "course_name": "Applied Theology 9: The Mission",
       "credits": "1.00",
-      "classroom": "XBLOCKX020",
+      "classroom": "XBLOCKX002",
       "schedule_raw": "F | 12:00 - 12:50",
       "instructor": "R Wetmore",
-      "capacity": "35",
-      "available": "34"
+      "capacity": "24",
+      "available": "23"
     },
     {
       "course_code": "CRST 425",
@@ -3518,6 +3518,30 @@
       "instructor": "D Ephraim",
       "capacity": "35",
       "available": "32"
+    },
+    {
+      "course_code": "CRST 498",
+      "section": "A",
+      "unique": "CRST 498/A",
+      "course_name": "Christian Capstone",
+      "credits": "3.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "M W F | 09:00 - 09:50",
+      "instructor": "TBD",
+      "capacity": "35",
+      "available": "35"
+    },
+    {
+      "course_code": "CRST 499",
+      "section": "A",
+      "unique": "CRST 499/A",
+      "course_name": "Research Project",
+      "credits": "3.00",
+      "classroom": "XBLOCKX002",
+      "schedule_raw": "MTWRF",
+      "instructor": "D Ephraim",
+      "capacity": "24",
+      "available": "24"
     },
     {
       "course_code": "CRST 535B",
@@ -4285,7 +4309,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ECON 100",
@@ -4525,7 +4549,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "R Ahmed",
       "capacity": "35",
-      "available": "28"
+      "available": "29"
     },
     {
       "course_code": "ECON 210",
@@ -5041,7 +5065,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "S Burhan",
       "capacity": "35",
-      "available": "12"
+      "available": "10"
     },
     {
       "course_code": "EDUC 120",
