@@ -121,7 +121,7 @@
       "schedule_raw": "T R | 08:00 - 08:50 | T | 14:00 - 15:50",
       "instructor": "I Ul Haq",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BIOL 100",
@@ -613,7 +613,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 160",
@@ -2524,10 +2524,10 @@
       "available": "0"
     },
     {
-      "course_code": "CHIN 102",
-      "section": "A",
-      "unique": "CHIN 102/A",
-      "course_name": "Chinese II",
+      "course_code": "CHIN 101",
+      "section": "C",
+      "unique": "CHIN 101/C",
+      "course_name": "Chinese I",
       "credits": "3.00",
       "classroom": "EBLOCKE139",
       "schedule_raw": "M W F | 08:00 - 08:50",
@@ -6277,7 +6277,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "M Shahbaz",
       "capacity": "35",
-      "available": "19"
+      "available": "20"
     },
     {
       "course_code": "ENVR 415",

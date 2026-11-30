@@ -1087,12 +1087,12 @@
     ],
     "current_courses": [
       {
-        "course_code": "CHIN 102",
-        "section": "A",
-        "course_name": "Chinese II",
+        "course_code": "CHIN 101",
+        "section": "C",
+        "course_name": "Chinese I",
         "schedule": "M W F | 08:00 - 08:50",
         "classroom": "EBLOCKE139",
-        "unique": "CHIN 102/A"
+        "unique": "CHIN 101/C"
       }
     ],
     "all_courses": [
