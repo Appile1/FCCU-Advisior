@@ -97,7 +97,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Kamran",
       "capacity": "35",
-      "available": "29"
+      "available": "28"
     },
     {
       "course_code": "BIOL 100",
@@ -4453,7 +4453,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "A  Anwar",
       "capacity": "35",
-      "available": "19"
+      "available": "18"
     },
     {
       "course_code": "ECON 201",
@@ -4477,7 +4477,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "M Ayyubi",
       "capacity": "35",
-      "available": "17"
+      "available": "16"
     },
     {
       "course_code": "ECON 202",
@@ -4513,7 +4513,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "Z  Iqbal",
       "capacity": "35",
-      "available": "11"
+      "available": "10"
     },
     {
       "course_code": "ECON 206",
@@ -11557,7 +11557,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "Q Hayat",
       "capacity": "35",
-      "available": "31"
+      "available": "32"
     },
     {
       "course_code": "URDU 208",
