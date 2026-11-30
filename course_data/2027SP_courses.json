@@ -7705,7 +7705,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "Z Azam",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ISLM 307",
@@ -11521,7 +11521,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "Q Hayat",
       "capacity": "35",
-      "available": "32"
+      "available": "33"
     },
     {
       "course_code": "URDU 208",
