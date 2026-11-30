@@ -7813,7 +7813,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "S K Sook",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "KORN 101",
@@ -7933,7 +7933,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "A  Javed",
       "capacity": "35",
-      "available": "28"
+      "available": "29"
     },
     {
       "course_code": "LING 379",
@@ -9517,7 +9517,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "Q Memon",
       "capacity": "35",
-      "available": "19"
+      "available": "18"
     },
     {
       "course_code": "PLSC 304",
@@ -10873,7 +10873,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "S Athar",
       "capacity": "35",
-      "available": "24"
+      "available": "23"
     },
     {
       "course_code": "SOCL 494",
