@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 972,
+  "total_courses": 974,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -181,7 +181,7 @@
       "schedule_raw": "T R | 11:00 - 12:15 | W | 11:00 - 12:50",
       "instructor": "S Dogar",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BIOL 201",
@@ -613,7 +613,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 160",
@@ -2209,7 +2209,7 @@
       "schedule_raw": "T R | 09:30 - 10:45 | T | 11:00 - 12:50",
       "instructor": "D Ahmed",
       "capacity": "25",
-      "available": "14"
+      "available": "15"
     },
     {
       "course_code": "CHEM 170",
@@ -4441,7 +4441,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "T Ahmed",
       "capacity": "35",
-      "available": "20"
+      "available": "19"
     },
     {
       "course_code": "ECON 202",
@@ -4465,7 +4465,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "Z Manzoor",
       "capacity": "35",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "ECON 203",
@@ -5268,6 +5268,30 @@
       "classroom": "SBLOCKS213",
       "schedule_raw": "W | 16:00 - 19:00",
       "instructor": "M Raza",
+      "capacity": "25",
+      "available": "25"
+    },
+    {
+      "course_code": "ENGL 106",
+      "section": "A",
+      "unique": "ENGL 106/A",
+      "course_name": "Functional English",
+      "credits": "3.00",
+      "classroom": "SBLOCKS007",
+      "schedule_raw": "T R | 08:00 - 09:15",
+      "instructor": "F Aftab",
+      "capacity": "25",
+      "available": "24"
+    },
+    {
+      "course_code": "ENGL 106",
+      "section": "B",
+      "unique": "ENGL 106/B",
+      "course_name": "Functional English",
+      "credits": "3.00",
+      "classroom": "SBLOCKS008",
+      "schedule_raw": "M W F | 08:00 - 08:50",
+      "instructor": "S Hanif",
       "capacity": "25",
       "available": "25"
     },
@@ -7177,7 +7201,7 @@
       "schedule_raw": "T R | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "25",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "HPED 106",
@@ -7309,7 +7333,7 @@
       "schedule_raw": "T | 14:00 - 14:50",
       "instructor": "H Ahmad",
       "capacity": "35",
-      "available": "1"
+      "available": "2"
     },
     {
       "course_code": "ISLM 100B",
@@ -9157,7 +9181,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "S Zaheer",
       "capacity": "25",
-      "available": "25"
+      "available": "23"
     },
     {
       "course_code": "PHYS 504",
@@ -9169,7 +9193,7 @@
       "schedule_raw": "M W | 16:00 - 17:15",
       "instructor": "A Tayyab",
       "capacity": "25",
-      "available": "25"
+      "available": "23"
     },
     {
       "course_code": "PHYS 510",
@@ -9181,7 +9205,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "S Shah",
       "capacity": "25",
-      "available": "25"
+      "available": "23"
     },
     {
       "course_code": "PHYS 524",
@@ -9193,7 +9217,7 @@
       "schedule_raw": "M W | 17:15 - 18:30",
       "instructor": "Dr  H Shah",
       "capacity": "35",
-      "available": "35"
+      "available": "33"
     },
     {
       "course_code": "PHYS 696",

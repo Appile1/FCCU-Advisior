@@ -10257,6 +10257,14 @@
     ],
     "current_courses": [
       {
+        "course_code": "ENGL 106",
+        "section": "B",
+        "course_name": "Functional English",
+        "schedule": "M W F | 08:00 - 08:50",
+        "classroom": "SBLOCKS008",
+        "unique": "ENGL 106/B"
+      },
+      {
         "course_code": "ENGL 175",
         "section": "B",
         "course_name": "Crit. Think.&Reading",
@@ -12451,7 +12459,16 @@
     "departments": [
       "ENGL"
     ],
-    "current_courses": [],
+    "current_courses": [
+      {
+        "course_code": "ENGL 106",
+        "section": "A",
+        "course_name": "Functional English",
+        "schedule": "T R | 08:00 - 09:15",
+        "classroom": "SBLOCKS007",
+        "unique": "ENGL 106/A"
+      }
+    ],
     "all_courses": [
       "ENGL 106"
     ]
