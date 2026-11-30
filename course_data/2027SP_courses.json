@@ -265,7 +265,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "S Butt",
       "capacity": "35",
-      "available": "4"
+      "available": "3"
     },
     {
       "course_code": "BIOL 415",
@@ -301,7 +301,7 @@
       "schedule_raw": "M | 14:00 - 15:50 | W F | 12:00 - 12:50",
       "instructor": "S Ali",
       "capacity": "35",
-      "available": "15"
+      "available": "14"
     },
     {
       "course_code": "BIOT 302",
@@ -3637,7 +3637,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "S Abbasi",
       "capacity": "35",
-      "available": "29"
+      "available": "30"
     },
     {
       "course_code": "CSCS 105",
@@ -3709,7 +3709,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "W Hussain",
       "capacity": "35",
-      "available": "2"
+      "available": "3"
     },
     {
       "course_code": "CSCS 203",
