@@ -181,7 +181,7 @@
       "schedule_raw": "T R | 11:00 - 12:15 | W | 11:00 - 12:50",
       "instructor": "S Dogar",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "BIOL 201",
@@ -529,7 +529,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "5"
+      "available": "4"
     },
     {
       "course_code": "BUSN 121",
@@ -1381,7 +1381,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "F Idrees",
       "capacity": "35",
-      "available": "18"
+      "available": "17"
     },
     {
       "course_code": "BUSN 370",
@@ -1477,7 +1477,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 370",
@@ -5281,7 +5281,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "F Aftab",
       "capacity": "25",
-      "available": "12"
+      "available": "8"
     },
     {
       "course_code": "ENGL 106",
@@ -5293,7 +5293,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "S Hanif",
       "capacity": "25",
-      "available": "14"
+      "available": "13"
     },
     {
       "course_code": "ENGL 108",
@@ -5641,7 +5641,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "A Alphonce",
       "capacity": "25",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "ENGL 108",
@@ -7021,7 +7021,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Hayat",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "HIST 202",
@@ -7033,7 +7033,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "S Sumbal",
       "capacity": "35",
-      "available": "16"
+      "available": "17"
     },
     {
       "course_code": "HIST 204",
@@ -7129,7 +7129,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "U Ibad",
       "capacity": "35",
-      "available": "30"
+      "available": "31"
     },
     {
       "course_code": "HIST 312",
@@ -7285,7 +7285,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50 | M | 15:00 - 16:50",
       "instructor": "Z Nisa",
       "capacity": "35",
-      "available": "24"
+      "available": "25"
     },
     {
       "course_code": "HPED 150",
@@ -8485,7 +8485,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "MCOM 200",
@@ -8905,7 +8905,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "G Irfan",
       "capacity": "35",
-      "available": "6"
+      "available": "7"
     },
     {
       "course_code": "PHIL 221",
@@ -9325,7 +9325,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "M A Imran",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "PLSC 101",
