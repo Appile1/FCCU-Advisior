@@ -205,7 +205,7 @@
       "schedule_raw": "M W | 12:00 - 12:50 | T | 14:00 - 15:50",
       "instructor": "S Dogar",
       "capacity": "35",
-      "available": "24"
+      "available": "25"
     },
     {
       "course_code": "BIOL 203",
@@ -1189,7 +1189,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "S Hussain",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 250",
@@ -2161,7 +2161,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50 | F | 11:00 - 12:50",
       "instructor": "S Azeem",
       "capacity": "35",
-      "available": "12"
+      "available": "13"
     },
     {
       "course_code": "CHEM 150",
@@ -2185,7 +2185,7 @@
       "schedule_raw": "T R | 12:30 - 13:45 | F | 09:00 - 10:50",
       "instructor": "H Abid",
       "capacity": "35",
-      "available": "12"
+      "available": "11"
     },
     {
       "course_code": "CHEM 160",
@@ -2581,7 +2581,7 @@
       "schedule_raw": "T R | 09:30 - 10:45 | T | 14:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "29"
+      "available": "28"
     },
     {
       "course_code": "COMP 111",
@@ -2677,7 +2677,7 @@
       "schedule_raw": "T R | 14:00 - 15:15 | W | 08:00 - 10:50",
       "instructor": "I Iqbal",
       "capacity": "35",
-      "available": "18"
+      "available": "19"
     },
     {
       "course_code": "COMP 206",
@@ -2701,7 +2701,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50 | F | 09:00 - 11:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "3"
+      "available": "2"
     },
     {
       "course_code": "COMP 213",
@@ -2881,7 +2881,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "N Nazar",
       "capacity": "35",
-      "available": "24"
+      "available": "25"
     },
     {
       "course_code": "COMP 311",
@@ -3733,7 +3733,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "W Hussain",
       "capacity": "35",
-      "available": "3"
+      "available": "2"
     },
     {
       "course_code": "CSCS 203",
@@ -4621,7 +4621,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "U Hanif",
       "capacity": "35",
-      "available": "32"
+      "available": "31"
     },
     {
       "course_code": "ECON 304",
@@ -4645,7 +4645,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "Z  Iqbal",
       "capacity": "35",
-      "available": "25"
+      "available": "26"
     },
     {
       "course_code": "ECON 312",
@@ -6445,7 +6445,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "FREN 101",
@@ -6469,7 +6469,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "8"
+      "available": "7"
     },
     {
       "course_code": "FREN 310",
@@ -8221,7 +8221,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "F Jamil",
       "capacity": "35",
-      "available": "29"
+      "available": "28"
     },
     {
       "course_code": "MATH 112",
@@ -9829,7 +9829,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "N Asif",
       "capacity": "35",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "PSYC 140",
@@ -10585,7 +10585,7 @@
       "schedule_raw": "M W | 14:00 - 15:30",
       "instructor": "B AKRAM",
       "capacity": "30",
-      "available": "27"
+      "available": "25"
     },
     {
       "course_code": "PSYC 635",
@@ -10597,7 +10597,7 @@
       "schedule_raw": "T R | 14:00 - 15:30",
       "instructor": "B M Butt",
       "capacity": "30",
-      "available": "27"
+      "available": "25"
     },
     {
       "course_code": "PSYC 670",
@@ -10621,7 +10621,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "A  Nazim",
       "capacity": "30",
-      "available": "27"
+      "available": "25"
     },
     {
       "course_code": "PSYC 699A",
