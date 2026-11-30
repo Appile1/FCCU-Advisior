@@ -2533,7 +2533,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "M Wei",
       "capacity": "20",
-      "available": "19"
+      "available": "20"
     },
     {
       "course_code": "COMP 102",
@@ -2569,7 +2569,7 @@
       "schedule_raw": "T R | 11:00 - 12:15 | W | 14:00 - 16:50",
       "instructor": "F Shaheen",
       "capacity": "25",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "COMP 111",
@@ -2605,7 +2605,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50 | T | 14:00 - 16:50",
       "instructor": "S Qureshi",
       "capacity": "35",
-      "available": "6"
+      "available": "7"
     },
     {
       "course_code": "COMP 113",
@@ -2617,7 +2617,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "A Atique",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "COMP 113",
@@ -3733,7 +3733,7 @@
       "schedule_raw": "M   F | 14:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "29"
+      "available": "30"
     },
     {
       "course_code": "CSCS 313",
@@ -5917,7 +5917,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "F Syeda",
       "capacity": "35",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "ENGL 331",
@@ -8449,7 +8449,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "MCOM 105",
@@ -11077,7 +11077,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "I Naqvi",
       "capacity": "35",
-      "available": "3"
+      "available": "4"
     },
     {
       "course_code": "STAT 115",
