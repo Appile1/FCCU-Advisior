@@ -4110,5 +4110,13 @@
     "section": "A",
     "instructor": "D Ephraim",
     "timestamp": "2026-11-30T09:45:40.765303+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 498 (I): M Q Khan → TBD",
+    "course_code": "BUSN 498",
+    "section": "I",
+    "instructor": "TBD",
+    "timestamp": "2026-11-30T09:50:50.031930+00:00"
   }
 ]

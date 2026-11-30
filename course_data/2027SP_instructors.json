@@ -11098,8 +11098,8 @@
         "course_code": "BUSN 160",
         "section": "N",
         "course_name": "Management Comm",
-        "schedule": "M W F | 11:00 - 11:50",
-        "classroom": "EBLOCKE331",
+        "schedule": "M W F | 09:00 - 09:50",
+        "classroom": "EBLOCKE213",
         "unique": "BUSN 160/N"
       },
       {
@@ -11389,6 +11389,14 @@
         "schedule": "M W F | 12:00 - 12:50",
         "classroom": "EBLOCKE240",
         "unique": "BUSN 498/H"
+      },
+      {
+        "course_code": "BUSN 498",
+        "section": "I",
+        "course_name": "Business Strategy",
+        "schedule": "T R | 08:00 - 09:15",
+        "classroom": "EBLOCKE240",
+        "unique": "BUSN 498/I"
       },
       {
         "course_code": "BUSN 506",
@@ -12232,8 +12240,8 @@
         "course_code": "BUSN 484",
         "section": "C",
         "course_name": "Brand Management",
-        "schedule": "M W F | 09:00 - 09:50",
-        "classroom": "EBLOCKE213",
+        "schedule": "M W F | 11:00 - 11:50",
+        "classroom": "EBLOCKE331",
         "unique": "BUSN 484/C"
       }
     ],
@@ -12282,14 +12290,6 @@
         "schedule": "T R | 09:30 - 10:45",
         "classroom": "EBLOCKE240",
         "unique": "BUSN 498/F"
-      },
-      {
-        "course_code": "BUSN 498",
-        "section": "I",
-        "course_name": "Business Strategy",
-        "schedule": "T R | 08:00 - 09:15",
-        "classroom": "EBLOCKE240",
-        "unique": "BUSN 498/I"
       }
     ],
     "all_courses": [
