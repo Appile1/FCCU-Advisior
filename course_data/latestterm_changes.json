@@ -4070,5 +4070,13 @@
     "section": "C",
     "instructor": "M Wei",
     "timestamp": "2026-11-30T06:15:40.704668+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for ENGL 108 (B): TBD → A Zia",
+    "course_code": "ENGL 108",
+    "section": "B",
+    "instructor": "A Zia",
+    "timestamp": "2026-11-30T07:50:45.625305+00:00"
   }
 ]

@@ -10228,6 +10228,14 @@
     ],
     "current_courses": [
       {
+        "course_code": "ENGL 108",
+        "section": "B",
+        "course_name": "Expository Writing",
+        "schedule": "M W F | 14:00 - 14:50",
+        "classroom": "SBLOCKS416",
+        "unique": "ENGL 108/B"
+      },
+      {
         "course_code": "ENGL 175",
         "section": "A",
         "course_name": "Crit. Think.&Reading",
@@ -10238,6 +10246,7 @@
     ],
     "all_courses": [
       "ENGL 106",
+      "ENGL 108",
       "ENGL 175"
     ]
   },
@@ -10368,14 +10377,6 @@
       "ENGL"
     ],
     "current_courses": [
-      {
-        "course_code": "ENGL 108",
-        "section": "B",
-        "course_name": "Expository Writing",
-        "schedule": "M W F | 14:00 - 14:50",
-        "classroom": "SBLOCKS416",
-        "unique": "ENGL 108/B"
-      },
       {
         "course_code": "ENGL 108",
         "section": "BC",
