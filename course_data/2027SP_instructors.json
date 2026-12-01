@@ -11135,6 +11135,30 @@
         "unique": "BUSN 206/N"
       },
       {
+        "course_code": "BUSN 220",
+        "section": "B",
+        "course_name": "Entrepreneurship",
+        "schedule": "M W | 10:00 - 10:50",
+        "classroom": "EBLOCKE347",
+        "unique": "BUSN 220/B"
+      },
+      {
+        "course_code": "BUSN 220",
+        "section": "C",
+        "course_name": "Entrepreneurship",
+        "schedule": "M W | 11:00 - 11:50",
+        "classroom": "EBLOCKE347",
+        "unique": "BUSN 220/C"
+      },
+      {
+        "course_code": "BUSN 220",
+        "section": "D",
+        "course_name": "Entrepreneurship",
+        "schedule": "M W | 12:00 - 12:50",
+        "classroom": "EBLOCKE347",
+        "unique": "BUSN 220/D"
+      },
+      {
         "course_code": "BUSN 225",
         "section": "A",
         "course_name": "Econ Appl for Busn",
@@ -11460,6 +11484,7 @@
       "BUSN 160",
       "BUSN 170",
       "BUSN 206",
+      "BUSN 220",
       "BUSN 225",
       "BUSN 250",
       "BUSN 305",

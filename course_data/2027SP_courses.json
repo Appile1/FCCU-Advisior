@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 976,
+  "total_courses": 979,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -892,6 +892,42 @@
       "available": "29"
     },
     {
+      "course_code": "BUSN 220",
+      "section": "B",
+      "unique": "BUSN 220/B",
+      "course_name": "Entrepreneurship",
+      "credits": "2.00",
+      "classroom": "EBLOCKE347",
+      "schedule_raw": "M W | 10:00 - 10:50",
+      "instructor": "TBD",
+      "capacity": "35",
+      "available": "35"
+    },
+    {
+      "course_code": "BUSN 220",
+      "section": "C",
+      "unique": "BUSN 220/C",
+      "course_name": "Entrepreneurship",
+      "credits": "2.00",
+      "classroom": "EBLOCKE347",
+      "schedule_raw": "M W | 11:00 - 11:50",
+      "instructor": "TBD",
+      "capacity": "35",
+      "available": "35"
+    },
+    {
+      "course_code": "BUSN 220",
+      "section": "D",
+      "unique": "BUSN 220/D",
+      "course_name": "Entrepreneurship",
+      "credits": "2.00",
+      "classroom": "EBLOCKE347",
+      "schedule_raw": "M W | 12:00 - 12:50",
+      "instructor": "TBD",
+      "capacity": "35",
+      "available": "35"
+    },
+    {
       "course_code": "BUSN 225",
       "section": "A",
       "unique": "BUSN 225/A",
@@ -1741,7 +1777,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "Q Zafar",
       "capacity": "35",
-      "available": "3"
+      "available": "4"
     },
     {
       "course_code": "BUSN 490",
@@ -1789,7 +1825,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "13"
+      "available": "12"
     },
     {
       "course_code": "BUSN 490",
@@ -4789,7 +4825,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "M Ayyubi",
       "capacity": "35",
-      "available": "26"
+      "available": "25"
     },
     {
       "course_code": "ECON 417",
@@ -9361,7 +9397,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "S Awan",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "PLSC 101",
