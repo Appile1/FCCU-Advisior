@@ -12486,6 +12486,14 @@
         "schedule": "T R | 08:00 - 09:15",
         "classroom": "SBLOCKS007",
         "unique": "ENGL 106/A"
+      },
+      {
+        "course_code": "ENGL 106",
+        "section": "C",
+        "course_name": "Functional English",
+        "schedule": "M W F | 08:00 - 08:50",
+        "classroom": "EBLOCKE040",
+        "unique": "ENGL 106/C"
       }
     ],
     "all_courses": [
