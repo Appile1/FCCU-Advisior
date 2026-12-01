@@ -49,7 +49,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "S Kamran",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "ARTS 111",
@@ -6601,7 +6601,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "1"
+      "available": "2"
     },
     {
       "course_code": "FSQM 504",
@@ -9121,7 +9121,7 @@
       "schedule_raw": "T R | 14:00 - 14:50 | W | 14:00 - 15:50",
       "instructor": "S Shabbir",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "PHYS 100",
