@@ -2617,7 +2617,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "A Atique",
       "capacity": "35",
-      "available": "32"
+      "available": "33"
     },
     {
       "course_code": "COMP 113",
@@ -3361,7 +3361,7 @@
       "schedule_raw": "M W | 11:00 - 11:50",
       "instructor": "D Ephraim",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "CRST 155",
@@ -7693,7 +7693,7 @@
       "schedule_raw": "W F | 16:00 - 16:50",
       "instructor": "Z Azam",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ISLM 101",
