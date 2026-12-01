@@ -7153,7 +7153,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "U Ibad",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "HIST 201",
@@ -8401,7 +8401,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "A Tayyab",
       "capacity": "35",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "MATH 113",
@@ -9469,7 +9469,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "A Qureshi",
       "capacity": "35",
-      "available": "7"
+      "available": "8"
     },
     {
       "course_code": "PLSC 101",
@@ -9517,7 +9517,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "PLSC 102",
