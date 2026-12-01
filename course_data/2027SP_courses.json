@@ -5425,7 +5425,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "S Hanif",
       "capacity": "25",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "ENGL 106",
@@ -5701,7 +5701,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "N Justin",
       "capacity": "25",
-      "available": "4"
+      "available": "2"
     },
     {
       "course_code": "ENGL 108",
@@ -7501,7 +7501,7 @@
       "schedule_raw": "T | 14:00 - 14:50",
       "instructor": "H Ahmad",
       "capacity": "35",
-      "available": "13"
+      "available": "12"
     },
     {
       "course_code": "ISLM 100B",
@@ -7513,7 +7513,7 @@
       "schedule_raw": "R | 14:00 - 14:50",
       "instructor": "A Naeem",
       "capacity": "35",
-      "available": "7"
+      "available": "8"
     },
     {
       "course_code": "ISLM 100B",
@@ -7609,7 +7609,7 @@
       "schedule_raw": "M | 14:00 - 14:50",
       "instructor": "Z Azam",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ISLM 100B",
@@ -9469,7 +9469,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "A Qureshi",
       "capacity": "35",
-      "available": "5"
+      "available": "6"
     },
     {
       "course_code": "PLSC 101",
