@@ -4190,5 +4190,29 @@
     "section": "C",
     "instructor": "F Aftab",
     "timestamp": "2026-12-01T07:15:45.868664+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for ENGL 108 (R): A Alphonce → TBD",
+    "course_code": "ENGL 108",
+    "section": "R",
+    "instructor": "TBD",
+    "timestamp": "2026-12-01T07:25:46.594950+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for LING 217 (B): A Alphonce → N Justin",
+    "course_code": "LING 217",
+    "section": "B",
+    "instructor": "N Justin",
+    "timestamp": "2026-12-01T07:25:46.595010+00:00"
+  },
+  {
+    "type": "NEW_SECTION",
+    "message": "New section added: LING 413 (A) - A Alphonce",
+    "course_code": "LING 413",
+    "section": "A",
+    "instructor": "A Alphonce",
+    "timestamp": "2026-12-01T07:25:46.595014+00:00"
   }
 ]

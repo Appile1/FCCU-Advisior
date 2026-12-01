@@ -10437,6 +10437,14 @@
       },
       {
         "course_code": "ENGL 108",
+        "section": "R",
+        "course_name": "Expository Writing",
+        "schedule": "T R | 11:00 - 12:15",
+        "classroom": "SBLOCKS008",
+        "unique": "ENGL 108/R"
+      },
+      {
+        "course_code": "ENGL 108",
         "section": "RR",
         "course_name": "Expository Writing",
         "schedule": "M W F | 15:00 - 15:50",
@@ -10754,12 +10762,12 @@
     ],
     "current_courses": [
       {
-        "course_code": "LING 217",
-        "section": "B",
-        "course_name": "Introduction to Ling",
-        "schedule": "M W F | 10:00 - 10:50",
-        "classroom": "EBLOCKE227",
-        "unique": "LING 217/B"
+        "course_code": "LING 413",
+        "section": "A",
+        "course_name": "Sociolinguistics",
+        "schedule": "T R | 08:00 - 09:15",
+        "classroom": "EBLOCKE038",
+        "unique": "LING 413/A"
       },
       {
         "course_code": "LING 495",
@@ -10772,6 +10780,7 @@
     ],
     "all_courses": [
       "LING 217",
+      "LING 413",
       "LING 495"
     ]
   },
@@ -10782,6 +10791,14 @@
     ],
     "current_courses": [
       {
+        "course_code": "LING 217",
+        "section": "B",
+        "course_name": "Introduction to Ling",
+        "schedule": "M W F | 10:00 - 10:50",
+        "classroom": "EBLOCKE227",
+        "unique": "LING 217/B"
+      },
+      {
         "course_code": "LING 304",
         "section": "A",
         "course_name": "Semantics",
@@ -10791,6 +10808,7 @@
       }
     ],
     "all_courses": [
+      "LING 217",
       "LING 304"
     ]
   },
@@ -12704,16 +12722,7 @@
     "departments": [
       "ENGL"
     ],
-    "current_courses": [
-      {
-        "course_code": "ENGL 108",
-        "section": "R",
-        "course_name": "Expository Writing",
-        "schedule": "T R | 11:00 - 12:15",
-        "classroom": "SBLOCKS008",
-        "unique": "ENGL 108/R"
-      }
-    ],
+    "current_courses": [],
     "all_courses": [
       "ENGL 108"
     ]
