@@ -913,7 +913,7 @@
       "schedule_raw": "M W | 10:00 - 10:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "5"
+      "available": "6"
     },
     {
       "course_code": "BUSN 220",
@@ -5125,7 +5125,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "M Raza",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "EDUC 120",
@@ -6937,7 +6937,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "K Shafiqu",
       "capacity": "35",
-      "available": "8"
+      "available": "7"
     },
     {
       "course_code": "GEOG 101",
@@ -8173,7 +8173,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "F Ibraheem",
       "capacity": "35",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "MATH 103",
