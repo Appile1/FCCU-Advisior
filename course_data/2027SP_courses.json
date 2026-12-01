@@ -4657,7 +4657,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "R Ahmed",
       "capacity": "35",
-      "available": "1"
+      "available": "2"
     },
     {
       "course_code": "ECON 315",
@@ -5737,7 +5737,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "TBD",
       "capacity": "25",
-      "available": "16"
+      "available": "15"
     },
     {
       "course_code": "ENGL 108",
@@ -7213,7 +7213,7 @@
       "schedule_raw": "M W | 15:00 - 15:50",
       "instructor": "S Khaliq",
       "capacity": "35",
-      "available": "27"
+      "available": "28"
     },
     {
       "course_code": "HPED 105",
@@ -11397,8 +11397,8 @@
       "unique": "UNIV 100/A",
       "course_name": "FOUND  UNIV EDUC",
       "credits": "3.00",
-      "classroom": "EBLOCKTBD | EBLOCKE102",
-      "schedule_raw": "MTWRF | 10:00 - 13:00 | M | 14:00 - 16:00",
+      "classroom": "EBLOCKE102",
+      "schedule_raw": "M | 14:00 - 16:00",
       "instructor": "S Iqbal",
       "capacity": "35",
       "available": "26"
