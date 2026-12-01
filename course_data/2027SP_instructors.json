@@ -2790,7 +2790,7 @@
       {
         "course_code": "ECON 101",
         "section": "B",
-        "course_name": "Microeconomics I",
+        "course_name": "Prin. of Microeconomics",
         "schedule": "M W F | 10:00 - 10:50",
         "classroom": "EBLOCKE205",
         "unique": "ECON 101/B"
@@ -2819,7 +2819,7 @@
       {
         "course_code": "ECON 102",
         "section": "B",
-        "course_name": "Macroeconomics I",
+        "course_name": "Principles of Macroeconomics",
         "schedule": "M W F | 14:00 - 14:50",
         "classroom": "EBLOCKE203",
         "unique": "ECON 102/B"
@@ -3026,7 +3026,7 @@
       {
         "course_code": "ECON 101",
         "section": "A",
-        "course_name": "Microeconomics I",
+        "course_name": "Prin. of Microeconomics",
         "schedule": "T R | 14:00 - 15:15",
         "classroom": "EBLOCKE203",
         "unique": "ECON 101/A"
@@ -3063,7 +3063,7 @@
       {
         "course_code": "ECON 101",
         "section": "C",
-        "course_name": "Microeconomics I",
+        "course_name": "Prin. of Microeconomics",
         "schedule": "M W F | 11:00 - 11:50",
         "classroom": "EBLOCKE204",
         "unique": "ECON 101/C"
@@ -3099,7 +3099,7 @@
       {
         "course_code": "ECON 102",
         "section": "A",
-        "course_name": "Macroeconomics I",
+        "course_name": "Principles of Macroeconomics",
         "schedule": "T R | 14:00 - 15:15",
         "classroom": "EBLOCKE204",
         "unique": "ECON 102/A"
@@ -3127,7 +3127,7 @@
       {
         "course_code": "ECON 102",
         "section": "C",
-        "course_name": "Macroeconomics I",
+        "course_name": "Principles of Macroeconomics",
         "schedule": "M W F | 14:00 - 14:50",
         "classroom": "EBLOCKE202",
         "unique": "ECON 102/C"
@@ -3135,7 +3135,7 @@
       {
         "course_code": "ECON 102",
         "section": "D",
-        "course_name": "Macroeconomics I",
+        "course_name": "Principles of Macroeconomics",
         "schedule": "T R | 11:00 - 12:15",
         "classroom": "EBLOCKE202",
         "unique": "ECON 102/D"

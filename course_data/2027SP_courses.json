@@ -661,7 +661,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "23"
+      "available": "24"
     },
     {
       "course_code": "BUSN 160",
@@ -709,7 +709,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "3"
+      "available": "2"
     },
     {
       "course_code": "BUSN 170",
@@ -913,7 +913,7 @@
       "schedule_raw": "M W | 10:00 - 10:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "30"
+      "available": "26"
     },
     {
       "course_code": "BUSN 220",
@@ -937,7 +937,7 @@
       "schedule_raw": "M W | 12:00 - 12:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "30"
+      "available": "29"
     },
     {
       "course_code": "BUSN 220",
@@ -1693,7 +1693,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "19"
+      "available": "18"
     },
     {
       "course_code": "BUSN 401",
@@ -4435,7 +4435,7 @@
       "course_code": "ECON 101",
       "section": "A",
       "unique": "ECON 101/A",
-      "course_name": "Microeconomics I",
+      "course_name": "Prin. of Microeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE203",
       "schedule_raw": "T R | 14:00 - 15:15",
@@ -4447,7 +4447,7 @@
       "course_code": "ECON 101",
       "section": "B",
       "unique": "ECON 101/B",
-      "course_name": "Microeconomics I",
+      "course_name": "Prin. of Microeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE205",
       "schedule_raw": "M W F | 10:00 - 10:50",
@@ -4459,7 +4459,7 @@
       "course_code": "ECON 101",
       "section": "C",
       "unique": "ECON 101/C",
-      "course_name": "Microeconomics I",
+      "course_name": "Prin. of Microeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE204",
       "schedule_raw": "M W F | 11:00 - 11:50",
@@ -4471,7 +4471,7 @@
       "course_code": "ECON 102",
       "section": "A",
       "unique": "ECON 102/A",
-      "course_name": "Macroeconomics I",
+      "course_name": "Principles of Macroeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE204",
       "schedule_raw": "T R | 14:00 - 15:15",
@@ -4483,7 +4483,7 @@
       "course_code": "ECON 102",
       "section": "B",
       "unique": "ECON 102/B",
-      "course_name": "Macroeconomics I",
+      "course_name": "Principles of Macroeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE203",
       "schedule_raw": "M W F | 14:00 - 14:50",
@@ -4495,7 +4495,7 @@
       "course_code": "ECON 102",
       "section": "C",
       "unique": "ECON 102/C",
-      "course_name": "Macroeconomics I",
+      "course_name": "Principles of Macroeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE202",
       "schedule_raw": "M W F | 14:00 - 14:50",
@@ -4507,7 +4507,7 @@
       "course_code": "ECON 102",
       "section": "D",
       "unique": "ECON 102/D",
-      "course_name": "Macroeconomics I",
+      "course_name": "Principles of Macroeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE202",
       "schedule_raw": "T R | 11:00 - 12:15",
@@ -7429,7 +7429,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50 | M | 15:00 - 16:50",
       "instructor": "Z Nisa",
       "capacity": "35",
-      "available": "23"
+      "available": "24"
     },
     {
       "course_code": "HPED 150",
@@ -9541,7 +9541,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "K Khan",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "PLSC 102",
