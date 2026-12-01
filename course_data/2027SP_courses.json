@@ -913,7 +913,7 @@
       "schedule_raw": "M W | 10:00 - 10:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "13"
+      "available": "12"
     },
     {
       "course_code": "BUSN 220",
@@ -925,7 +925,7 @@
       "schedule_raw": "M W | 11:00 - 11:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "BUSN 220",
@@ -4225,7 +4225,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A Sarwar",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "DATA 203",
@@ -5701,7 +5701,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "N Justin",
       "capacity": "25",
-      "available": "5"
+      "available": "4"
     },
     {
       "course_code": "ENGL 108",
@@ -5905,7 +5905,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "T Bokhari",
       "capacity": "25",
-      "available": "15"
+      "available": "16"
     },
     {
       "course_code": "ENGL 110",
@@ -8629,7 +8629,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "MCOM 105",
@@ -10873,7 +10873,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "A Amjad",
       "capacity": "35",
-      "available": "4"
+      "available": "5"
     },
     {
       "course_code": "SOCL 100",
