@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 979,
+  "total_courses": 984,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -133,7 +133,7 @@
       "schedule_raw": "T R | 12:30 - 13:20 | W | 14:00 - 15:50",
       "instructor": "M Imran",
       "capacity": "35",
-      "available": "4"
+      "available": "3"
     },
     {
       "course_code": "BIOL 100",
@@ -901,7 +901,7 @@
       "schedule_raw": "M W | 10:00 - 10:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "35"
+      "available": "31"
     },
     {
       "course_code": "BUSN 220",
@@ -913,7 +913,7 @@
       "schedule_raw": "M W | 11:00 - 11:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "35"
+      "available": "33"
     },
     {
       "course_code": "BUSN 220",
@@ -925,7 +925,67 @@
       "schedule_raw": "M W | 12:00 - 12:50",
       "instructor": "TBD",
       "capacity": "35",
+      "available": "32"
+    },
+    {
+      "course_code": "BUSN 220",
+      "section": "E",
+      "unique": "BUSN 220/E",
+      "course_name": "Entrepreneurship",
+      "credits": "2.00",
+      "classroom": "EBLOCKE347",
+      "schedule_raw": "T R | 08:00 - 08:50",
+      "instructor": "TBD",
+      "capacity": "35",
+      "available": "34"
+    },
+    {
+      "course_code": "BUSN 220",
+      "section": "F",
+      "unique": "BUSN 220/F",
+      "course_name": "Entrepreneurship",
+      "credits": "2.00",
+      "classroom": "EBLOCKE347",
+      "schedule_raw": "M W | 08:00 - 08:50",
+      "instructor": "TBD",
+      "capacity": "35",
       "available": "35"
+    },
+    {
+      "course_code": "BUSN 220",
+      "section": "G",
+      "unique": "BUSN 220/G",
+      "course_name": "Entrepreneurship",
+      "credits": "2.00",
+      "classroom": "EBLOCKE240",
+      "schedule_raw": "M W | 15:00 - 15:50",
+      "instructor": "TBD",
+      "capacity": "30",
+      "available": "30"
+    },
+    {
+      "course_code": "BUSN 220",
+      "section": "H",
+      "unique": "BUSN 220/H",
+      "course_name": "Entrepreneurship",
+      "credits": "2.00",
+      "classroom": "EBLOCKE240",
+      "schedule_raw": "M W | 16:00 - 16:50",
+      "instructor": "TBD",
+      "capacity": "30",
+      "available": "30"
+    },
+    {
+      "course_code": "BUSN 220",
+      "section": "I",
+      "unique": "BUSN 220/I",
+      "course_name": "Entrepreneurship",
+      "credits": "2.00",
+      "classroom": "EBLOCKE242",
+      "schedule_raw": "T R | 16:00 - 16:50",
+      "instructor": "TBD",
+      "capacity": "30",
+      "available": "29"
     },
     {
       "course_code": "BUSN 225",
@@ -2605,7 +2665,7 @@
       "schedule_raw": "T R | 11:00 - 12:15 | W | 14:00 - 16:50",
       "instructor": "F Shaheen",
       "capacity": "25",
-      "available": "1"
+      "available": "3"
     },
     {
       "course_code": "COMP 111",
@@ -7093,7 +7153,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "S Sumbal",
       "capacity": "35",
-      "available": "18"
+      "available": "19"
     },
     {
       "course_code": "HIST 204",
@@ -9457,7 +9517,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "M A Imran",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "PLSC 202",
@@ -11149,7 +11209,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "I Naqvi",
       "capacity": "35",
-      "available": "5"
+      "available": "4"
     },
     {
       "course_code": "STAT 115",
