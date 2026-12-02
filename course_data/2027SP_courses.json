@@ -4225,7 +4225,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A Sarwar",
       "capacity": "35",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "DATA 203",
@@ -4405,7 +4405,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "M Noor",
       "capacity": "35",
-      "available": "2"
+      "available": "4"
     },
     {
       "course_code": "ECON 100",
