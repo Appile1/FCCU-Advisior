@@ -1057,7 +1057,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "24"
+      "available": "25"
     },
     {
       "course_code": "BUSN 225",
@@ -1297,7 +1297,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "S Hussain",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "BUSN 250",
@@ -3193,7 +3193,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "M Mushtaq",
       "capacity": "150",
-      "available": "48"
+      "available": "47"
     },
     {
       "course_code": "CPPG 101",
@@ -9169,7 +9169,7 @@
       "schedule_raw": "M W | 11:00 - 11:50 | F | 11:00 - 12:50",
       "instructor": "A Rehman",
       "capacity": "30",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "PHYS 102",
@@ -11245,7 +11245,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "I Naqvi",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "STAT 115",
@@ -11533,7 +11533,7 @@
       "schedule_raw": "M | 14:00 - 16:00",
       "instructor": "S Iqbal",
       "capacity": "35",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "URDU 101",
