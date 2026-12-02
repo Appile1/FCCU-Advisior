@@ -4225,7 +4225,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A Sarwar",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "DATA 203",
@@ -10993,7 +10993,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "A  Azeem",
       "capacity": "35",
-      "available": "25"
+      "available": "26"
     },
     {
       "course_code": "SOCL 430",
