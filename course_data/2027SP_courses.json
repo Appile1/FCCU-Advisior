@@ -2353,7 +2353,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50 | W | 11:00 - 12:50",
       "instructor": "M Abbas",
       "capacity": "35",
-      "available": "29"
+      "available": "28"
     },
     {
       "course_code": "CHEM 270",
@@ -2401,7 +2401,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50 | T | 14:00 - 15:50",
       "instructor": "D Ahmed",
       "capacity": "25",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "CHEM 361",
@@ -8041,7 +8041,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "M Zia",
       "capacity": "35",
-      "available": "35"
+      "available": "34"
     },
     {
       "course_code": "LING 370",
