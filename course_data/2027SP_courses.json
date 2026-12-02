@@ -289,7 +289,7 @@
       "schedule_raw": "T R | 09:30 - 10:45 | W | 11:00 - 12:50",
       "instructor": "M Irfan",
       "capacity": "35",
-      "available": "11"
+      "available": "10"
     },
     {
       "course_code": "BIOT 301",
@@ -1969,7 +1969,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "Q Zafar",
       "capacity": "30",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "BUSN 498",
@@ -2005,7 +2005,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "17"
+      "available": "16"
     },
     {
       "course_code": "BUSN 498",
@@ -5195,7 +5195,7 @@
       "credits": "3.00",
       "classroom": "SBLOCKS213",
       "schedule_raw": "M W F | 14:00 - 14:50",
-      "instructor": "R. Farooq",
+      "instructor": "TBD",
       "capacity": "35",
       "available": "0"
     },
@@ -7573,7 +7573,7 @@
       "schedule_raw": "T | 15:00 - 15:50",
       "instructor": "N Ahmad",
       "capacity": "35",
-      "available": "26"
+      "available": "27"
     },
     {
       "course_code": "ISLM 100B",

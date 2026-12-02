@@ -3463,6 +3463,14 @@
     "current_courses": [
       {
         "course_code": "EDUC 120",
+        "section": "G",
+        "course_name": "Educ Psychology",
+        "schedule": "M W F | 14:00 - 14:50",
+        "classroom": "SBLOCKS213",
+        "unique": "EDUC 120/G"
+      },
+      {
+        "course_code": "EDUC 120",
         "section": "H",
         "course_name": "Educ Psychology",
         "schedule": "T R | 08:00 - 09:15",
@@ -3664,14 +3672,6 @@
         "schedule": "M W F | 10:00 - 10:50",
         "classroom": "SBLOCKS109",
         "unique": "EDUC 120/D"
-      },
-      {
-        "course_code": "EDUC 120",
-        "section": "G",
-        "course_name": "Educ Psychology",
-        "schedule": "M W F | 14:00 - 14:50",
-        "classroom": "SBLOCKS213",
-        "unique": "EDUC 120/G"
       },
       {
         "course_code": "EDUC 300",

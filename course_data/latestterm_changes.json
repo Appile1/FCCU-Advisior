@@ -4286,5 +4286,13 @@
     "section": "I",
     "instructor": "TBD",
     "timestamp": "2026-12-01T10:30:54.383241+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for EDUC 120 (G): R. Farooq → TBD",
+    "course_code": "EDUC 120",
+    "section": "G",
+    "instructor": "TBD",
+    "timestamp": "2026-12-02T05:20:49.765327+00:00"
   }
 ]
