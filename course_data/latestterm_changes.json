@@ -4302,5 +4302,21 @@
     "section": "G",
     "instructor": "R John",
     "timestamp": "2026-12-02T08:00:56.101433+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 560 (A): A Ramish → W Khan",
+    "course_code": "BUSN 560",
+    "section": "A",
+    "instructor": "W Khan",
+    "timestamp": "2026-12-02T09:45:47.260780+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 560 (B): I yusuf → A Ali Shah",
+    "course_code": "BUSN 560",
+    "section": "B",
+    "instructor": "A Ali Shah",
+    "timestamp": "2026-12-02T09:45:47.260802+00:00"
   }
 ]
