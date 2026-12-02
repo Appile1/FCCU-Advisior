@@ -11082,14 +11082,6 @@
       },
       {
         "course_code": "BUSN 160",
-        "section": "I",
-        "course_name": "Management Comm",
-        "schedule": "M W F | 16:00 - 16:50",
-        "classroom": "EBLOCKE346",
-        "unique": "BUSN 160/I"
-      },
-      {
-        "course_code": "BUSN 160",
         "section": "K",
         "course_name": "Management Comm",
         "schedule": "M W F | 12:00 - 12:50",
@@ -11626,6 +11618,14 @@
         "schedule": "T R | 12:30 - 13:45",
         "classroom": "EBLOCKE330",
         "unique": "BUSN 160/F"
+      },
+      {
+        "course_code": "BUSN 160",
+        "section": "G",
+        "course_name": "Management Comm",
+        "schedule": "T R | 14:00 - 15:15",
+        "classroom": "EBLOCKE330",
+        "unique": "BUSN 160/G"
       }
     ],
     "all_courses": [

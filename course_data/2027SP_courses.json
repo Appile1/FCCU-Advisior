@@ -653,15 +653,15 @@
     },
     {
       "course_code": "BUSN 160",
-      "section": "I",
-      "unique": "BUSN 160/I",
+      "section": "G",
+      "unique": "BUSN 160/G",
       "course_name": "Management Comm",
       "credits": "3.00",
-      "classroom": "EBLOCKE346",
-      "schedule_raw": "M W F | 16:00 - 16:50",
-      "instructor": "TBD",
+      "classroom": "EBLOCKE330",
+      "schedule_raw": "T R | 14:00 - 15:15",
+      "instructor": "R John",
       "capacity": "35",
-      "available": "23"
+      "available": "35"
     },
     {
       "course_code": "BUSN 160",
