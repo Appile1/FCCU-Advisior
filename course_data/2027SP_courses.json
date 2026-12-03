@@ -313,7 +313,7 @@
       "schedule_raw": "T R | 08:00 - 09:15 | F | 14:00 - 16:00",
       "instructor": "S Ali",
       "capacity": "35",
-      "available": "6"
+      "available": "7"
     },
     {
       "course_code": "BIOT 307",
@@ -841,7 +841,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "27"
+      "available": "28"
     },
     {
       "course_code": "BUSN 206",
@@ -985,7 +985,7 @@
       "schedule_raw": "M W | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "30",
-      "available": "30"
+      "available": "29"
     },
     {
       "course_code": "BUSN 220",
@@ -6373,7 +6373,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "ENVR 311",
