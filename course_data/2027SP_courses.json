@@ -4801,7 +4801,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "S Lodhi",
       "capacity": "35",
-      "available": "18"
+      "available": "17"
     },
     {
       "course_code": "ECON 322",
@@ -7117,7 +7117,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "H Mahmood",
       "capacity": "20",
-      "available": "1"
+      "available": "2"
     },
     {
       "course_code": "HIST 101",
@@ -7453,7 +7453,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50 | W | 15:00 - 16:50",
       "instructor": "Z Nisa",
       "capacity": "35",
-      "available": "4"
+      "available": "3"
     },
     {
       "course_code": "HPED 151",
@@ -8344,6 +8344,18 @@
       "available": "0"
     },
     {
+      "course_code": "MATH 109",
+      "section": "D",
+      "unique": "MATH 109/D",
+      "course_name": "QR-I (Advanced)",
+      "credits": "3.00",
+      "classroom": "SBLOCKS413",
+      "schedule_raw": "T R | 14:00 - 15:15",
+      "instructor": "K Azhar",
+      "capacity": "35",
+      "available": "35"
+    },
+    {
       "course_code": "MATH 111",
       "section": "A",
       "unique": "MATH 111/A",
@@ -8366,18 +8378,6 @@
       "instructor": "F Jamil",
       "capacity": "35",
       "available": "27"
-    },
-    {
-      "course_code": "MATH 112",
-      "section": "A",
-      "unique": "MATH 112/A",
-      "course_name": "QR-II  (Basic)",
-      "credits": "3.00",
-      "classroom": "SBLOCKS413",
-      "schedule_raw": "T R | 14:00 - 15:15",
-      "instructor": "K Azhar",
-      "capacity": "35",
-      "available": "34"
     },
     {
       "course_code": "MATH 112",
@@ -10861,7 +10861,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "S Athar",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "SOCL 100",

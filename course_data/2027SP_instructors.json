@@ -5791,12 +5791,12 @@
     ],
     "current_courses": [
       {
-        "course_code": "MATH 112",
-        "section": "A",
-        "course_name": "QR-II  (Basic)",
+        "course_code": "MATH 109",
+        "section": "D",
+        "course_name": "QR-I (Advanced)",
         "schedule": "T R | 14:00 - 15:15",
         "classroom": "SBLOCKS413",
-        "unique": "MATH 112/A"
+        "unique": "MATH 109/D"
       },
       {
         "course_code": "MATH 112",
@@ -5816,6 +5816,7 @@
       }
     ],
     "all_courses": [
+      "MATH 109",
       "MATH 112",
       "MATH 304"
     ]
