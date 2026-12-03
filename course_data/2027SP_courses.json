@@ -817,7 +817,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "A Ali Shah",
       "capacity": "35",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "BUSN 206",
@@ -985,7 +985,7 @@
       "schedule_raw": "M W | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "30",
-      "available": "31"
+      "available": "30"
     },
     {
       "course_code": "BUSN 220",
@@ -7753,7 +7753,7 @@
       "schedule_raw": "M W | 09:00 - 09:50",
       "instructor": "H Ahmad",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "ISLM 101",
@@ -8353,7 +8353,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "K Azhar",
       "capacity": "35",
-      "available": "34"
+      "available": "33"
     },
     {
       "course_code": "MATH 111",
