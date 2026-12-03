@@ -5531,7 +5531,7 @@
       "credits": "3.00",
       "classroom": "SBLOCKS115",
       "schedule_raw": "T R | 14:00 - 15:15",
-      "instructor": "TBD",
+      "instructor": "A Wasim",
       "capacity": "25",
       "available": "19"
     },
@@ -5615,7 +5615,7 @@
       "credits": "3.00",
       "classroom": "SBLOCKS111",
       "schedule_raw": "M W F | 14:00 - 14:50",
-      "instructor": "A Wasim",
+      "instructor": "TBD",
       "capacity": "25",
       "available": "1"
     },
@@ -9481,7 +9481,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "M A Imran",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "PLSC 101",
@@ -10225,7 +10225,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "U Ilyas",
       "capacity": "35",
-      "available": "11"
+      "available": "10"
     },
     {
       "course_code": "PSYC 305",
@@ -10261,7 +10261,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "U Ilyas",
       "capacity": "35",
-      "available": "14"
+      "available": "13"
     },
     {
       "course_code": "PSYC 310",

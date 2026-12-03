@@ -4318,5 +4318,21 @@
     "section": "B",
     "instructor": "A Ali Shah",
     "timestamp": "2026-12-02T09:45:47.260802+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for ENGL 108 (BC): TBD → A Wasim",
+    "course_code": "ENGL 108",
+    "section": "BC",
+    "instructor": "A Wasim",
+    "timestamp": "2026-12-03T09:55:38.153528+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for ENGL 108 (II): A Wasim → TBD",
+    "course_code": "ENGL 108",
+    "section": "II",
+    "instructor": "TBD",
+    "timestamp": "2026-12-03T09:55:38.153552+00:00"
   }
 ]
