@@ -2617,7 +2617,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "Z Kexin",
       "capacity": "20",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "CHIN 101",
@@ -4273,7 +4273,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Bashir",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "DATA 206",
@@ -7525,7 +7525,7 @@
       "schedule_raw": "R | 14:00 - 14:50",
       "instructor": "A Naeem",
       "capacity": "35",
-      "available": "11"
+      "available": "9"
     },
     {
       "course_code": "ISLM 100B",
