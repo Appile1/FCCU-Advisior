@@ -397,7 +397,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "N Asghar",
       "capacity": "35",
-      "available": "28"
+      "available": "27"
     },
     {
       "course_code": "BIOT 506",
@@ -7009,7 +7009,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "K Shafiqu",
       "capacity": "10",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "GEOG 220",
@@ -7465,7 +7465,7 @@
       "schedule_raw": "T R | 08:00 - 08:50",
       "instructor": "Z Nisa",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "HPED 151",
@@ -11365,7 +11365,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "S Hanook",
       "capacity": "10",
-      "available": "9"
+      "available": "8"
     },
     {
       "course_code": "STAT 301",
