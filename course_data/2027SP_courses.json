@@ -4369,7 +4369,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "N Mushtaq",
       "capacity": "15",
-      "available": "15"
+      "available": "14"
     },
     {
       "course_code": "DATA 414",
@@ -5113,7 +5113,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "M Raza",
       "capacity": "35",
-      "available": "5"
+      "available": "4"
     },
     {
       "course_code": "EDUC 120",
@@ -7441,7 +7441,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50 | W | 15:00 - 16:50",
       "instructor": "Z Nisa",
       "capacity": "35",
-      "available": "5"
+      "available": "6"
     },
     {
       "course_code": "HPED 151",
@@ -10093,7 +10093,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "M  Niazi",
       "capacity": "35",
-      "available": "34"
+      "available": "33"
     },
     {
       "course_code": "PSYC 275",
