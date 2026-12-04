@@ -9364,17 +9364,9 @@
         "course_code": "STAT 301",
         "section": "A",
         "course_name": "Sampling Tech. I",
-        "schedule": "T R | 14:00 - 15:15",
-        "classroom": "SBLOCKS425",
+        "schedule": "M W F | 11:00 - 11:50",
+        "classroom": "SBLOCKS421",
         "unique": "STAT 301/A"
-      },
-      {
-        "course_code": "STAT 403",
-        "section": "A",
-        "course_name": "Point Estimation",
-        "schedule": "T R | 14:00 - 15:15",
-        "classroom": "SBLOCKS425",
-        "unique": "STAT 403/A"
       },
       {
         "course_code": "STAT 414",
@@ -9396,7 +9388,16 @@
     "departments": [
       "STAT"
     ],
-    "current_courses": [],
+    "current_courses": [
+      {
+        "course_code": "STAT 403",
+        "section": "A",
+        "course_name": "Point Estimation",
+        "schedule": "T R | 14:00 - 15:15",
+        "classroom": "SBLOCKS425",
+        "unique": "STAT 403/A"
+      }
+    ],
     "all_courses": [
       "STAT 403"
     ]
