@@ -1189,7 +1189,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "A Chughtai",
       "capacity": "35",
-      "available": "31"
+      "available": "30"
     },
     {
       "course_code": "BUSN 250",
@@ -2039,7 +2039,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE323",
       "schedule_raw": "T R | 10:00 - 11:15",
-      "instructor": "TBD",
+      "instructor": "W Khan",
       "capacity": "35",
       "available": "35"
     },
@@ -2051,7 +2051,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE324",
       "schedule_raw": "T R | 10:00 - 11:15",
-      "instructor": "TBD",
+      "instructor": "A Ali Shah",
       "capacity": "35",
       "available": "35"
     },
@@ -9841,7 +9841,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "Q Memon",
       "capacity": "15",
-      "available": "7"
+      "available": "8"
     },
     {
       "course_code": "PLSC 502",

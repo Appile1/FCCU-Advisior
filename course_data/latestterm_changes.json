@@ -4366,5 +4366,21 @@
     "section": "A",
     "instructor": "A Tayyab",
     "timestamp": "2026-12-04T04:40:49.468270+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 506 (A): TBD → W Khan",
+    "course_code": "BUSN 506",
+    "section": "A",
+    "instructor": "W Khan",
+    "timestamp": "2026-12-04T09:50:37.993177+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 506 (B): TBD → A Ali Shah",
+    "course_code": "BUSN 506",
+    "section": "B",
+    "instructor": "A Ali Shah",
+    "timestamp": "2026-12-04T09:50:37.993198+00:00"
   }
 ]

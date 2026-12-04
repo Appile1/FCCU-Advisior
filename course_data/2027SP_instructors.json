@@ -11483,22 +11483,6 @@
         "unique": "BUSN 498/I"
       },
       {
-        "course_code": "BUSN 506",
-        "section": "A",
-        "course_name": "MGMT ACCTG",
-        "schedule": "T R | 10:00 - 11:15",
-        "classroom": "EBLOCKE323",
-        "unique": "BUSN 506/A"
-      },
-      {
-        "course_code": "BUSN 506",
-        "section": "B",
-        "course_name": "MGMT ACCTG",
-        "schedule": "T R | 10:00 - 11:15",
-        "classroom": "EBLOCKE324",
-        "unique": "BUSN 506/B"
-      },
-      {
         "course_code": "BUSN 522",
         "section": "A",
         "course_name": "MACROECONOMICS",
@@ -11817,6 +11801,14 @@
         "schedule": "M W F | 14:00 - 14:50",
         "classroom": "EBLOCKE331",
         "unique": "BUSN 206/L"
+      },
+      {
+        "course_code": "BUSN 506",
+        "section": "B",
+        "course_name": "MGMT ACCTG",
+        "schedule": "T R | 10:00 - 11:15",
+        "classroom": "EBLOCKE324",
+        "unique": "BUSN 506/B"
       },
       {
         "course_code": "BUSN 560",
@@ -12477,6 +12469,14 @@
       "BUSN"
     ],
     "current_courses": [
+      {
+        "course_code": "BUSN 506",
+        "section": "A",
+        "course_name": "MGMT ACCTG",
+        "schedule": "T R | 10:00 - 11:15",
+        "classroom": "EBLOCKE323",
+        "unique": "BUSN 506/A"
+      },
       {
         "course_code": "BUSN 560",
         "section": "A",
