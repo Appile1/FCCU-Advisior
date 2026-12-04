@@ -385,7 +385,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "M Irfan",
       "capacity": "35",
-      "available": "11"
+      "available": "10"
     },
     {
       "course_code": "BIOT 412",
@@ -3193,7 +3193,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "M Mushtaq",
       "capacity": "150",
-      "available": "44"
+      "available": "43"
     },
     {
       "course_code": "CPPG 101",
@@ -9949,7 +9949,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Samuel",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "PSYC 101",
@@ -10045,7 +10045,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A  Nazim",
       "capacity": "35",
-      "available": "20"
+      "available": "19"
     },
     {
       "course_code": "PSYC 220",
