@@ -3937,7 +3937,7 @@
       "schedule_raw": "M W | 08:00 - 09:50",
       "instructor": "A Yousaf",
       "capacity": "35",
-      "available": "10"
+      "available": "9"
     },
     {
       "course_code": "CSCS 363",
@@ -3997,7 +3997,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "A Qureshi",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "CSCS 406",
@@ -9121,7 +9121,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "T Farouk",
       "capacity": "35",
-      "available": "28"
+      "available": "27"
     },
     {
       "course_code": "PHYS 100",
