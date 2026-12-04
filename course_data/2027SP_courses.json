@@ -2293,7 +2293,7 @@
       "schedule_raw": "T R | 12:30 - 13:45 | F | 09:00 - 10:50",
       "instructor": "H Abid",
       "capacity": "35",
-      "available": "15"
+      "available": "16"
     },
     {
       "course_code": "CHEM 160",
@@ -4597,7 +4597,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "M Ayyubi",
       "capacity": "35",
-      "available": "16"
+      "available": "15"
     },
     {
       "course_code": "ECON 202",
@@ -4657,7 +4657,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "N Ishtiaq",
       "capacity": "35",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "ECON 210",
