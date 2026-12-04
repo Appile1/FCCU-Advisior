@@ -661,7 +661,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "R John",
       "capacity": "35",
-      "available": "4"
+      "available": "3"
     },
     {
       "course_code": "BUSN 160",
@@ -685,7 +685,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "12"
+      "available": "13"
     },
     {
       "course_code": "BUSN 160",
@@ -11433,9 +11433,9 @@
       "unique": "STAT 403/A",
       "course_name": "Point Estimation",
       "credits": "3.00",
-      "classroom": "SBLOCKS421",
-      "schedule_raw": "M W F | 11:00 - 11:50",
-      "instructor": "A Tayyab",
+      "classroom": "SBLOCKS425",
+      "schedule_raw": "T R | 14:00 - 15:15",
+      "instructor": "N Mushtaq",
       "capacity": "35",
       "available": "32"
     },

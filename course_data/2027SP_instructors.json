@@ -9369,6 +9369,14 @@
         "unique": "STAT 301/A"
       },
       {
+        "course_code": "STAT 403",
+        "section": "A",
+        "course_name": "Point Estimation",
+        "schedule": "T R | 14:00 - 15:15",
+        "classroom": "SBLOCKS425",
+        "unique": "STAT 403/A"
+      },
+      {
         "course_code": "STAT 414",
         "section": "A",
         "course_name": "Statistical Learning",
@@ -9379,6 +9387,7 @@
     ],
     "all_courses": [
       "STAT 301",
+      "STAT 403",
       "STAT 414"
     ]
   },
@@ -9387,16 +9396,7 @@
     "departments": [
       "STAT"
     ],
-    "current_courses": [
-      {
-        "course_code": "STAT 403",
-        "section": "A",
-        "course_name": "Point Estimation",
-        "schedule": "M W F | 11:00 - 11:50",
-        "classroom": "SBLOCKS421",
-        "unique": "STAT 403/A"
-      }
-    ],
+    "current_courses": [],
     "all_courses": [
       "STAT 403"
     ]

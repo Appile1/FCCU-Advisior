@@ -4350,5 +4350,13 @@
     "section": "D",
     "instructor": "K Azhar",
     "timestamp": "2026-12-03T11:30:58.989061+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for STAT 403 (A): A Tayyab → N Mushtaq",
+    "course_code": "STAT 403",
+    "section": "A",
+    "instructor": "N Mushtaq",
+    "timestamp": "2026-12-04T04:35:43.263779+00:00"
   }
 ]
