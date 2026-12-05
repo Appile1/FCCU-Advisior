@@ -937,7 +937,7 @@
       "schedule_raw": "M W | 12:00 - 12:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "13"
+      "available": "14"
     },
     {
       "course_code": "BUSN 220",
@@ -973,7 +973,7 @@
       "schedule_raw": "M W | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "30",
-      "available": "29"
+      "available": "28"
     },
     {
       "course_code": "BUSN 220",
@@ -4429,7 +4429,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "ECON 100",
@@ -9073,7 +9073,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "G Irfan",
       "capacity": "35",
-      "available": "6"
+      "available": "7"
     },
     {
       "course_code": "PHIL 221",
@@ -11125,7 +11125,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "J parra",
       "capacity": "20",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "STAT 100",
