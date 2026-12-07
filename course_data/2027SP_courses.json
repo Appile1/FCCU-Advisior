@@ -397,7 +397,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "N Asghar",
       "capacity": "35",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "BIOT 506",
@@ -6553,7 +6553,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "FREN 101",
@@ -6601,7 +6601,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "15"
+      "available": "14"
     },
     {
       "course_code": "FREN 102",
@@ -7621,7 +7621,7 @@
       "schedule_raw": "M | 14:00 - 14:50",
       "instructor": "Z Azam",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "ISLM 100B",
@@ -10285,7 +10285,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "U Ilyas",
       "capacity": "35",
-      "available": "11"
+      "available": "12"
     },
     {
       "course_code": "PSYC 310",
@@ -10465,7 +10465,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "S Anthoney",
       "capacity": "35",
-      "available": "30"
+      "available": "31"
     },
     {
       "course_code": "PSYC 385",
@@ -11125,7 +11125,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "J parra",
       "capacity": "20",
-      "available": "2"
+      "available": "3"
     },
     {
       "course_code": "SPAN 101",
