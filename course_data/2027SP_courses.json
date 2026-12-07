@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 992,
+  "total_courses": 994,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -901,7 +901,7 @@
       "schedule_raw": "M W | 09:00 - 09:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "28"
+      "available": "27"
     },
     {
       "course_code": "BUSN 220",
@@ -1057,7 +1057,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "26"
+      "available": "25"
     },
     {
       "course_code": "BUSN 225",
@@ -1465,7 +1465,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "S Bilal",
       "capacity": "35",
-      "available": "4"
+      "available": "3"
     },
     {
       "course_code": "BUSN 368",
@@ -1573,7 +1573,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "34"
+      "available": "33"
     },
     {
       "course_code": "BUSN 370",
@@ -2437,7 +2437,7 @@
       "schedule_raw": "M | 14:00 - 15:50 | T R | 08:00 - 09:15",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "31"
+      "available": "30"
     },
     {
       "course_code": "CHEM 499A",
@@ -6232,6 +6232,30 @@
       "available": "25"
     },
     {
+      "course_code": "ENGL 517",
+      "section": "A",
+      "unique": "ENGL 517/A",
+      "course_name": "African Literature",
+      "credits": "3.00",
+      "classroom": "EBLOCKE222",
+      "schedule_raw": "W | 16:00 - 19:00",
+      "instructor": "TBD",
+      "capacity": "25",
+      "available": "25"
+    },
+    {
+      "course_code": "ENGL 520",
+      "section": "A",
+      "unique": "ENGL 520/A",
+      "course_name": "Critical Theory",
+      "credits": "3.00",
+      "classroom": "EBLOCKE206",
+      "schedule_raw": "M | 16:00 - 19:00",
+      "instructor": "F Zaheer",
+      "capacity": "35",
+      "available": "35"
+    },
+    {
       "course_code": "ENGL 699A",
       "section": "E",
       "unique": "ENGL 699A/E",
@@ -7081,7 +7105,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "K Shakrul",
       "capacity": "35",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "GEOG 222",
@@ -7345,7 +7369,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "A Ijaz",
       "capacity": "35",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "HIST 313",
@@ -11029,7 +11053,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "S Rasheed",
       "capacity": "35",
-      "available": "2"
+      "available": "3"
     },
     {
       "course_code": "SOCL 335",
