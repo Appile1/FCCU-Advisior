@@ -13054,5 +13054,43 @@
     "all_courses": [
       "CSCS 105"
     ]
+  },
+  {
+    "name": "N Shahid",
+    "departments": [
+      "DATA"
+    ],
+    "current_courses": [
+      {
+        "course_code": "DATA 104",
+        "section": "B",
+        "course_name": "Calculus 1",
+        "schedule": "M W F | 12:00 - 12:50",
+        "classroom": "SBLOCKS412",
+        "unique": "DATA 104/B"
+      }
+    ],
+    "all_courses": [
+      "DATA 104"
+    ]
+  },
+  {
+    "name": "F Ibraheem",
+    "departments": [
+      "DATA"
+    ],
+    "current_courses": [
+      {
+        "course_code": "DATA 104",
+        "section": "C",
+        "course_name": "Calculus 1",
+        "schedule": "M W F | 09:00 - 09:50",
+        "classroom": "SBLOCKS312",
+        "unique": "DATA 104/C"
+      }
+    ],
+    "all_courses": [
+      "DATA 104"
+    ]
   }
 ]

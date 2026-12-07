@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 989,
+  "total_courses": 991,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -1165,7 +1165,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "26"
+      "available": "25"
     },
     {
       "course_code": "BUSN 250",
@@ -1777,7 +1777,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "M Q Khan",
       "capacity": "30",
-      "available": "1"
+      "available": "2"
     },
     {
       "course_code": "BUSN 484",
@@ -1957,7 +1957,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "Q Zafar",
       "capacity": "30",
-      "available": "5"
+      "available": "6"
     },
     {
       "course_code": "BUSN 498",
@@ -4216,6 +4216,30 @@
       "available": "0"
     },
     {
+      "course_code": "DATA 104",
+      "section": "B",
+      "unique": "DATA 104/B",
+      "course_name": "Calculus 1",
+      "credits": "3.00",
+      "classroom": "SBLOCKS412",
+      "schedule_raw": "M W F | 12:00 - 12:50",
+      "instructor": "N Shahid",
+      "capacity": "5",
+      "available": "5"
+    },
+    {
+      "course_code": "DATA 104",
+      "section": "C",
+      "unique": "DATA 104/C",
+      "course_name": "Calculus 1",
+      "credits": "3.00",
+      "classroom": "SBLOCKS312",
+      "schedule_raw": "M W F | 09:00 - 09:50",
+      "instructor": "F Ibraheem",
+      "capacity": "5",
+      "available": "5"
+    },
+    {
       "course_code": "DATA 201",
       "section": "A",
       "unique": "DATA 201/A",
@@ -4861,7 +4885,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "G Shabbir",
       "capacity": "35",
-      "available": "28"
+      "available": "27"
     },
     {
       "course_code": "ECON 400",
@@ -4885,7 +4909,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "M Tahir",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "ECON 406",
@@ -5125,7 +5149,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "M Raza",
       "capacity": "35",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "EDUC 120",
@@ -8184,8 +8208,8 @@
       "classroom": "SBLOCKS412",
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "N Shahid",
-      "capacity": "35",
-      "available": "12"
+      "capacity": "30",
+      "available": "7"
     },
     {
       "course_code": "MATH 102",
@@ -8196,8 +8220,8 @@
       "classroom": "SBLOCKS312",
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "F Ibraheem",
-      "capacity": "35",
-      "available": "19"
+      "capacity": "30",
+      "available": "14"
     },
     {
       "course_code": "MATH 103",
@@ -8821,7 +8845,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "S. Zehra",
       "capacity": "35",
-      "available": "14"
+      "available": "13"
     },
     {
       "course_code": "MCOM 403",
