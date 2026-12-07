@@ -913,7 +913,7 @@
       "schedule_raw": "M W | 10:00 - 10:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "4"
+      "available": "3"
     },
     {
       "course_code": "BUSN 220",
@@ -3193,7 +3193,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "M Mushtaq",
       "capacity": "150",
-      "available": "43"
+      "available": "42"
     },
     {
       "course_code": "CPPG 101",
@@ -4945,7 +4945,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "G Shabbir",
       "capacity": "35",
-      "available": "30"
+      "available": "29"
     },
     {
       "course_code": "ECON 499A",
