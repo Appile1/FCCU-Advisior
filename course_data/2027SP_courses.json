@@ -1969,7 +1969,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "Q Zafar",
       "capacity": "30",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 498",
@@ -6697,7 +6697,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "9"
+      "available": "8"
     },
     {
       "course_code": "FREN 102",
@@ -10381,7 +10381,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "R Zahir",
       "capacity": "35",
-      "available": "6"
+      "available": "5"
     },
     {
       "course_code": "PSYC 310",
@@ -11929,7 +11929,7 @@
       "schedule_raw": "W | 17:00 - 20:00",
       "instructor": "M Tahir",
       "capacity": "25",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "URDU 510",
@@ -11941,7 +11941,7 @@
       "schedule_raw": "R | 16:00 - 19:00",
       "instructor": "A Samuel",
       "capacity": "25",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "URDU 511",
