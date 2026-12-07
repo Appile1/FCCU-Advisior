@@ -5665,7 +5665,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "A Wasim",
       "capacity": "25",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ENGL 108",
@@ -7945,7 +7945,7 @@
       "schedule_raw": "M | 16:00 - 16:50 | F | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "ISLM 104",
@@ -11233,7 +11233,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "J parra",
       "capacity": "20",
-      "available": "4"
+      "available": "5"
     },
     {
       "course_code": "SPAN 101",
@@ -11413,7 +11413,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "S Bashir",
       "capacity": "15",
-      "available": "4"
+      "available": "5"
     },
     {
       "course_code": "STAT 206",
