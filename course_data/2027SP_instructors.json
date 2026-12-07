@@ -4159,6 +4159,14 @@
         "unique": "FREN 101/D"
       },
       {
+        "course_code": "FREN 101",
+        "section": "E",
+        "course_name": "French 1",
+        "schedule": "M W F | 12:00 - 12:50",
+        "classroom": "EBLOCKE139",
+        "unique": "FREN 101/E"
+      },
+      {
         "course_code": "FREN 102",
         "section": "A",
         "course_name": "French II",
@@ -8206,8 +8214,8 @@
         "course_code": "SPAN 101",
         "section": "A",
         "course_name": "Spanish I",
-        "schedule": "M W F | 12:00 - 12:50",
-        "classroom": "EBLOCKE139",
+        "schedule": "M W F | 16:00 - 16:50",
+        "classroom": "SBLOCKS112",
         "unique": "SPAN 101/A"
       },
       {
