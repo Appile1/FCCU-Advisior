@@ -1765,7 +1765,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "M Q Khan",
       "capacity": "30",
-      "available": "8"
+      "available": "9"
     },
     {
       "course_code": "BUSN 484",
@@ -1777,7 +1777,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "M Q Khan",
       "capacity": "30",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "BUSN 484",
@@ -1873,7 +1873,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "BUSN 490",
@@ -1897,7 +1897,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 490",
@@ -2617,7 +2617,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "Z Kexin",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "CHIN 101",
@@ -8737,7 +8737,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "14"
+      "available": "13"
     },
     {
       "course_code": "MCOM 105",
@@ -11869,7 +11869,7 @@
       "schedule_raw": "M | 16:00 - 19:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "URDU 502",
@@ -11881,7 +11881,7 @@
       "schedule_raw": "T | 16:00 - 19:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "URDU 504",
@@ -11893,7 +11893,7 @@
       "schedule_raw": "W | 16:00 - 19:00",
       "instructor": "A Samuel",
       "capacity": "25",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "URDU 505",
@@ -11953,7 +11953,7 @@
       "schedule_raw": "R | 17:00 - 20:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "URDU 517",
