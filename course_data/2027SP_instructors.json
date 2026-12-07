@@ -6014,6 +6014,14 @@
     ],
     "current_courses": [
       {
+        "course_code": "MCOM 101",
+        "section": "G",
+        "course_name": "Intro to Com Studies",
+        "schedule": "M W F | 16:00 - 16:50",
+        "classroom": "EBLOCKE041",
+        "unique": "MCOM 101/G"
+      },
+      {
         "course_code": "MCOM 105",
         "section": "B",
         "course_name": "Media & Information",
