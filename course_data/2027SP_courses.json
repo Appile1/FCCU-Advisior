@@ -1777,7 +1777,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "M Q Khan",
       "capacity": "30",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "BUSN 484",
@@ -1789,7 +1789,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "U Javaid",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 484",
@@ -5137,7 +5137,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "M Raza",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "EDUC 120",
@@ -5185,7 +5185,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "S Burhan",
       "capacity": "35",
-      "available": "10"
+      "available": "11"
     },
     {
       "course_code": "EDUC 120",
@@ -6349,7 +6349,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "34"
+      "available": "33"
     },
     {
       "course_code": "ENVR 260",
@@ -6421,7 +6421,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Machado",
       "capacity": "35",
-      "available": "30"
+      "available": "29"
     },
     {
       "course_code": "ENVR 404",
@@ -6601,7 +6601,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "20"
+      "available": "18"
     },
     {
       "course_code": "FREN 102",
@@ -8017,7 +8017,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "N Justin",
       "capacity": "35",
-      "available": "27"
+      "available": "28"
     },
     {
       "course_code": "LING 304",
@@ -11125,7 +11125,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "J parra",
       "capacity": "20",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "SPAN 101",
