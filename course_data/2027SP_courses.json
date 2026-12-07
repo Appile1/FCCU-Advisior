@@ -4225,7 +4225,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "N Shahid",
       "capacity": "5",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "DATA 104",
@@ -4453,7 +4453,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "2"
+      "available": "3"
     },
     {
       "course_code": "ECON 100",
@@ -7057,7 +7057,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "K Shafiqu",
       "capacity": "35",
-      "available": "10"
+      "available": "11"
     },
     {
       "course_code": "GEOG 101",
@@ -8737,7 +8737,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "3"
+      "available": "1"
     },
     {
       "course_code": "MCOM 105",
@@ -11233,7 +11233,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "J parra",
       "capacity": "20",
-      "available": "6"
+      "available": "5"
     },
     {
       "course_code": "SPAN 101",
