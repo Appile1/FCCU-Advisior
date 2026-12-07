@@ -4225,7 +4225,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "N Shahid",
       "capacity": "5",
-      "available": "4"
+      "available": "3"
     },
     {
       "course_code": "DATA 104",
@@ -4429,7 +4429,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "T Ahmed",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ECON 100",
@@ -11797,7 +11797,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A Virk",
       "capacity": "35",
-      "available": "2"
+      "available": "3"
     },
     {
       "course_code": "URDU 106",
