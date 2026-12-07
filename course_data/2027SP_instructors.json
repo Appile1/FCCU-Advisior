@@ -8236,7 +8236,16 @@
     "departments": [
       "STAT"
     ],
-    "current_courses": [],
+    "current_courses": [
+      {
+        "course_code": "STAT 313",
+        "section": "A",
+        "course_name": "Operation Research",
+        "schedule": "T R | 11:00 - 12:15",
+        "classroom": "SBLOCKS412",
+        "unique": "STAT 313/A"
+      }
+    ],
     "all_courses": [
       "STAT 313"
     ]
@@ -9182,14 +9191,6 @@
       "DATA"
     ],
     "current_courses": [
-      {
-        "course_code": "DATA 104",
-        "section": "A",
-        "course_name": "Calculus 1",
-        "schedule": "M W F | 11:00 - 11:50",
-        "classroom": "SBLOCKS410",
-        "unique": "DATA 104/A"
-      },
       {
         "course_code": "DATA 303",
         "section": "A",
@@ -10987,16 +10988,7 @@
     "departments": [
       "STAT"
     ],
-    "current_courses": [
-      {
-        "course_code": "STAT 313",
-        "section": "A",
-        "course_name": "Operation Research",
-        "schedule": "T R | 11:00 - 12:15",
-        "classroom": "SBLOCKS412",
-        "unique": "STAT 313/A"
-      }
-    ],
+    "current_courses": [],
     "all_courses": [
       "STAT 313"
     ]
@@ -13061,6 +13053,14 @@
       "DATA"
     ],
     "current_courses": [
+      {
+        "course_code": "DATA 104",
+        "section": "A",
+        "course_name": "Calculus 1",
+        "schedule": "M W F | 11:00 - 11:50",
+        "classroom": "SBLOCKS410",
+        "unique": "DATA 104/A"
+      },
       {
         "course_code": "DATA 104",
         "section": "B",

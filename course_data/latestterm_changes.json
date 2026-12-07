@@ -4406,5 +4406,21 @@
     "section": "C",
     "instructor": "F Ibraheem",
     "timestamp": "2026-12-07T09:15:49.661702+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for DATA 104 (A): TBD → N Shahid",
+    "course_code": "DATA 104",
+    "section": "A",
+    "instructor": "N Shahid",
+    "timestamp": "2026-12-07T09:20:43.089302+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for STAT 313 (A): N Shahid → K Azhar",
+    "course_code": "STAT 313",
+    "section": "A",
+    "instructor": "K Azhar",
+    "timestamp": "2026-12-07T09:20:43.089481+00:00"
   }
 ]
