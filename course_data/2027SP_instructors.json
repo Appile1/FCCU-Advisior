@@ -3811,6 +3811,14 @@
         "unique": "ENGL 303/A"
       },
       {
+        "course_code": "ENGL 611",
+        "section": "A",
+        "course_name": "Dystopian Fiction",
+        "schedule": "T | 16:00 - 19:00",
+        "classroom": "EBLOCKE206",
+        "unique": "ENGL 611/A"
+      },
+      {
         "course_code": "ENGL 699A",
         "section": "E",
         "course_name": "Thesis and Viva",
@@ -3822,6 +3830,7 @@
     "all_courses": [
       "ENGL 201",
       "ENGL 303",
+      "ENGL 611",
       "ENGL 699A"
     ]
   },
@@ -10542,6 +10551,14 @@
         "schedule": "W | 16:00 - 19:00",
         "classroom": "EBLOCKE222",
         "unique": "ENGL 517/A"
+      },
+      {
+        "course_code": "ENGL 615",
+        "section": "A",
+        "course_name": "British Women Writer",
+        "schedule": "T | 16:00 - 19:00",
+        "classroom": "EBLOCKE222",
+        "unique": "ENGL 615/A"
       }
     ],
     "all_courses": [
@@ -10550,7 +10567,8 @@
       "ENGL 310",
       "ENGL 400",
       "ENGL 403",
-      "ENGL 517"
+      "ENGL 517",
+      "ENGL 615"
     ]
   },
   {
@@ -10574,11 +10592,20 @@
         "schedule": "T R | 11:00 - 12:15",
         "classroom": "EBLOCKE222",
         "unique": "ENGL 445/A"
+      },
+      {
+        "course_code": "ENGL 618",
+        "section": "A",
+        "course_name": "Aesthetics & Poetry",
+        "schedule": "R | 16:00 - 19:00",
+        "classroom": "EBLOCKE206",
+        "unique": "ENGL 618/A"
       }
     ],
     "all_courses": [
       "ENGL 315",
-      "ENGL 445"
+      "ENGL 445",
+      "ENGL 618"
     ]
   },
   {

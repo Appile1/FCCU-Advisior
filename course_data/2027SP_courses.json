@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 994,
+  "total_courses": 997,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -1993,7 +1993,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "M Q Khan",
       "capacity": "30",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 498",
@@ -2977,7 +2977,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "N Nazar",
       "capacity": "35",
-      "available": "30"
+      "available": "29"
     },
     {
       "course_code": "COMP 303",
@@ -6256,6 +6256,42 @@
       "available": "35"
     },
     {
+      "course_code": "ENGL 611",
+      "section": "A",
+      "unique": "ENGL 611/A",
+      "course_name": "Dystopian Fiction",
+      "credits": "3.00",
+      "classroom": "EBLOCKE206",
+      "schedule_raw": "T | 16:00 - 19:00",
+      "instructor": "Quratulaen",
+      "capacity": "35",
+      "available": "35"
+    },
+    {
+      "course_code": "ENGL 615",
+      "section": "A",
+      "unique": "ENGL 615/A",
+      "course_name": "British Women Writer",
+      "credits": "3.00",
+      "classroom": "EBLOCKE222",
+      "schedule_raw": "T | 16:00 - 19:00",
+      "instructor": "TBD",
+      "capacity": "35",
+      "available": "35"
+    },
+    {
+      "course_code": "ENGL 618",
+      "section": "A",
+      "unique": "ENGL 618/A",
+      "course_name": "Aesthetics & Poetry",
+      "credits": "3.00",
+      "classroom": "EBLOCKE206",
+      "schedule_raw": "R | 16:00 - 19:00",
+      "instructor": "S Maqbool",
+      "capacity": "25",
+      "available": "25"
+    },
+    {
       "course_code": "ENGL 699A",
       "section": "E",
       "unique": "ENGL 699A/E",
@@ -6661,7 +6697,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "TBD",
       "capacity": "20",
-      "available": "12"
+      "available": "11"
     },
     {
       "course_code": "FREN 102",
