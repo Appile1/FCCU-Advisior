@@ -1045,7 +1045,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "M Habib",
       "capacity": "35",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "BUSN 225",
@@ -4045,7 +4045,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "N Ashraf",
       "capacity": "35",
-      "available": "14"
+      "available": "15"
     },
     {
       "course_code": "CSCS 470",
@@ -7393,7 +7393,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "U Ibad",
       "capacity": "35",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "HIST 312",
@@ -7417,7 +7417,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "S Sumbal",
       "capacity": "35",
-      "available": "28"
+      "available": "27"
     },
     {
       "course_code": "HIST 315",
@@ -8628,8 +8628,8 @@
       "classroom": "SBLOCKS412",
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "K Azhar",
-      "capacity": "20",
-      "available": "0"
+      "capacity": "30",
+      "available": "10"
     },
     {
       "course_code": "MATH 307",
@@ -11520,8 +11520,8 @@
       "classroom": "SBLOCKS412",
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "K Azhar",
-      "capacity": "15",
-      "available": "14"
+      "capacity": "5",
+      "available": "4"
     },
     {
       "course_code": "STAT 317",
