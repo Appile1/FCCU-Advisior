@@ -913,7 +913,7 @@
       "schedule_raw": "M W | 10:00 - 10:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "3"
+      "available": "2"
     },
     {
       "course_code": "BUSN 220",
@@ -2641,7 +2641,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "M Wei",
       "capacity": "20",
-      "available": "11"
+      "available": "10"
     },
     {
       "course_code": "COMP 102",
