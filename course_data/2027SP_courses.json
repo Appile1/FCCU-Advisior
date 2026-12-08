@@ -937,7 +937,7 @@
       "schedule_raw": "M W | 12:00 - 12:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "6"
+      "available": "5"
     },
     {
       "course_code": "BUSN 220",
@@ -2317,7 +2317,7 @@
       "schedule_raw": "T R | 09:30 - 10:45 | T | 11:00 - 12:50",
       "instructor": "D Ahmed",
       "capacity": "25",
-      "available": "12"
+      "available": "11"
     },
     {
       "course_code": "CHEM 170",
