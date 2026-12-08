@@ -11450,14 +11450,6 @@
       },
       {
         "course_code": "BUSN 490",
-        "section": "B",
-        "course_name": "Analysis of Inst",
-        "schedule": "M W F | 12:00 - 12:50",
-        "classroom": "EBLOCKE345",
-        "unique": "BUSN 490/B"
-      },
-      {
-        "course_code": "BUSN 490",
         "section": "D",
         "course_name": "Analysis of Inst",
         "schedule": "M W F | 15:00 - 15:50",
@@ -13154,6 +13146,25 @@
     ],
     "all_courses": [
       "DATA 104"
+    ]
+  },
+  {
+    "name": "S Ephraim",
+    "departments": [
+      "BUSN"
+    ],
+    "current_courses": [
+      {
+        "course_code": "BUSN 490",
+        "section": "B",
+        "course_name": "Analysis of Inst",
+        "schedule": "M W F | 12:00 - 12:50",
+        "classroom": "EBLOCKE345",
+        "unique": "BUSN 490/B"
+      }
+    ],
+    "all_courses": [
+      "BUSN 490"
     ]
   }
 ]

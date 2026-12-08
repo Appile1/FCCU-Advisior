@@ -4526,5 +4526,13 @@
     "section": "O",
     "instructor": "A Zia",
     "timestamp": "2026-12-08T10:15:45.343916+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 490 (B): TBD → S Ephraim",
+    "course_code": "BUSN 490",
+    "section": "B",
+    "instructor": "S Ephraim",
+    "timestamp": "2026-12-08T10:50:44.173774+00:00"
   }
 ]
