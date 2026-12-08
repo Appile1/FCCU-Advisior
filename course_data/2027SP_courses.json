@@ -1789,7 +1789,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "U Javaid",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 484",
@@ -8593,7 +8593,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "S Malik",
       "capacity": "35",
-      "available": "30"
+      "available": "29"
     },
     {
       "course_code": "MATH 302",
@@ -8641,7 +8641,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "B Haq",
       "capacity": "35",
-      "available": "31"
+      "available": "30"
     },
     {
       "course_code": "MATH 310",
@@ -8653,7 +8653,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "F Ibraheem",
       "capacity": "35",
-      "available": "30"
+      "available": "29"
     },
     {
       "course_code": "MATH 313",
@@ -8665,7 +8665,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "W Hussain",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "MATH 316",
