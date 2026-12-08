@@ -313,7 +313,7 @@
       "schedule_raw": "T R | 08:00 - 09:15 | F | 14:00 - 16:00",
       "instructor": "S Ali",
       "capacity": "35",
-      "available": "4"
+      "available": "5"
     },
     {
       "course_code": "BIOT 307",
@@ -337,7 +337,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50 | F | 14:00 - 15:50",
       "instructor": "M Yousaf",
       "capacity": "35",
-      "available": "7"
+      "available": "6"
     },
     {
       "course_code": "BIOT 314",
@@ -7093,7 +7093,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "A Iqbal",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "GEOG 202",
