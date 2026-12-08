@@ -8269,7 +8269,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "S Malik",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "MATH 102",
@@ -10153,7 +10153,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "U Rizwan",
       "capacity": "35",
-      "available": "18"
+      "available": "19"
     },
     {
       "course_code": "PSYC 180",
@@ -10273,7 +10273,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "I Batool",
       "capacity": "35",
-      "available": "13"
+      "available": "12"
     },
     {
       "course_code": "PSYC 290",
@@ -10393,7 +10393,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "U Ilyas",
       "capacity": "35",
-      "available": "10"
+      "available": "11"
     },
     {
       "course_code": "PSYC 310",
@@ -11809,7 +11809,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A Virk",
       "capacity": "35",
-      "available": "5"
+      "available": "4"
     },
     {
       "course_code": "URDU 106",
