@@ -4510,5 +4510,21 @@
     "section": "B",
     "instructor": "I yusuf",
     "timestamp": "2026-12-08T10:10:46.566457+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 305 (A): TBD → S Hamid",
+    "course_code": "BUSN 305",
+    "section": "A",
+    "instructor": "S Hamid",
+    "timestamp": "2026-12-08T10:15:45.343824+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for ENGL 108 (O): TBD → A Zia",
+    "course_code": "ENGL 108",
+    "section": "O",
+    "instructor": "A Zia",
+    "timestamp": "2026-12-08T10:15:45.343916+00:00"
   }
 ]
