@@ -613,7 +613,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 160",
@@ -685,7 +685,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "9"
+      "available": "8"
     },
     {
       "course_code": "BUSN 160",
@@ -815,7 +815,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE328",
       "schedule_raw": "T R | 14:00 - 15:15",
-      "instructor": "A Ali Shah",
+      "instructor": "TBD",
       "capacity": "35",
       "available": "20"
     },
@@ -839,7 +839,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE343",
       "schedule_raw": "M W F | 10:00 - 10:50",
-      "instructor": "TBD",
+      "instructor": "A Ali Shah",
       "capacity": "35",
       "available": "25"
     },
@@ -2111,7 +2111,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE323",
       "schedule_raw": "T R | 11:30 - 12:45",
-      "instructor": "W Khan",
+      "instructor": "A Ramish",
       "capacity": "35",
       "available": "35"
     },
@@ -2123,7 +2123,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE324",
       "schedule_raw": "M W | 11:30 - 12:45",
-      "instructor": "A Ali Shah",
+      "instructor": "I yusuf",
       "capacity": "35",
       "available": "35"
     },
@@ -3421,7 +3421,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "M Ali",
       "capacity": "35",
-      "available": "18"
+      "available": "19"
     },
     {
       "course_code": "CRIM 460",
@@ -11821,7 +11821,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "Q Hayat",
       "capacity": "35",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "URDU 208",

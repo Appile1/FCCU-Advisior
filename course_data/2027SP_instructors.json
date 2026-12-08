@@ -11186,11 +11186,11 @@
       },
       {
         "course_code": "BUSN 206",
-        "section": "J",
+        "section": "H",
         "course_name": "Mgt. Acc. & Control",
-        "schedule": "M W F | 10:00 - 10:50",
-        "classroom": "EBLOCKE343",
-        "unique": "BUSN 206/J"
+        "schedule": "T R | 14:00 - 15:15",
+        "classroom": "EBLOCKE328",
+        "unique": "BUSN 206/H"
       },
       {
         "course_code": "BUSN 206",
@@ -11701,6 +11701,14 @@
         "schedule": "M W F | 10:00 - 10:50",
         "classroom": "EBLOCKE213",
         "unique": "BUSN 469/B"
+      },
+      {
+        "course_code": "BUSN 560",
+        "section": "B",
+        "course_name": "OPERATIONS MGMT",
+        "schedule": "M W | 11:30 - 12:45",
+        "classroom": "EBLOCKE324",
+        "unique": "BUSN 560/B"
       }
     ],
     "all_courses": [
@@ -11842,19 +11850,19 @@
     "current_courses": [
       {
         "course_code": "BUSN 206",
-        "section": "H",
-        "course_name": "Mgt. Acc. & Control",
-        "schedule": "T R | 14:00 - 15:15",
-        "classroom": "EBLOCKE328",
-        "unique": "BUSN 206/H"
-      },
-      {
-        "course_code": "BUSN 206",
         "section": "I",
         "course_name": "Mgt. Acc. & Control",
         "schedule": "M W F | 12:00 - 12:50",
         "classroom": "EBLOCKE332",
         "unique": "BUSN 206/I"
+      },
+      {
+        "course_code": "BUSN 206",
+        "section": "J",
+        "course_name": "Mgt. Acc. & Control",
+        "schedule": "M W F | 10:00 - 10:50",
+        "classroom": "EBLOCKE343",
+        "unique": "BUSN 206/J"
       },
       {
         "course_code": "BUSN 206",
@@ -11871,14 +11879,6 @@
         "schedule": "T R | 10:00 - 11:15",
         "classroom": "EBLOCKE324",
         "unique": "BUSN 506/B"
-      },
-      {
-        "course_code": "BUSN 560",
-        "section": "B",
-        "course_name": "OPERATIONS MGMT",
-        "schedule": "M W | 11:30 - 12:45",
-        "classroom": "EBLOCKE324",
-        "unique": "BUSN 560/B"
       }
     ],
     "all_courses": [
@@ -12540,14 +12540,6 @@
         "unique": "BUSN 506/A"
       },
       {
-        "course_code": "BUSN 560",
-        "section": "A",
-        "course_name": "OPERATIONS MGMT",
-        "schedule": "T R | 11:30 - 12:45",
-        "classroom": "EBLOCKE323",
-        "unique": "BUSN 560/A"
-      },
-      {
         "course_code": "BUSN 605",
         "section": "A",
         "course_name": "MGMT CONTROL SYSTEM",
@@ -12576,7 +12568,16 @@
     "departments": [
       "BUSN"
     ],
-    "current_courses": [],
+    "current_courses": [
+      {
+        "course_code": "BUSN 560",
+        "section": "A",
+        "course_name": "OPERATIONS MGMT",
+        "schedule": "T R | 11:30 - 12:45",
+        "classroom": "EBLOCKE323",
+        "unique": "BUSN 560/A"
+      }
+    ],
     "all_courses": [
       "BUSN 560"
     ]

@@ -4478,5 +4478,37 @@
     "section": "G",
     "instructor": "TBD",
     "timestamp": "2026-12-07T11:00:57.387020+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 206 (H): A Ali Shah → TBD",
+    "course_code": "BUSN 206",
+    "section": "H",
+    "instructor": "TBD",
+    "timestamp": "2026-12-08T10:10:46.566403+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 206 (J): TBD → A Ali Shah",
+    "course_code": "BUSN 206",
+    "section": "J",
+    "instructor": "A Ali Shah",
+    "timestamp": "2026-12-08T10:10:46.566422+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 560 (A): W Khan → A Ramish",
+    "course_code": "BUSN 560",
+    "section": "A",
+    "instructor": "A Ramish",
+    "timestamp": "2026-12-08T10:10:46.566445+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for BUSN 560 (B): A Ali Shah → I yusuf",
+    "course_code": "BUSN 560",
+    "section": "B",
+    "instructor": "I yusuf",
+    "timestamp": "2026-12-08T10:10:46.566457+00:00"
   }
 ]
