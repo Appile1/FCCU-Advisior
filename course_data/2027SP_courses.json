@@ -6361,7 +6361,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50 | M | 11:00 - 12:50",
       "instructor": "S Jelani",
       "capacity": "10",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "ENVR 160",
@@ -7489,7 +7489,7 @@
       "schedule_raw": "M W | 16:00 - 17:00",
       "instructor": "TBD",
       "capacity": "25",
-      "available": "4"
+      "available": "3"
     },
     {
       "course_code": "HPED 107",
@@ -7945,7 +7945,7 @@
       "schedule_raw": "M | 16:00 - 16:50 | F | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ISLM 104",
