@@ -7489,7 +7489,7 @@
       "schedule_raw": "M W | 16:00 - 17:00",
       "instructor": "TBD",
       "capacity": "25",
-      "available": "3"
+      "available": "4"
     },
     {
       "course_code": "HPED 107",
@@ -7885,7 +7885,7 @@
       "schedule_raw": "W F | 08:00 - 08:50",
       "instructor": "A Naeem",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ISLM 101",
@@ -8113,7 +8113,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "N Justin",
       "capacity": "35",
-      "available": "30"
+      "available": "29"
     },
     {
       "course_code": "LING 304",
@@ -8281,7 +8281,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "N Shahid",
       "capacity": "30",
-      "available": "7"
+      "available": "8"
     },
     {
       "course_code": "MATH 102",
