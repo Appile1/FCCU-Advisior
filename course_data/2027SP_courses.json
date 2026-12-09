@@ -517,7 +517,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "8"
+      "available": "7"
     },
     {
       "course_code": "BUSN 121",
@@ -4591,7 +4591,7 @@
       "course_code": "ECON 201",
       "section": "A",
       "unique": "ECON 201/A",
-      "course_name": "Microeconomics  II",
+      "course_name": "Intermediate Microeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE203",
       "schedule_raw": "T R | 12:30 - 13:45",
@@ -4603,7 +4603,7 @@
       "course_code": "ECON 201",
       "section": "B",
       "unique": "ECON 201/B",
-      "course_name": "Microeconomics  II",
+      "course_name": "Intermediate Microeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE041",
       "schedule_raw": "T R | 12:30 - 13:45",
@@ -4615,7 +4615,7 @@
       "course_code": "ECON 202",
       "section": "A",
       "unique": "ECON 202/A",
-      "course_name": "Macroeconomics II",
+      "course_name": "Intermediate Macroeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE203",
       "schedule_raw": "M W F | 10:00 - 10:50",
@@ -4627,7 +4627,7 @@
       "course_code": "ECON 202",
       "section": "B",
       "unique": "ECON 202/B",
-      "course_name": "Macroeconomics II",
+      "course_name": "Intermediate Macroeconomics",
       "credits": "3.00",
       "classroom": "EBLOCKE204",
       "schedule_raw": "T R | 15:30 - 16:45",
@@ -8089,7 +8089,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "R John",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "LING 217",
@@ -9037,7 +9037,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "6"
+      "available": "5"
     },
     {
       "course_code": "MCOM 512",
@@ -11665,7 +11665,7 @@
       "schedule_raw": "M | 14:00 - 16:00",
       "instructor": "S Iqbal",
       "capacity": "35",
-      "available": "13"
+      "available": "12"
     },
     {
       "course_code": "URDU 101",
