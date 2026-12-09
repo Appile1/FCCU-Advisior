@@ -1957,7 +1957,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "Q Zafar",
       "capacity": "30",
-      "available": "3"
+      "available": "2"
     },
     {
       "course_code": "BUSN 498",
@@ -2305,7 +2305,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50 | M | 11:00 - 12:50",
       "instructor": "S Jelani",
       "capacity": "25",
-      "available": "13"
+      "available": "12"
     },
     {
       "course_code": "CHEM 160",
@@ -7057,7 +7057,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "K Shafiqu",
       "capacity": "35",
-      "available": "10"
+      "available": "11"
     },
     {
       "course_code": "GEOG 101",
@@ -7105,7 +7105,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A Iqbal",
       "capacity": "35",
-      "available": "19"
+      "available": "20"
     },
     {
       "course_code": "GEOG 210",
