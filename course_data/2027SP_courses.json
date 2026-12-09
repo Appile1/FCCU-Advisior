@@ -925,7 +925,7 @@
       "schedule_raw": "M W | 11:00 - 11:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "2"
+      "available": "3"
     },
     {
       "course_code": "BUSN 220",
@@ -1693,7 +1693,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "18"
+      "available": "19"
     },
     {
       "course_code": "BUSN 401",
@@ -8461,7 +8461,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "K Azhar",
       "capacity": "35",
-      "available": "9"
+      "available": "8"
     },
     {
       "course_code": "MATH 111",
@@ -8929,7 +8929,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "S. Zehra",
       "capacity": "35",
-      "available": "12"
+      "available": "11"
     },
     {
       "course_code": "MCOM 403",
