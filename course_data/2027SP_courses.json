@@ -925,7 +925,7 @@
       "schedule_raw": "M W | 11:00 - 11:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "2"
+      "available": "3"
     },
     {
       "course_code": "BUSN 220",
@@ -4213,7 +4213,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "N Shahid",
       "capacity": "15",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "DATA 104",
@@ -6361,7 +6361,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50 | M | 11:00 - 12:50",
       "instructor": "S Jelani",
       "capacity": "10",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ENVR 160",
@@ -7141,7 +7141,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "K Shakrul",
       "capacity": "35",
-      "available": "22"
+      "available": "23"
     },
     {
       "course_code": "GEOG 222",
