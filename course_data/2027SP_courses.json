@@ -2305,7 +2305,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50 | M | 11:00 - 12:50",
       "instructor": "S Jelani",
       "capacity": "25",
-      "available": "12"
+      "available": "11"
     },
     {
       "course_code": "CHEM 160",
@@ -5233,7 +5233,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "5"
+      "available": "3"
     },
     {
       "course_code": "EDUC 120",
@@ -6229,7 +6229,7 @@
       "schedule_raw": "W | 16:00 - 19:00",
       "instructor": "F Syeda",
       "capacity": "25",
-      "available": "24"
+      "available": "23"
     },
     {
       "course_code": "ENGL 517",
@@ -10033,7 +10033,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "S Majeed",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "PSYC 100",
@@ -10669,7 +10669,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "S Anthoney",
       "capacity": "35",
-      "available": "11"
+      "available": "10"
     },
     {
       "course_code": "PSYC 440",
