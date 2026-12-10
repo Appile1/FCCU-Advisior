@@ -2641,7 +2641,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "M Wei",
       "capacity": "20",
-      "available": "8"
+      "available": "7"
     },
     {
       "course_code": "COMP 102",
@@ -7381,7 +7381,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "F Masih",
       "capacity": "35",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "HIST 308",
