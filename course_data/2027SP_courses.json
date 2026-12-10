@@ -517,7 +517,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "8"
+      "available": "7"
     },
     {
       "course_code": "BUSN 121",
@@ -589,7 +589,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 121",
@@ -11377,7 +11377,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "I Naqvi",
       "capacity": "35",
-      "available": "2"
+      "available": "3"
     },
     {
       "course_code": "STAT 115",
@@ -11905,7 +11905,7 @@
       "schedule_raw": "M | 17:00 - 20:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "20"
+      "available": "19"
     },
     {
       "course_code": "URDU 506",
@@ -11917,7 +11917,7 @@
       "schedule_raw": "T | 17:00 - 20:00",
       "instructor": "A Virk",
       "capacity": "25",
-      "available": "20"
+      "available": "19"
     },
     {
       "course_code": "URDU 507",
@@ -11929,7 +11929,7 @@
       "schedule_raw": "W | 17:00 - 20:00",
       "instructor": "M Tahir",
       "capacity": "25",
-      "available": "19"
+      "available": "18"
     },
     {
       "course_code": "URDU 510",
@@ -11941,7 +11941,7 @@
       "schedule_raw": "R | 16:00 - 19:00",
       "instructor": "A Samuel",
       "capacity": "25",
-      "available": "20"
+      "available": "19"
     },
     {
       "course_code": "URDU 511",
