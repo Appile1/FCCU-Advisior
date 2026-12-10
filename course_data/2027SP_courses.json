@@ -4453,7 +4453,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "3"
+      "available": "2"
     },
     {
       "course_code": "ECON 100",
@@ -11905,7 +11905,7 @@
       "schedule_raw": "M | 17:00 - 20:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "URDU 506",
@@ -11917,7 +11917,7 @@
       "schedule_raw": "T | 17:00 - 20:00",
       "instructor": "A Virk",
       "capacity": "25",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "URDU 507",
@@ -11929,7 +11929,7 @@
       "schedule_raw": "W | 17:00 - 20:00",
       "instructor": "M Tahir",
       "capacity": "25",
-      "available": "21"
+      "available": "20"
     },
     {
       "course_code": "URDU 510",
@@ -11977,7 +11977,7 @@
       "schedule_raw": "R | 17:00 - 20:00",
       "instructor": "S Ashraf",
       "capacity": "35",
-      "available": "35"
+      "available": "34"
     }
   ]
 }
