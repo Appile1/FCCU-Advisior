@@ -313,7 +313,7 @@
       "schedule_raw": "T R | 08:00 - 09:15 | F | 14:00 - 16:00",
       "instructor": "S Ali",
       "capacity": "35",
-      "available": "6"
+      "available": "5"
     },
     {
       "course_code": "BIOT 307",
@@ -325,7 +325,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "A  Arshad",
       "capacity": "35",
-      "available": "17"
+      "available": "16"
     },
     {
       "course_code": "BIOT 313",
@@ -373,7 +373,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "I Ul Haq",
       "capacity": "35",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "BIOT 411",
