@@ -7285,7 +7285,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Hayat",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "HIST 202",
@@ -8929,7 +8929,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "S. Zehra",
       "capacity": "35",
-      "available": "8"
+      "available": "7"
     },
     {
       "course_code": "MCOM 403",
@@ -11905,7 +11905,7 @@
       "schedule_raw": "M | 17:00 - 20:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "URDU 506",
@@ -11941,7 +11941,7 @@
       "schedule_raw": "R | 16:00 - 19:00",
       "instructor": "A Samuel",
       "capacity": "25",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "URDU 511",
