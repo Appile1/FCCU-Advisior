@@ -85,7 +85,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Naeem",
       "capacity": "35",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "ARTS 303",
@@ -97,7 +97,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Kamran",
       "capacity": "35",
-      "available": "28"
+      "available": "29"
     },
     {
       "course_code": "BIOL 100",
@@ -6721,7 +6721,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "TBD",
       "capacity": "25",
-      "available": "4"
+      "available": "3"
     },
     {
       "course_code": "FSQM 504",
