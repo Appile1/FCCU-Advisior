@@ -373,7 +373,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "I Ul Haq",
       "capacity": "35",
-      "available": "24"
+      "available": "25"
     },
     {
       "course_code": "BIOT 411",
@@ -2281,7 +2281,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50 | W | 14:00 - 15:50",
       "instructor": "M Rashida",
       "capacity": "35",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "CHEM 150",
