@@ -2161,7 +2161,7 @@
       "schedule_raw": "M W | 09:00 - 10:15",
       "instructor": "I Ahmed",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "BUSN 605",
@@ -2173,7 +2173,7 @@
       "schedule_raw": "T R | 11:30 - 12:45",
       "instructor": "W Khan",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "BUSN 625",
@@ -2185,7 +2185,7 @@
       "schedule_raw": "F | 14:00 - 17:00",
       "instructor": "B Usman",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "BUSN 670",
@@ -2197,7 +2197,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "BUSN 692",
@@ -2209,7 +2209,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "W Khan",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "BUSN 695",
@@ -8773,7 +8773,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "MCOM 200",
