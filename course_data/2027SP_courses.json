@@ -397,7 +397,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "N Asghar",
       "capacity": "35",
-      "available": "26"
+      "available": "25"
     },
     {
       "course_code": "BIOT 506",
@@ -2545,7 +2545,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "S Azeem",
       "capacity": "25",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "CHEM 699A",
@@ -2569,7 +2569,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "S Azeem",
       "capacity": "35",
-      "available": "33"
+      "available": "32"
     },
     {
       "course_code": "CHEM 705",
@@ -7513,7 +7513,7 @@
       "schedule_raw": "M W | 16:00 - 16:50",
       "instructor": "S Khaliq",
       "capacity": "35",
-      "available": "10"
+      "available": "11"
     },
     {
       "course_code": "HPED 111",
@@ -7537,7 +7537,7 @@
       "schedule_raw": "T R | 16:00 - 17:00",
       "instructor": "S Khaliq",
       "capacity": "35",
-      "available": "28"
+      "available": "27"
     },
     {
       "course_code": "HPED 150",
@@ -9193,7 +9193,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "G Irfan",
       "capacity": "35",
-      "available": "6"
+      "available": "7"
     },
     {
       "course_code": "PHIL 221",
