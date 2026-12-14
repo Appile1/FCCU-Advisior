@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 996,
+  "total_courses": 998,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -3316,6 +3316,18 @@
       "available": "30"
     },
     {
+      "course_code": "CPPG 649",
+      "section": "A",
+      "unique": "CPPG 649/A",
+      "course_name": "Gender and Population",
+      "credits": "3.00",
+      "classroom": "EBLOCKE002",
+      "schedule_raw": "T | 11:30 - 15:30",
+      "instructor": "S Jafree",
+      "capacity": "30",
+      "available": "30"
+    },
+    {
       "course_code": "CPPG 651",
       "section": "A",
       "unique": "CPPG 651/A",
@@ -3348,6 +3360,18 @@
       "classroom": "EBLOCKE024",
       "schedule_raw": "W | 17:00 - 20:00",
       "instructor": "A Khoso",
+      "capacity": "30",
+      "available": "30"
+    },
+    {
+      "course_code": "CPPG 726",
+      "section": "A",
+      "unique": "CPPG 726/A",
+      "course_name": "Climate Change and Food Security",
+      "credits": "3.00",
+      "classroom": "EBLOCKE024",
+      "schedule_raw": "M | 17:00 - 20:00",
+      "instructor": "TBD",
       "capacity": "30",
       "available": "30"
     },

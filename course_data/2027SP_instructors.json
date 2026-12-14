@@ -1719,13 +1719,23 @@
     "departments": [
       "CPPG"
     ],
-    "current_courses": [],
+    "current_courses": [
+      {
+        "course_code": "CPPG 726",
+        "section": "A",
+        "course_name": "Climate Change and Food Security",
+        "schedule": "M | 17:00 - 20:00",
+        "classroom": "EBLOCKE024",
+        "unique": "CPPG 726/A"
+      }
+    ],
     "all_courses": [
       "CPPG 101",
       "CPPG 111",
       "CPPG 121",
       "CPPG 201",
-      "CPPG 211"
+      "CPPG 211",
+      "CPPG 726"
     ]
   },
   {
@@ -13211,6 +13221,25 @@
     ],
     "all_courses": [
       "CPPG 629"
+    ]
+  },
+  {
+    "name": "S Jafree",
+    "departments": [
+      "CPPG"
+    ],
+    "current_courses": [
+      {
+        "course_code": "CPPG 649",
+        "section": "A",
+        "course_name": "Gender and Population",
+        "schedule": "T | 11:30 - 15:30",
+        "classroom": "EBLOCKE002",
+        "unique": "CPPG 649/A"
+      }
+    ],
+    "all_courses": [
+      "CPPG 649"
     ]
   }
 ]

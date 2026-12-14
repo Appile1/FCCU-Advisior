@@ -4646,5 +4646,21 @@
     "section": "A",
     "instructor": "S Hayat",
     "timestamp": "2026-12-14T06:40:41.358460+00:00"
+  },
+  {
+    "type": "NEW_SECTION",
+    "message": "New section added: CPPG 649 (A) - S Jafree",
+    "course_code": "CPPG 649",
+    "section": "A",
+    "instructor": "S Jafree",
+    "timestamp": "2026-12-14T06:46:38.051253+00:00"
+  },
+  {
+    "type": "NEW_SECTION",
+    "message": "New section added: CPPG 726 (A) - TBD",
+    "course_code": "CPPG 726",
+    "section": "A",
+    "instructor": "TBD",
+    "timestamp": "2026-12-14T06:46:38.051272+00:00"
   }
 ]
