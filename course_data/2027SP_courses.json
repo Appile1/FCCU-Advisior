@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 993,
+  "total_courses": 994,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -3261,9 +3261,21 @@
       "unique": "CPPG 604/A",
       "course_name": "RESEARCH METHODS",
       "credits": "3.00",
-      "classroom": "EBLOCKE024",
-      "schedule_raw": "T | 17:00 - 20:00",
+      "classroom": "EBLOCKE002",
+      "schedule_raw": "M | 17:00 - 20:00",
       "instructor": "A Khoso",
+      "capacity": "30",
+      "available": "30"
+    },
+    {
+      "course_code": "CPPG 610",
+      "section": "A",
+      "unique": "CPPG 610/A",
+      "course_name": "CBA",
+      "credits": "3.00",
+      "classroom": "EBLOCKE002",
+      "schedule_raw": "W | 17:00 - 20:00",
+      "instructor": "F Naru",
       "capacity": "30",
       "available": "30"
     },

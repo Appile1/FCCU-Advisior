@@ -1746,8 +1746,8 @@
         "course_code": "CPPG 604",
         "section": "A",
         "course_name": "RESEARCH METHODS",
-        "schedule": "T | 17:00 - 20:00",
-        "classroom": "EBLOCKE024",
+        "schedule": "M | 17:00 - 20:00",
+        "classroom": "EBLOCKE002",
         "unique": "CPPG 604/A"
       }
     ],
@@ -13152,6 +13152,25 @@
     "all_courses": [
       "CPPG 651",
       "CPPG 676"
+    ]
+  },
+  {
+    "name": "F Naru",
+    "departments": [
+      "CPPG"
+    ],
+    "current_courses": [
+      {
+        "course_code": "CPPG 610",
+        "section": "A",
+        "course_name": "CBA",
+        "schedule": "W | 17:00 - 20:00",
+        "classroom": "EBLOCKE002",
+        "unique": "CPPG 610/A"
+      }
+    ],
+    "all_courses": [
+      "CPPG 610"
     ]
   }
 ]
