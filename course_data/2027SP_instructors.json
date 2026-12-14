@@ -3878,12 +3878,21 @@
         "schedule": "M W | 17:15 - 18:45",
         "classroom": "SBLOCKS424",
         "unique": "ENVR 611/A"
+      },
+      {
+        "course_code": "ENVR 699B",
+        "section": "A",
+        "course_name": "Research",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "ENVR 699B/A"
       }
     ],
     "all_courses": [
       "ENVR 101",
       "ENVR 404",
-      "ENVR 611"
+      "ENVR 611",
+      "ENVR 699B"
     ]
   },
   {
@@ -4047,6 +4056,14 @@
         "unique": "ENVR 602/A"
       },
       {
+        "course_code": "ENVR 699A",
+        "section": "A",
+        "course_name": "Research",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "ENVR 699A/A"
+      },
+      {
         "course_code": "ENVR 699E",
         "section": "A",
         "course_name": "Research",
@@ -4059,6 +4076,7 @@
       "ENVR 252",
       "ENVR 416",
       "ENVR 602",
+      "ENVR 699A",
       "ENVR 699E"
     ]
   },
