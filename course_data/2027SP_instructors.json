@@ -4075,6 +4075,22 @@
         "unique": "ENVR 416/A"
       },
       {
+        "course_code": "ENVR 499A",
+        "section": "A",
+        "course_name": "Project/Research",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "ENVR 499A/A"
+      },
+      {
+        "course_code": "ENVR 499B",
+        "section": "A",
+        "course_name": "Project/Research",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "ENVR 499B/A"
+      },
+      {
         "course_code": "ENVR 602",
         "section": "A",
         "course_name": "Pol Control Techn",
@@ -4110,6 +4126,8 @@
     "all_courses": [
       "ENVR 252",
       "ENVR 416",
+      "ENVR 499A",
+      "ENVR 499B",
       "ENVR 602",
       "ENVR 699A",
       "ENVR 699B",
