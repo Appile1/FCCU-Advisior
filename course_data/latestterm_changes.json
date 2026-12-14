@@ -4622,5 +4622,13 @@
     "section": "A",
     "instructor": "N Khokhar",
     "timestamp": "2026-12-14T06:36:37.666545+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CPPG 619 (A): R Chaudhry → W Azim",
+    "course_code": "CPPG 619",
+    "section": "A",
+    "instructor": "W Azim",
+    "timestamp": "2026-12-14T06:38:34.312813+00:00"
   }
 ]

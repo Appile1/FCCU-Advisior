@@ -1779,11 +1779,20 @@
         "schedule": "M W F | 12:00 - 12:50",
         "classroom": "SBLOCKS213",
         "unique": "CPPG 211/A"
+      },
+      {
+        "course_code": "CPPG 619",
+        "section": "A",
+        "course_name": "Human Development",
+        "schedule": "M | 11:30 - 15:30",
+        "classroom": "EBLOCKE002",
+        "unique": "CPPG 619/A"
       }
     ],
     "all_courses": [
       "CPPG 211",
       "CPPG 606",
+      "CPPG 619",
       "CPPG 622",
       "CPPG 727"
     ]
@@ -1793,16 +1802,7 @@
     "departments": [
       "CPPG"
     ],
-    "current_courses": [
-      {
-        "course_code": "CPPG 619",
-        "section": "A",
-        "course_name": "Human Development",
-        "schedule": "T | 11:30 - 15:30",
-        "classroom": "EBLOCKE024",
-        "unique": "CPPG 619/A"
-      }
-    ],
+    "current_courses": [],
     "all_courses": [
       "CPPG 619",
       "CPPG 644",
