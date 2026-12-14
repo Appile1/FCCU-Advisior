@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 998,
+  "total_courses": 997,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -3674,18 +3674,6 @@
       "instructor": "W Davey",
       "capacity": "25",
       "available": "25"
-    },
-    {
-      "course_code": "CRST 575C",
-      "section": "A",
-      "unique": "CRST 575C/A",
-      "course_name": "Greek Exegesis Ephes",
-      "credits": "3.00",
-      "classroom": "XBLOCKX019",
-      "schedule_raw": "R | 15:00 - 18:00",
-      "instructor": "W Davey",
-      "capacity": "35",
-      "available": "35"
     },
     {
       "course_code": "CSCS 100",
