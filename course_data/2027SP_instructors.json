@@ -3924,12 +3924,21 @@
         "schedule": "M W F | 11:00 - 11:50",
         "classroom": "SBLOCKS424",
         "unique": "ENVR 402/A"
+      },
+      {
+        "course_code": "ENVR 699E",
+        "section": "E",
+        "course_name": "Research",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "ENVR 699E/E"
       }
     ],
     "all_courses": [
       "ENVR 151",
       "ENVR 323",
-      "ENVR 402"
+      "ENVR 402",
+      "ENVR 699E"
     ]
   },
   {
