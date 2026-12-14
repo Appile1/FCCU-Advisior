@@ -4542,5 +4542,45 @@
     "section": "A",
     "instructor": "W Davey",
     "timestamp": "2026-12-14T05:56:40.066353+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CPPG 101 (A): TBD → S Ephraim",
+    "course_code": "CPPG 101",
+    "section": "A",
+    "instructor": "S Ephraim",
+    "timestamp": "2026-12-14T06:28:32.979068+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CPPG 111 (A): TBD → A Khoso",
+    "course_code": "CPPG 111",
+    "section": "A",
+    "instructor": "A Khoso",
+    "timestamp": "2026-12-14T06:28:32.979089+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CPPG 121 (A): TBD → M Rovidad",
+    "course_code": "CPPG 121",
+    "section": "A",
+    "instructor": "M Rovidad",
+    "timestamp": "2026-12-14T06:28:32.979091+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CPPG 201 (A): TBD → S Ephraim",
+    "course_code": "CPPG 201",
+    "section": "A",
+    "instructor": "S Ephraim",
+    "timestamp": "2026-12-14T06:28:32.979093+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CPPG 211 (A): TBD → W Azim",
+    "course_code": "CPPG 211",
+    "section": "A",
+    "instructor": "W Azim",
+    "timestamp": "2026-12-14T06:28:32.979095+00:00"
   }
 ]

@@ -1719,48 +1719,7 @@
     "departments": [
       "CPPG"
     ],
-    "current_courses": [
-      {
-        "course_code": "CPPG 101",
-        "section": "A",
-        "course_name": "Intro to Public poli",
-        "schedule": "M W F | 15:00 - 15:50",
-        "classroom": "EBLOCKE121",
-        "unique": "CPPG 101/A"
-      },
-      {
-        "course_code": "CPPG 111",
-        "section": "A",
-        "course_name": "Intro. to Public Adm",
-        "schedule": "M W F | 16:00 - 16:50",
-        "classroom": "EBLOCKE121",
-        "unique": "CPPG 111/A"
-      },
-      {
-        "course_code": "CPPG 121",
-        "section": "A",
-        "course_name": "Introduction to Economics and Publi",
-        "schedule": "M W F | 10:00 - 10:50",
-        "classroom": "EBLOCKE140",
-        "unique": "CPPG 121/A"
-      },
-      {
-        "course_code": "CPPG 201",
-        "section": "A",
-        "course_name": "Public Policy Theories and Analysis",
-        "schedule": "T R | 15:30 - 16:45",
-        "classroom": "EBLOCKE121",
-        "unique": "CPPG 201/A"
-      },
-      {
-        "course_code": "CPPG 211",
-        "section": "A",
-        "course_name": "Public Administration in Pakistan",
-        "schedule": "M W F | 12:00 - 12:50",
-        "classroom": "SBLOCKS213",
-        "unique": "CPPG 211/A"
-      }
-    ],
+    "current_courses": [],
     "all_courses": [
       "CPPG 101",
       "CPPG 111",
@@ -1776,23 +1735,24 @@
     ],
     "current_courses": [
       {
+        "course_code": "CPPG 111",
+        "section": "A",
+        "course_name": "Intro. to Public Adm",
+        "schedule": "M W F | 16:00 - 16:50",
+        "classroom": "EBLOCKE121",
+        "unique": "CPPG 111/A"
+      },
+      {
         "course_code": "CPPG 604",
         "section": "A",
         "course_name": "RESEARCH METHODS",
         "schedule": "T | 17:00 - 20:00",
         "classroom": "EBLOCKE024",
         "unique": "CPPG 604/A"
-      },
-      {
-        "course_code": "CPPG 725",
-        "section": "A",
-        "course_name": "Policy Choices for Informal Labour",
-        "schedule": "T | 17:00 - 20:00",
-        "classroom": "EBLOCKE002",
-        "unique": "CPPG 725/A"
       }
     ],
     "all_courses": [
+      "CPPG 111",
       "CPPG 604",
       "CPPG 725"
     ]
@@ -1804,20 +1764,12 @@
     ],
     "current_courses": [
       {
-        "course_code": "CPPG 606",
+        "course_code": "CPPG 211",
         "section": "A",
-        "course_name": "Poli Analy: Poli Des",
-        "schedule": "R | 17:00 - 20:00",
-        "classroom": "EBLOCKE024",
-        "unique": "CPPG 606/A"
-      },
-      {
-        "course_code": "CPPG 622",
-        "section": "A",
-        "course_name": "I & PPol",
-        "schedule": "M | 11:30 - 15:30",
-        "classroom": "EBLOCKE024",
-        "unique": "CPPG 622/A"
+        "course_name": "Public Administration in Pakistan",
+        "schedule": "M W F | 12:00 - 12:50",
+        "classroom": "SBLOCKS213",
+        "unique": "CPPG 211/A"
       },
       {
         "course_code": "CPPG 727",
@@ -1829,6 +1781,7 @@
       }
     ],
     "all_courses": [
+      "CPPG 211",
       "CPPG 606",
       "CPPG 622",
       "CPPG 727"
@@ -1849,27 +1802,11 @@
         "unique": "CPPG 619/A"
       },
       {
-        "course_code": "CPPG 644",
-        "section": "A",
-        "course_name": "Urban Governance and Security in So",
-        "schedule": "W | 11:30 - 15:30",
-        "classroom": "EBLOCKE024",
-        "unique": "CPPG 644/A"
-      },
-      {
-        "course_code": "CPPG 677",
-        "section": "A",
-        "course_name": "Demography and Secur",
-        "schedule": "W | 17:00 - 20:00",
-        "classroom": "EBLOCKE024",
-        "unique": "CPPG 677/A"
-      },
-      {
         "course_code": "CPPG 701",
         "section": "A",
         "course_name": "PP, Politics & Soci.",
-        "schedule": "M | 17:00 - 20:00",
-        "classroom": "EBLOCKE002",
+        "schedule": "W | 17:00 - 20:00",
+        "classroom": "EBLOCKE024",
         "unique": "CPPG 701/A"
       }
     ],
@@ -1887,23 +1824,16 @@
     ],
     "current_courses": [
       {
-        "course_code": "CPPG 645",
+        "course_code": "CPPG 121",
         "section": "A",
-        "course_name": "Envr. Issues & Pu Pl",
-        "schedule": "R | 11:30 - 15:30",
-        "classroom": "EBLOCKE024",
-        "unique": "CPPG 645/A"
-      },
-      {
-        "course_code": "CPPG 675",
-        "section": "A",
-        "course_name": "EIP",
-        "schedule": "M | 17:00 - 20:00",
-        "classroom": "EBLOCKE024",
-        "unique": "CPPG 675/A"
+        "course_name": "Introduction to Economics and Publi",
+        "schedule": "M W F | 10:00 - 10:50",
+        "classroom": "EBLOCKE140",
+        "unique": "CPPG 121/A"
       }
     ],
     "all_courses": [
+      "CPPG 121",
       "CPPG 645",
       "CPPG 675"
     ]
@@ -13166,6 +13096,34 @@
     ],
     "all_courses": [
       "BUSN 490"
+    ]
+  },
+  {
+    "name": "S Ephraim",
+    "departments": [
+      "CPPG"
+    ],
+    "current_courses": [
+      {
+        "course_code": "CPPG 101",
+        "section": "A",
+        "course_name": "Intro to Public poli",
+        "schedule": "M W F | 15:00 - 15:50",
+        "classroom": "EBLOCKE121",
+        "unique": "CPPG 101/A"
+      },
+      {
+        "course_code": "CPPG 201",
+        "section": "A",
+        "course_name": "Public Policy Theories and Analysis",
+        "schedule": "T R | 15:30 - 16:45",
+        "classroom": "EBLOCKE121",
+        "unique": "CPPG 201/A"
+      }
+    ],
+    "all_courses": [
+      "CPPG 101",
+      "CPPG 201"
     ]
   }
 ]

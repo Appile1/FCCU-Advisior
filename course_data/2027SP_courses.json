@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 998,
+  "total_courses": 991,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -3203,7 +3203,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE121",
       "schedule_raw": "M W F | 15:00 - 15:50",
-      "instructor": "TBD",
+      "instructor": "S Ephraim",
       "capacity": "35",
       "available": "5"
     },
@@ -3215,7 +3215,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE121",
       "schedule_raw": "M W F | 16:00 - 16:50",
-      "instructor": "TBD",
+      "instructor": "A Khoso",
       "capacity": "35",
       "available": "27"
     },
@@ -3227,7 +3227,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE140",
       "schedule_raw": "M W F | 10:00 - 10:50",
-      "instructor": "TBD",
+      "instructor": "M Rovidad",
       "capacity": "35",
       "available": "26"
     },
@@ -3239,7 +3239,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE121",
       "schedule_raw": "T R | 15:30 - 16:45",
-      "instructor": "TBD",
+      "instructor": "S Ephraim",
       "capacity": "35",
       "available": "35"
     },
@@ -3251,7 +3251,7 @@
       "credits": "3.00",
       "classroom": "SBLOCKS213",
       "schedule_raw": "M W F | 12:00 - 12:50",
-      "instructor": "TBD",
+      "instructor": "W Azim",
       "capacity": "35",
       "available": "35"
     },
@@ -3268,18 +3268,6 @@
       "available": "30"
     },
     {
-      "course_code": "CPPG 606",
-      "section": "A",
-      "unique": "CPPG 606/A",
-      "course_name": "Poli Analy: Poli Des",
-      "credits": "3.00",
-      "classroom": "EBLOCKE024",
-      "schedule_raw": "R | 17:00 - 20:00",
-      "instructor": "W Azim",
-      "capacity": "30",
-      "available": "30"
-    },
-    {
       "course_code": "CPPG 619",
       "section": "A",
       "unique": "CPPG 619/A",
@@ -3292,86 +3280,14 @@
       "available": "27"
     },
     {
-      "course_code": "CPPG 622",
-      "section": "A",
-      "unique": "CPPG 622/A",
-      "course_name": "I & PPol",
-      "credits": "3.00",
-      "classroom": "EBLOCKE024",
-      "schedule_raw": "M | 11:30 - 15:30",
-      "instructor": "W Azim",
-      "capacity": "35",
-      "available": "35"
-    },
-    {
-      "course_code": "CPPG 644",
-      "section": "A",
-      "unique": "CPPG 644/A",
-      "course_name": "Urban Governance and Security in So",
-      "credits": "3.00",
-      "classroom": "EBLOCKE024",
-      "schedule_raw": "W | 11:30 - 15:30",
-      "instructor": "R Chaudhry",
-      "capacity": "30",
-      "available": "30"
-    },
-    {
-      "course_code": "CPPG 645",
-      "section": "A",
-      "unique": "CPPG 645/A",
-      "course_name": "Envr. Issues & Pu Pl",
-      "credits": "3.00",
-      "classroom": "EBLOCKE024",
-      "schedule_raw": "R | 11:30 - 15:30",
-      "instructor": "M Rovidad",
-      "capacity": "30",
-      "available": "30"
-    },
-    {
-      "course_code": "CPPG 675",
-      "section": "A",
-      "unique": "CPPG 675/A",
-      "course_name": "EIP",
-      "credits": "3.00",
-      "classroom": "EBLOCKE024",
-      "schedule_raw": "M | 17:00 - 20:00",
-      "instructor": "M Rovidad",
-      "capacity": "30",
-      "available": "30"
-    },
-    {
-      "course_code": "CPPG 677",
-      "section": "A",
-      "unique": "CPPG 677/A",
-      "course_name": "Demography and Secur",
-      "credits": "3.00",
-      "classroom": "EBLOCKE024",
-      "schedule_raw": "W | 17:00 - 20:00",
-      "instructor": "R Chaudhry",
-      "capacity": "30",
-      "available": "30"
-    },
-    {
       "course_code": "CPPG 701",
       "section": "A",
       "unique": "CPPG 701/A",
       "course_name": "PP, Politics & Soci.",
       "credits": "3.00",
-      "classroom": "EBLOCKE002",
-      "schedule_raw": "M | 17:00 - 20:00",
+      "classroom": "EBLOCKE024",
+      "schedule_raw": "W | 17:00 - 20:00",
       "instructor": "R Chaudhry",
-      "capacity": "30",
-      "available": "30"
-    },
-    {
-      "course_code": "CPPG 725",
-      "section": "A",
-      "unique": "CPPG 725/A",
-      "course_name": "Policy Choices for Informal Labour",
-      "credits": "3.00",
-      "classroom": "EBLOCKE002",
-      "schedule_raw": "T | 17:00 - 20:00",
-      "instructor": "A Khoso",
       "capacity": "30",
       "available": "30"
     },
