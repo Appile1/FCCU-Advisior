@@ -1749,11 +1749,20 @@
         "schedule": "M | 17:00 - 20:00",
         "classroom": "EBLOCKE002",
         "unique": "CPPG 604/A"
+      },
+      {
+        "course_code": "CPPG 701",
+        "section": "A",
+        "course_name": "PP, Politics & Soci.",
+        "schedule": "W | 17:00 - 20:00",
+        "classroom": "EBLOCKE024",
+        "unique": "CPPG 701/A"
       }
     ],
     "all_courses": [
       "CPPG 111",
       "CPPG 604",
+      "CPPG 701",
       "CPPG 725"
     ]
   },
@@ -1770,14 +1779,6 @@
         "schedule": "M W F | 12:00 - 12:50",
         "classroom": "SBLOCKS213",
         "unique": "CPPG 211/A"
-      },
-      {
-        "course_code": "CPPG 727",
-        "section": "A",
-        "course_name": "Inter. of South Asia",
-        "schedule": "W | 17:00 - 20:00",
-        "classroom": "EBLOCKE002",
-        "unique": "CPPG 727/A"
       }
     ],
     "all_courses": [
@@ -1800,14 +1801,6 @@
         "schedule": "T | 11:30 - 15:30",
         "classroom": "EBLOCKE024",
         "unique": "CPPG 619/A"
-      },
-      {
-        "course_code": "CPPG 701",
-        "section": "A",
-        "course_name": "PP, Politics & Soci.",
-        "schedule": "W | 17:00 - 20:00",
-        "classroom": "EBLOCKE024",
-        "unique": "CPPG 701/A"
       }
     ],
     "all_courses": [
@@ -13171,6 +13164,25 @@
     ],
     "all_courses": [
       "CPPG 610"
+    ]
+  },
+  {
+    "name": "N Khokhar",
+    "departments": [
+      "CPPG"
+    ],
+    "current_courses": [
+      {
+        "course_code": "CPPG 727",
+        "section": "A",
+        "course_name": "Inter. of South Asia",
+        "schedule": "T | 17:00 - 20:00",
+        "classroom": "EBLOCKE024",
+        "unique": "CPPG 727/A"
+      }
+    ],
+    "all_courses": [
+      "CPPG 727"
     ]
   }
 ]

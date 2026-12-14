@@ -4606,5 +4606,21 @@
     "section": "A",
     "instructor": "F Naru",
     "timestamp": "2026-12-14T06:34:32.730402+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CPPG 701 (A): R Chaudhry → A Khoso",
+    "course_code": "CPPG 701",
+    "section": "A",
+    "instructor": "A Khoso",
+    "timestamp": "2026-12-14T06:36:37.666524+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CPPG 727 (A): W Azim → N Khokhar",
+    "course_code": "CPPG 727",
+    "section": "A",
+    "instructor": "N Khokhar",
+    "timestamp": "2026-12-14T06:36:37.666545+00:00"
   }
 ]
