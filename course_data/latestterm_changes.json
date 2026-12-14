@@ -4630,5 +4630,21 @@
     "section": "A",
     "instructor": "W Azim",
     "timestamp": "2026-12-14T06:38:34.312813+00:00"
+  },
+  {
+    "type": "NEW_SECTION",
+    "message": "New section added: CPPG 617 (A) - M Rovidad",
+    "course_code": "CPPG 617",
+    "section": "A",
+    "instructor": "M Rovidad",
+    "timestamp": "2026-12-14T06:40:41.358436+00:00"
+  },
+  {
+    "type": "NEW_SECTION",
+    "message": "New section added: CPPG 629 (A) - S Hayat",
+    "course_code": "CPPG 629",
+    "section": "A",
+    "instructor": "S Hayat",
+    "timestamp": "2026-12-14T06:40:41.358460+00:00"
   }
 ]

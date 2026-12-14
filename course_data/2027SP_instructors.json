@@ -1823,10 +1823,19 @@
         "schedule": "M W F | 10:00 - 10:50",
         "classroom": "EBLOCKE140",
         "unique": "CPPG 121/A"
+      },
+      {
+        "course_code": "CPPG 617",
+        "section": "A",
+        "course_name": "Econ & Public Policy",
+        "schedule": "R | 11:30 - 15:30",
+        "classroom": "EBLOCKE002",
+        "unique": "CPPG 617/A"
       }
     ],
     "all_courses": [
       "CPPG 121",
+      "CPPG 617",
       "CPPG 645",
       "CPPG 675"
     ]
@@ -13183,6 +13192,25 @@
     ],
     "all_courses": [
       "CPPG 727"
+    ]
+  },
+  {
+    "name": "S Hayat",
+    "departments": [
+      "CPPG"
+    ],
+    "current_courses": [
+      {
+        "course_code": "CPPG 629",
+        "section": "A",
+        "course_name": "Plead & pol",
+        "schedule": "W | 11:30 - 15:30",
+        "classroom": "EBLOCKE002",
+        "unique": "CPPG 629/A"
+      }
+    ],
+    "all_courses": [
+      "CPPG 629"
     ]
   }
 ]
