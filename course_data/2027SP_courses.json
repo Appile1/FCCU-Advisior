@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 998,
+  "total_courses": 999,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -6638,6 +6638,18 @@
       "instructor": "D Bakker",
       "capacity": "30",
       "available": "29"
+    },
+    {
+      "course_code": "ENVR 699E",
+      "section": "A",
+      "unique": "ENVR 699E/A",
+      "course_name": "Research",
+      "credits": "6.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "S Ilyas",
+      "capacity": "20",
+      "available": "20"
     },
     {
       "course_code": "FREN 101",
