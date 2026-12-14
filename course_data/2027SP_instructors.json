@@ -3926,6 +3926,14 @@
         "unique": "ENVR 402/A"
       },
       {
+        "course_code": "ENVR 699B",
+        "section": "E",
+        "course_name": "Research",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "ENVR 699B/E"
+      },
+      {
         "course_code": "ENVR 699E",
         "section": "E",
         "course_name": "Research",
@@ -3938,6 +3946,7 @@
       "ENVR 151",
       "ENVR 323",
       "ENVR 402",
+      "ENVR 699B",
       "ENVR 699E"
     ]
   },

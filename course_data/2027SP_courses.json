@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1005,
+  "total_courses": 1006,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -6698,6 +6698,18 @@
       "instructor": "S Machado",
       "capacity": "10",
       "available": "8"
+    },
+    {
+      "course_code": "ENVR 699B",
+      "section": "E",
+      "unique": "ENVR 699B/E",
+      "course_name": "Research",
+      "credits": "6.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "S Akram",
+      "capacity": "10",
+      "available": "9"
     },
     {
       "course_code": "ENVR 699E",
