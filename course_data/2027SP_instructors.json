@@ -2151,11 +2151,20 @@
         "schedule": "T | 15:00 - 18:00",
         "classroom": "XBLOCKX019",
         "unique": "CRST 565A/A"
+      },
+      {
+        "course_code": "CRST 575A",
+        "section": "A",
+        "course_name": "NTGreek Exegsis:Romans",
+        "schedule": "R | 15:00 - 18:00",
+        "classroom": "XBLOCKX019",
+        "unique": "CRST 575A/A"
       }
     ],
     "all_courses": [
       "CRST 372",
       "CRST 565A",
+      "CRST 575A",
       "CRST 575C"
     ]
   },
