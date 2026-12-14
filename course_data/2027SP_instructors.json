@@ -13125,5 +13125,33 @@
       "CPPG 101",
       "CPPG 201"
     ]
+  },
+  {
+    "name": "R Haque",
+    "departments": [
+      "CPPG"
+    ],
+    "current_courses": [
+      {
+        "course_code": "CPPG 651",
+        "section": "A",
+        "course_name": "Plsc instit & poilcy",
+        "schedule": "T | 17:00 - 20:00",
+        "classroom": "EBLOCKE002",
+        "unique": "CPPG 651/A"
+      },
+      {
+        "course_code": "CPPG 676",
+        "section": "A",
+        "course_name": "The Informal Sector",
+        "schedule": "R | 17:00 - 20:00",
+        "classroom": "EBLOCKE002",
+        "unique": "CPPG 676/A"
+      }
+    ],
+    "all_courses": [
+      "CPPG 651",
+      "CPPG 676"
+    ]
   }
 ]

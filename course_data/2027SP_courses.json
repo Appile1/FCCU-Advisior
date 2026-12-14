@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 991,
+  "total_courses": 993,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -3278,6 +3278,30 @@
       "instructor": "R Chaudhry",
       "capacity": "30",
       "available": "27"
+    },
+    {
+      "course_code": "CPPG 651",
+      "section": "A",
+      "unique": "CPPG 651/A",
+      "course_name": "Plsc instit & poilcy",
+      "credits": "3.00",
+      "classroom": "EBLOCKE002",
+      "schedule_raw": "T | 17:00 - 20:00",
+      "instructor": "R Haque",
+      "capacity": "30",
+      "available": "30"
+    },
+    {
+      "course_code": "CPPG 676",
+      "section": "A",
+      "unique": "CPPG 676/A",
+      "course_name": "The Informal Sector",
+      "credits": "3.00",
+      "classroom": "EBLOCKE002",
+      "schedule_raw": "R | 17:00 - 20:00",
+      "instructor": "R Haque",
+      "capacity": "30",
+      "available": "30"
     },
     {
       "course_code": "CPPG 701",
