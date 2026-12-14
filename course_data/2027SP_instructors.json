@@ -3980,12 +3980,21 @@
         "schedule": "M W | 16:00 - 17:15",
         "classroom": "SBLOCKS424",
         "unique": "ENVR 605/A"
+      },
+      {
+        "course_code": "ENVR 699B",
+        "section": "D",
+        "course_name": "Research",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "ENVR 699B/D"
       }
     ],
     "all_courses": [
       "ENVR 250",
       "ENVR 403",
-      "ENVR 605"
+      "ENVR 605",
+      "ENVR 699B"
     ]
   },
   {
@@ -4064,6 +4073,14 @@
         "unique": "ENVR 699A/A"
       },
       {
+        "course_code": "ENVR 699B",
+        "section": "C",
+        "course_name": "Research",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "ENVR 699B/C"
+      },
+      {
         "course_code": "ENVR 699E",
         "section": "A",
         "course_name": "Research",
@@ -4077,6 +4094,7 @@
       "ENVR 416",
       "ENVR 602",
       "ENVR 699A",
+      "ENVR 699B",
       "ENVR 699E"
     ]
   },
@@ -13267,6 +13285,25 @@
     ],
     "all_courses": [
       "CPPG 649"
+    ]
+  },
+  {
+    "name": "S Aslam",
+    "departments": [
+      "ENVR"
+    ],
+    "current_courses": [
+      {
+        "course_code": "ENVR 699B",
+        "section": "B",
+        "course_name": "Research",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "ENVR 699B/B"
+      }
+    ],
+    "all_courses": [
+      "ENVR 699B"
     ]
   }
 ]

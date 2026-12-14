@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1001,
+  "total_courses": 1004,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -6660,6 +6660,42 @@
       "classroom": "TBDTBD",
       "schedule_raw": "MTWRF",
       "instructor": "D Bakker",
+      "capacity": "10",
+      "available": "10"
+    },
+    {
+      "course_code": "ENVR 699B",
+      "section": "B",
+      "unique": "ENVR 699B/B",
+      "course_name": "Research",
+      "credits": "6.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "S Aslam",
+      "capacity": "10",
+      "available": "10"
+    },
+    {
+      "course_code": "ENVR 699B",
+      "section": "C",
+      "unique": "ENVR 699B/C",
+      "course_name": "Research",
+      "credits": "6.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "S Ilyas",
+      "capacity": "10",
+      "available": "10"
+    },
+    {
+      "course_code": "ENVR 699B",
+      "section": "D",
+      "unique": "ENVR 699B/D",
+      "course_name": "Research",
+      "credits": "6.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "S Machado",
       "capacity": "10",
       "available": "10"
     },
