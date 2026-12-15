@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1008,
+  "total_courses": 1009,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -9362,6 +9362,18 @@
       "instructor": "T Farouk",
       "capacity": "35",
       "available": "25"
+    },
+    {
+      "course_code": "PHIL 499",
+      "section": "A",
+      "unique": "PHIL 499/A",
+      "course_name": "phil.research&semiar",
+      "credits": "3.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "T Farouk",
+      "capacity": "35",
+      "available": "34"
     },
     {
       "course_code": "PHYS 100",

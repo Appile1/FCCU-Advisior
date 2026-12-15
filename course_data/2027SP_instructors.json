@@ -6489,11 +6489,20 @@
         "schedule": "T R | 12:30 - 13:45",
         "classroom": "EBLOCKE228",
         "unique": "PHIL 341/A"
+      },
+      {
+        "course_code": "PHIL 499",
+        "section": "A",
+        "course_name": "phil.research&semiar",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "PHIL 499/A"
       }
     ],
     "all_courses": [
       "PHIL 221",
-      "PHIL 341"
+      "PHIL 341",
+      "PHIL 499"
     ]
   },
   {
