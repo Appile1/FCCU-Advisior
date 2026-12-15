@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1009,
+  "total_courses": 1007,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -9556,18 +9556,6 @@
       "available": "17"
     },
     {
-      "course_code": "PHYS 483",
-      "section": "A",
-      "unique": "PHYS 483/A",
-      "course_name": "Materials Science",
-      "credits": "3.00",
-      "classroom": "SBLOCKS007",
-      "schedule_raw": "T R | 12:30 - 13:45",
-      "instructor": "K Javed",
-      "capacity": "35",
-      "available": "35"
-    },
-    {
       "course_code": "PHYS 499A",
       "section": "A",
       "unique": "PHYS 499A/A",
@@ -9638,18 +9626,6 @@
       "instructor": "Dr  H Shah",
       "capacity": "35",
       "available": "31"
-    },
-    {
-      "course_code": "PHYS 696",
-      "section": "A",
-      "unique": "PHYS 696/A",
-      "course_name": "Seminar",
-      "credits": "2.00",
-      "classroom": "TBDTBD",
-      "schedule_raw": "MTWRF",
-      "instructor": "K Javed",
-      "capacity": "25",
-      "available": "25"
     },
     {
       "course_code": "PHYS 701",
