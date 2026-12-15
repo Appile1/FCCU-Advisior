@@ -7789,7 +7789,7 @@
       "schedule_raw": "T | 15:00 - 15:50",
       "instructor": "N Ahmad",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ISLM 100B",
@@ -9097,7 +9097,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "F Jabeen",
       "capacity": "35",
-      "available": "19"
+      "available": "18"
     },
     {
       "course_code": "MCOM 414",
