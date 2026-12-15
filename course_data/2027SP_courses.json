@@ -3205,7 +3205,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "S Ephraim",
       "capacity": "35",
-      "available": "5"
+      "available": "4"
     },
     {
       "course_code": "CPPG 111",
@@ -3217,7 +3217,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "A Khoso",
       "capacity": "35",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "CPPG 121",
@@ -9949,7 +9949,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "28"
+      "available": "29"
     },
     {
       "course_code": "PLSC 323",
@@ -9985,7 +9985,7 @@
       "schedule_raw": "M W F | 16:00 - 16:50",
       "instructor": "K Khan",
       "capacity": "35",
-      "available": "18"
+      "available": "19"
     },
     {
       "course_code": "PLSC 339",
