@@ -6658,6 +6658,22 @@
         "schedule": "T R | 11:00 - 11:50 | F | 14:00 - 16:00",
         "classroom": "SBLOCKS039 | SBLOCKS027A",
         "unique": "PHYS 100/B"
+      },
+      {
+        "course_code": "PHYS 699A",
+        "section": "A",
+        "course_name": "Research Project",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "PHYS 699A/A"
+      },
+      {
+        "course_code": "PHYS 699B",
+        "section": "A",
+        "course_name": "Research Project",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "PHYS 699B/A"
       }
     ],
     "all_courses": [
@@ -6665,7 +6681,9 @@
       "PHYS 101",
       "PHYS 102",
       "PHYS 483",
-      "PHYS 696"
+      "PHYS 696",
+      "PHYS 699A",
+      "PHYS 699B"
     ]
   },
   {

@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1007,
+  "total_courses": 1009,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -9626,6 +9626,30 @@
       "instructor": "Dr  H Shah",
       "capacity": "35",
       "available": "31"
+    },
+    {
+      "course_code": "PHYS 699A",
+      "section": "A",
+      "unique": "PHYS 699A/A",
+      "course_name": "Research Project",
+      "credits": "7.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "K Javed",
+      "capacity": "10",
+      "available": "10"
+    },
+    {
+      "course_code": "PHYS 699B",
+      "section": "A",
+      "unique": "PHYS 699B/A",
+      "course_name": "Research Project",
+      "credits": "7.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "K Javed",
+      "capacity": "30",
+      "available": "30"
     },
     {
       "course_code": "PHYS 701",
