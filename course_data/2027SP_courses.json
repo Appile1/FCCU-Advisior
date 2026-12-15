@@ -1849,7 +1849,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "Q Zafar",
       "capacity": "35",
-      "available": "2"
+      "available": "3"
     },
     {
       "course_code": "BUSN 490",
@@ -4753,7 +4753,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "M Tahir",
       "capacity": "35",
-      "available": "29"
+      "available": "28"
     },
     {
       "course_code": "ECON 304",
@@ -11173,7 +11173,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "S Shahid",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "SOCL 201",
