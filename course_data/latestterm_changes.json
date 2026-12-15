@@ -4750,5 +4750,13 @@
     "section": "A",
     "instructor": "T Farouk",
     "timestamp": "2026-12-15T06:18:40.898737+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for PHYS 100 (B): S Shabbir → K Javed",
+    "course_code": "PHYS 100",
+    "section": "B",
+    "instructor": "K Javed",
+    "timestamp": "2026-12-15T08:02:41.918130+00:00"
   }
 ]
