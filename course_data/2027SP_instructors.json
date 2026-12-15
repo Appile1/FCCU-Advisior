@@ -9121,6 +9121,14 @@
         "unique": "STAT 206/C"
       },
       {
+        "course_code": "STAT 303",
+        "section": "A",
+        "course_name": "Regression Analysis",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "STAT 303/A"
+      },
+      {
         "course_code": "STAT 317",
         "section": "A",
         "course_name": "Data Visualization R",
@@ -9140,6 +9148,7 @@
     "all_courses": [
       "STAT 115",
       "STAT 206",
+      "STAT 303",
       "STAT 317",
       "STAT 406"
     ]

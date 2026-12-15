@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1009,
+  "total_courses": 1010,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -4356,8 +4356,8 @@
       "classroom": "SBLOCKS425",
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "TBD",
-      "capacity": "35",
-      "available": "26"
+      "capacity": "20",
+      "available": "11"
     },
     {
       "course_code": "DATA 305",
@@ -11630,6 +11630,18 @@
       "instructor": "N Mushtaq",
       "capacity": "35",
       "available": "32"
+    },
+    {
+      "course_code": "STAT 303",
+      "section": "A",
+      "unique": "STAT 303/A",
+      "course_name": "Regression Analysis",
+      "credits": "3.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "I Naqvi",
+      "capacity": "15",
+      "available": "15"
     },
     {
       "course_code": "STAT 305",
