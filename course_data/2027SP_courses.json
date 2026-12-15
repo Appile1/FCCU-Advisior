@@ -85,7 +85,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Naeem",
       "capacity": "35",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "ARTS 303",
@@ -3289,7 +3289,7 @@
       "schedule_raw": "R | 11:30 - 15:30",
       "instructor": "M Rovidad",
       "capacity": "30",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "CPPG 619",
@@ -3313,7 +3313,7 @@
       "schedule_raw": "W | 11:30 - 15:30",
       "instructor": "S Hayat",
       "capacity": "30",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "CPPG 649",
@@ -3325,7 +3325,7 @@
       "schedule_raw": "T | 11:30 - 15:30",
       "instructor": "S Jafree",
       "capacity": "30",
-      "available": "27"
+      "available": "26"
     },
     {
       "course_code": "CPPG 651",
