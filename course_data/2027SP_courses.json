@@ -3289,7 +3289,7 @@
       "schedule_raw": "R | 11:30 - 15:30",
       "instructor": "M Rovidad",
       "capacity": "30",
-      "available": "24"
+      "available": "23"
     },
     {
       "course_code": "CPPG 619",
@@ -3301,7 +3301,7 @@
       "schedule_raw": "M | 11:30 - 15:30",
       "instructor": "W Azim",
       "capacity": "30",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "CPPG 629",
@@ -3313,7 +3313,7 @@
       "schedule_raw": "W | 11:30 - 15:30",
       "instructor": "S Hayat",
       "capacity": "30",
-      "available": "24"
+      "available": "23"
     },
     {
       "course_code": "CPPG 649",
@@ -3325,7 +3325,7 @@
       "schedule_raw": "T | 11:30 - 15:30",
       "instructor": "S Jafree",
       "capacity": "30",
-      "available": "24"
+      "available": "23"
     },
     {
       "course_code": "CPPG 651",
@@ -4621,7 +4621,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "M Ayyubi",
       "capacity": "35",
-      "available": "16"
+      "available": "17"
     },
     {
       "course_code": "ECON 202",
@@ -4825,7 +4825,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "S Lodhi",
       "capacity": "35",
-      "available": "16"
+      "available": "17"
     },
     {
       "course_code": "ECON 322",
@@ -4873,7 +4873,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A  Jalil",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "ECON 355",
