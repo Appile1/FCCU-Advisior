@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1011,
+  "total_courses": 1012,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -6290,6 +6290,18 @@
       "instructor": "S Maqbool",
       "capacity": "25",
       "available": "24"
+    },
+    {
+      "course_code": "ENGL 620",
+      "section": "A",
+      "unique": "ENGL 620/A",
+      "course_name": "Trauma Lit.&Theory",
+      "credits": "3.00",
+      "classroom": "EBLOCKE202",
+      "schedule_raw": "T | 16:00 - 19:00",
+      "instructor": "M Saleh",
+      "capacity": "25",
+      "available": "25"
     },
     {
       "course_code": "ENGL 699A",
