@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1012,
+  "total_courses": 1011,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -6244,18 +6244,6 @@
       "available": "18"
     },
     {
-      "course_code": "ENGL 517",
-      "section": "A",
-      "unique": "ENGL 517/A",
-      "course_name": "African Literature",
-      "credits": "3.00",
-      "classroom": "EBLOCKE222",
-      "schedule_raw": "W | 16:00 - 19:00",
-      "instructor": "TBD",
-      "capacity": "25",
-      "available": "25"
-    },
-    {
       "course_code": "ENGL 520",
       "section": "A",
       "unique": "ENGL 520/A",
@@ -11269,7 +11257,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "T Ashraf",
       "capacity": "35",
-      "available": "20"
+      "available": "19"
     },
     {
       "course_code": "SOCL 350",
