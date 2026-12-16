@@ -4782,5 +4782,21 @@
     "section": "A",
     "instructor": "I Naqvi",
     "timestamp": "2026-12-15T09:46:33.721977+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for PHYS 234 (A): A Tayyab → S Shabbir",
+    "course_code": "PHYS 234",
+    "section": "A",
+    "instructor": "S Shabbir",
+    "timestamp": "2026-12-16T05:48:37.279612+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for PHYS 504 (A): A Tayyab → S Shabbir",
+    "course_code": "PHYS 504",
+    "section": "A",
+    "instructor": "S Shabbir",
+    "timestamp": "2026-12-16T05:48:37.279635+00:00"
   }
 ]

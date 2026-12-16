@@ -6518,10 +6518,28 @@
         "schedule": "T R | 14:00 - 14:50 | W | 14:00 - 15:50",
         "classroom": "SBLOCKS007 | SBLOCKS029",
         "unique": "PHYS 100/A"
+      },
+      {
+        "course_code": "PHYS 234",
+        "section": "A",
+        "course_name": "Heat & Thermodynamic",
+        "schedule": "M W F | 09:00 - 09:50",
+        "classroom": "SBLOCKS029",
+        "unique": "PHYS 234/A"
+      },
+      {
+        "course_code": "PHYS 504",
+        "section": "A",
+        "course_name": "A.Condens Matter Phy",
+        "schedule": "M W | 16:00 - 17:15",
+        "classroom": "SBLOCKS039",
+        "unique": "PHYS 504/A"
       }
     ],
     "all_courses": [
-      "PHYS 100"
+      "PHYS 100",
+      "PHYS 234",
+      "PHYS 504"
     ]
   },
   {
@@ -6786,24 +6804,7 @@
     "departments": [
       "PHYS"
     ],
-    "current_courses": [
-      {
-        "course_code": "PHYS 234",
-        "section": "A",
-        "course_name": "Heat & Thermodynamic",
-        "schedule": "M W F | 09:00 - 09:50",
-        "classroom": "SBLOCKS029",
-        "unique": "PHYS 234/A"
-      },
-      {
-        "course_code": "PHYS 504",
-        "section": "A",
-        "course_name": "A.Condens Matter Phy",
-        "schedule": "M W | 16:00 - 17:15",
-        "classroom": "SBLOCKS039",
-        "unique": "PHYS 504/A"
-      }
-    ],
+    "current_courses": [],
     "all_courses": [
       "PHYS 234",
       "PHYS 504"
