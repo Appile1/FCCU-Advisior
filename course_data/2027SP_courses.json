@@ -49,7 +49,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "S Kamran",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ARTS 111",
@@ -3241,7 +3241,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "M Rovidad",
       "capacity": "35",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "CPPG 201",
@@ -11425,7 +11425,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "J parra",
       "capacity": "20",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "STAT 100",
