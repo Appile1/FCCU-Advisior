@@ -1849,7 +1849,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "Q Zafar",
       "capacity": "35",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "BUSN 490",
@@ -9477,7 +9477,7 @@
       "unique": "PHYS 222/A",
       "course_name": "*Modern Physics",
       "credits": "4.00",
-      "classroom": "SBLOCKS039 | SBLOCKS016B",
+      "classroom": "SBLOCKS016 | SBLOCKS016B",
       "schedule_raw": "M W F | 11:00 - 11:50 | W | 14:00 - 15:50",
       "instructor": "S Shah",
       "capacity": "35",
