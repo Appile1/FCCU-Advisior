@@ -670,7 +670,7 @@
         "course_code": "CHEM 520",
         "section": "A",
         "course_name": "Thermal Method of A.",
-        "schedule": "T R | 15:30 - 16:45",
+        "schedule": "M W | 15:30 - 16:45",
         "classroom": "SBLOCKS126",
         "unique": "CHEM 520/A"
       }
@@ -738,14 +738,6 @@
         "schedule": "M W F | 14:00 - 14:50 | R | 14:00 - 15:50",
         "classroom": "SBLOCKS210 | SBLOCKS135",
         "unique": "CHEM 462/A"
-      },
-      {
-        "course_code": "CHEM 745",
-        "section": "A",
-        "course_name": "Medicinal Chemistry",
-        "schedule": "M W | 14:00 - 15:15",
-        "classroom": "SBLOCKS135",
-        "unique": "CHEM 745/A"
       }
     ],
     "all_courses": [
@@ -817,40 +809,7 @@
     "departments": [
       "CHEM"
     ],
-    "current_courses": [
-      {
-        "course_code": "CHEM 170",
-        "section": "A",
-        "course_name": "*Inro. Physical Chem",
-        "schedule": "M W F | 12:00 - 12:50 | W | 09:00 - 10:50",
-        "classroom": "SBLOCKS212 | SBLOCKS148",
-        "unique": "CHEM 170/A"
-      },
-      {
-        "course_code": "CHEM 270",
-        "section": "A",
-        "course_name": "*Thermodyna Equilib",
-        "schedule": "M W F | 11:00 - 11:50 | T | 09:00 - 10:50",
-        "classroom": "SBLOCKS210 | SBLOCKS148",
-        "unique": "CHEM 270/A"
-      },
-      {
-        "course_code": "CHEM 473",
-        "section": "A",
-        "course_name": "*Surf, Sld Stat Chem",
-        "schedule": "M | 14:00 - 15:50 | T R | 08:00 - 09:15",
-        "classroom": "SBLOCKS148 | SBLOCKS212",
-        "unique": "CHEM 473/A"
-      },
-      {
-        "course_code": "CHEM 763",
-        "section": "A",
-        "course_name": "Electroana Techniq",
-        "schedule": "T R | 14:00 - 15:15",
-        "classroom": "SBLOCKS126",
-        "unique": "CHEM 763/A"
-      }
-    ],
+    "current_courses": [],
     "all_courses": [
       "CHEM 100",
       "CHEM 170",
@@ -912,6 +871,38 @@
         "schedule": "MTWRF",
         "classroom": "TBDTBD",
         "unique": "CHEM 699B/A"
+      },
+      {
+        "course_code": "CHEM 799A",
+        "section": "A",
+        "course_name": "Research Thesis",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "CHEM 799A/A"
+      },
+      {
+        "course_code": "CHEM 799B",
+        "section": "A",
+        "course_name": "Research Thesis",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "CHEM 799B/A"
+      },
+      {
+        "course_code": "CHEM 799C",
+        "section": "A",
+        "course_name": "Research Thesis",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "CHEM 799C/A"
+      },
+      {
+        "course_code": "CHEM 799D",
+        "section": "A",
+        "course_name": "Research Thesis",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "CHEM 799D/A"
       }
     ],
     "all_courses": [
@@ -920,7 +911,11 @@
       "CHEM 499A",
       "CHEM 499B",
       "CHEM 696",
-      "CHEM 699B"
+      "CHEM 699B",
+      "CHEM 799A",
+      "CHEM 799B",
+      "CHEM 799C",
+      "CHEM 799D"
     ]
   },
   {
@@ -1018,14 +1013,6 @@
         "schedule": "T R | 17:00 - 18:15",
         "classroom": "SBLOCKS210",
         "unique": "CHEM 524/A"
-      },
-      {
-        "course_code": "CHEM 705",
-        "section": "A",
-        "course_name": "Ch Coord Complex",
-        "schedule": "M W | 15:30 - 16:45",
-        "classroom": "SBLOCKS135",
-        "unique": "CHEM 705/A"
       }
     ],
     "all_courses": [
@@ -12660,6 +12647,14 @@
         "schedule": "T R | 15:30 - 16:45",
         "classroom": "SBLOCKS410",
         "unique": "MATH 095/A"
+      },
+      {
+        "course_code": "MATH 095",
+        "section": "B",
+        "course_name": "Math Remedial",
+        "schedule": "M W F | 15:00 - 15:50",
+        "classroom": "SBLOCKS424",
+        "unique": "MATH 095/B"
       }
     ],
     "all_courses": [
@@ -13361,6 +13356,43 @@
     ],
     "all_courses": [
       "ENVR 699B"
+    ]
+  },
+  {
+    "name": "A Hussain",
+    "departments": [
+      "CHEM"
+    ],
+    "current_courses": [
+      {
+        "course_code": "CHEM 170",
+        "section": "A",
+        "course_name": "*Inro. Physical Chem",
+        "schedule": "M W F | 12:00 - 12:50 | W | 09:00 - 10:50",
+        "classroom": "SBLOCKS212 | SBLOCKS148",
+        "unique": "CHEM 170/A"
+      },
+      {
+        "course_code": "CHEM 270",
+        "section": "A",
+        "course_name": "*Thermodyna Equilib",
+        "schedule": "M W F | 11:00 - 11:50 | T | 09:00 - 10:50",
+        "classroom": "SBLOCKS210 | SBLOCKS148",
+        "unique": "CHEM 270/A"
+      },
+      {
+        "course_code": "CHEM 473",
+        "section": "A",
+        "course_name": "*Surf, Sld Stat Chem",
+        "schedule": "M W F | 08:00 - 08:50 | R | 09:00 - 11:00",
+        "classroom": "SBLOCKS212 | SBLOCKS148",
+        "unique": "CHEM 473/A"
+      }
+    ],
+    "all_courses": [
+      "CHEM 170",
+      "CHEM 270",
+      "CHEM 473"
     ]
   }
 ]

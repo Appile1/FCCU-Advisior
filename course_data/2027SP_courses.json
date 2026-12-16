@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1010,
+  "total_courses": 1012,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -2327,7 +2327,7 @@
       "credits": "4.00",
       "classroom": "SBLOCKS212 | SBLOCKS148",
       "schedule_raw": "M W F | 12:00 - 12:50 | W | 09:00 - 10:50",
-      "instructor": "TBD",
+      "instructor": "A Hussain",
       "capacity": "35",
       "available": "35"
     },
@@ -2363,7 +2363,7 @@
       "credits": "4.00",
       "classroom": "SBLOCKS210 | SBLOCKS148",
       "schedule_raw": "M W F | 11:00 - 11:50 | T | 09:00 - 10:50",
-      "instructor": "TBD",
+      "instructor": "A Hussain",
       "capacity": "35",
       "available": "34"
     },
@@ -2433,9 +2433,9 @@
       "unique": "CHEM 473/A",
       "course_name": "*Surf, Sld Stat Chem",
       "credits": "4.00",
-      "classroom": "SBLOCKS148 | SBLOCKS212",
-      "schedule_raw": "M | 14:00 - 15:50 | T R | 08:00 - 09:15",
-      "instructor": "TBD",
+      "classroom": "SBLOCKS212 | SBLOCKS148",
+      "schedule_raw": "M W F | 08:00 - 08:50 | R | 09:00 - 11:00",
+      "instructor": "A Hussain",
       "capacity": "35",
       "available": "30"
     },
@@ -2470,7 +2470,7 @@
       "course_name": "Thermal Method of A.",
       "credits": "3.00",
       "classroom": "SBLOCKS126",
-      "schedule_raw": "T R | 15:30 - 16:45",
+      "schedule_raw": "M W | 15:30 - 16:45",
       "instructor": "M Asghar",
       "capacity": "35",
       "available": "35"
@@ -2572,40 +2572,52 @@
       "available": "32"
     },
     {
-      "course_code": "CHEM 705",
+      "course_code": "CHEM 799A",
       "section": "A",
-      "unique": "CHEM 705/A",
-      "course_name": "Ch Coord Complex",
+      "unique": "CHEM 799A/A",
+      "course_name": "Research Thesis",
       "credits": "3.00",
-      "classroom": "SBLOCKS135",
-      "schedule_raw": "M W | 15:30 - 16:45",
-      "instructor": "M Iqbal",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "S Azeem",
       "capacity": "35",
       "available": "35"
     },
     {
-      "course_code": "CHEM 745",
+      "course_code": "CHEM 799B",
       "section": "A",
-      "unique": "CHEM 745/A",
-      "course_name": "Medicinal Chemistry",
+      "unique": "CHEM 799B/A",
+      "course_name": "Research Thesis",
       "credits": "3.00",
-      "classroom": "SBLOCKS135",
-      "schedule_raw": "M W | 14:00 - 15:15",
-      "instructor": "M Abbas",
-      "capacity": "25",
-      "available": "25"
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "S Azeem",
+      "capacity": "35",
+      "available": "35"
     },
     {
-      "course_code": "CHEM 763",
+      "course_code": "CHEM 799C",
       "section": "A",
-      "unique": "CHEM 763/A",
-      "course_name": "Electroana Techniq",
+      "unique": "CHEM 799C/A",
+      "course_name": "Research Thesis",
       "credits": "3.00",
-      "classroom": "SBLOCKS126",
-      "schedule_raw": "T R | 14:00 - 15:15",
-      "instructor": "TBD",
-      "capacity": "10",
-      "available": "10"
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "S Azeem",
+      "capacity": "35",
+      "available": "35"
+    },
+    {
+      "course_code": "CHEM 799D",
+      "section": "A",
+      "unique": "CHEM 799D/A",
+      "course_name": "Research Thesis",
+      "credits": "3.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "S Azeem",
+      "capacity": "20",
+      "available": "20"
     },
     {
       "course_code": "CHIN 101",
@@ -3289,7 +3301,7 @@
       "schedule_raw": "R | 11:30 - 15:30",
       "instructor": "M Rovidad",
       "capacity": "30",
-      "available": "21"
+      "available": "20"
     },
     {
       "course_code": "CPPG 619",
@@ -3301,7 +3313,7 @@
       "schedule_raw": "M | 11:30 - 15:30",
       "instructor": "W Azim",
       "capacity": "30",
-      "available": "21"
+      "available": "20"
     },
     {
       "course_code": "CPPG 629",
@@ -3313,7 +3325,7 @@
       "schedule_raw": "W | 11:30 - 15:30",
       "instructor": "S Hayat",
       "capacity": "30",
-      "available": "21"
+      "available": "20"
     },
     {
       "course_code": "CPPG 649",
@@ -3325,7 +3337,7 @@
       "schedule_raw": "T | 11:30 - 15:30",
       "instructor": "S Jafree",
       "capacity": "30",
-      "available": "21"
+      "available": "20"
     },
     {
       "course_code": "CPPG 651",
@@ -3421,7 +3433,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "M Ali",
       "capacity": "35",
-      "available": "17"
+      "available": "16"
     },
     {
       "course_code": "CRIM 460",
@@ -8356,6 +8368,18 @@
       "available": "0"
     },
     {
+      "course_code": "MATH 095",
+      "section": "B",
+      "unique": "MATH 095/B",
+      "course_name": "Math Remedial",
+      "credits": "0",
+      "classroom": "SBLOCKS424",
+      "schedule_raw": "M W F | 15:00 - 15:50",
+      "instructor": "R Malik",
+      "capacity": "35",
+      "available": "33"
+    },
+    {
       "course_code": "MATH 101",
       "section": "A",
       "unique": "MATH 101/A",
@@ -9049,7 +9073,7 @@
       "schedule_raw": "T R | 08:00 - 09:15",
       "instructor": "S. Zehra",
       "capacity": "35",
-      "available": "5"
+      "available": "4"
     },
     {
       "course_code": "MCOM 403",
@@ -9517,7 +9541,7 @@
       "schedule_raw": "M | 11:00 - 12:50 | T R | 11:00 - 12:15",
       "instructor": "L Kahlon",
       "capacity": "35",
-      "available": "32"
+      "available": "31"
     },
     {
       "course_code": "PHYS 341",
@@ -9541,7 +9565,7 @@
       "schedule_raw": "T R | 15:30 - 16:45",
       "instructor": "Dr  H Shah",
       "capacity": "35",
-      "available": "35"
+      "available": "34"
     },
     {
       "course_code": "PHYS 462",
@@ -9853,7 +9877,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "M Mirza",
       "capacity": "35",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "PLSC 212",
@@ -9877,7 +9901,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "K Khan",
       "capacity": "35",
-      "available": "17"
+      "available": "16"
     },
     {
       "course_code": "PLSC 301",
@@ -10237,7 +10261,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "N Asif",
       "capacity": "35",
-      "available": "10"
+      "available": "9"
     },
     {
       "course_code": "PSYC 150",
@@ -10681,7 +10705,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "S Shahed",
       "capacity": "35",
-      "available": "21"
+      "available": "22"
     },
     {
       "course_code": "PSYC 375",
@@ -11353,7 +11377,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "S Athar",
       "capacity": "25",
-      "available": "21"
+      "available": "20"
     },
     {
       "course_code": "SPAN 101",

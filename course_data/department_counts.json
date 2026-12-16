@@ -1,5 +1,5 @@
 {
-  "total_courses": 1010,
+  "total_courses": 1012,
   "departments": {
     "ACCT": 0,
     "ART": 0,
@@ -16,7 +16,7 @@
     "CELT": 0,
     "CPPG": 16,
     "CB": 0,
-    "CHEM": 32,
+    "CHEM": 33,
     "CHIN": 3,
     "CRST": 21,
     "CIVC": 0,
@@ -53,7 +53,7 @@
     "KORN": 4,
     "LING": 12,
     "MCOM": 34,
-    "MATH": 40,
+    "MATH": 41,
     "MPGN": 4,
     "MUS": 0,
     "MUSC": 1,
