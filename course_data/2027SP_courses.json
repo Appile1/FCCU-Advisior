@@ -5269,7 +5269,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "A Khokhar",
       "capacity": "35",
-      "available": "18"
+      "available": "17"
     },
     {
       "course_code": "EDUC 240",
@@ -6274,7 +6274,7 @@
       "course_name": "Dystopian Fiction",
       "credits": "3.00",
       "classroom": "EBLOCKE206",
-      "schedule_raw": "T | 16:00 - 19:00",
+      "schedule_raw": "R | 16:00 - 19:00",
       "instructor": "Quratulaen",
       "capacity": "35",
       "available": "28"
@@ -6298,7 +6298,7 @@
       "course_name": "Aesthetics & Poetry",
       "credits": "3.00",
       "classroom": "EBLOCKE206",
-      "schedule_raw": "R | 16:00 - 19:00",
+      "schedule_raw": "T | 16:00 - 19:00",
       "instructor": "S Maqbool",
       "capacity": "25",
       "available": "24"
