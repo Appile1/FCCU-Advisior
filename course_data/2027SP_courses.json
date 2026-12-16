@@ -2869,7 +2869,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "N Sabahat",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "COMP 220",
@@ -4223,7 +4223,7 @@
       "credits": "3.00",
       "classroom": "SBLOCKS410",
       "schedule_raw": "M W F | 11:00 - 11:50",
-      "instructor": "N Shahid",
+      "instructor": "S Malik",
       "capacity": "15",
       "available": "0"
     },
@@ -8137,7 +8137,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "A  Rehman",
       "capacity": "35",
-      "available": "19"
+      "available": "18"
     },
     {
       "course_code": "ISLM 305",
@@ -10453,7 +10453,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "I Batool",
       "capacity": "35",
-      "available": "7"
+      "available": "6"
     },
     {
       "course_code": "PSYC 290",

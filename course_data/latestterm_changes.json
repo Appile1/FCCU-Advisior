@@ -4886,5 +4886,13 @@
     "section": "A",
     "instructor": "N Langah",
     "timestamp": "2026-12-16T09:50:46.808012+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for DATA 104 (A): N Shahid → S Malik",
+    "course_code": "DATA 104",
+    "section": "A",
+    "instructor": "S Malik",
+    "timestamp": "2026-12-16T11:16:40.020919+00:00"
   }
 ]

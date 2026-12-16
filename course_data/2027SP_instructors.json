@@ -13160,14 +13160,6 @@
     "current_courses": [
       {
         "course_code": "DATA 104",
-        "section": "A",
-        "course_name": "Calculus 1",
-        "schedule": "M W F | 11:00 - 11:50",
-        "classroom": "SBLOCKS410",
-        "unique": "DATA 104/A"
-      },
-      {
-        "course_code": "DATA 104",
         "section": "B",
         "course_name": "Calculus 1",
         "schedule": "M W F | 12:00 - 12:50",
@@ -13422,6 +13414,25 @@
     ],
     "all_courses": [
       "ENGL 550"
+    ]
+  },
+  {
+    "name": "S Malik",
+    "departments": [
+      "DATA"
+    ],
+    "current_courses": [
+      {
+        "course_code": "DATA 104",
+        "section": "A",
+        "course_name": "Calculus 1",
+        "schedule": "M W F | 11:00 - 11:50",
+        "classroom": "SBLOCKS410",
+        "unique": "DATA 104/A"
+      }
+    ],
+    "all_courses": [
+      "DATA 104"
     ]
   }
 ]
