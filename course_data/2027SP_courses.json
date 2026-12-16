@@ -2833,7 +2833,7 @@
       "schedule_raw": "M W | 10:00 - 11:50",
       "instructor": "N Sabahat",
       "capacity": "35",
-      "available": "23"
+      "available": "24"
     },
     {
       "course_code": "COMP 213",
@@ -4273,7 +4273,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A Sarwar",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "DATA 203",
@@ -4381,7 +4381,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "N Mushtaq",
       "capacity": "35",
-      "available": "28"
+      "available": "27"
     },
     {
       "course_code": "DATA 317",
