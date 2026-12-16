@@ -2665,7 +2665,7 @@
       "schedule_raw": "T R | 09:30 - 10:45 | R | 14:00 - 16:50",
       "instructor": "N Ashraf",
       "capacity": "35",
-      "available": "19"
+      "available": "20"
     },
     {
       "course_code": "COMP 111",
@@ -11605,7 +11605,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "S Ayub",
       "capacity": "20",
-      "available": "4"
+      "available": "3"
     },
     {
       "course_code": "STAT 212",
