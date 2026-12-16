@@ -13404,5 +13404,24 @@
       "CHEM 270",
       "CHEM 473"
     ]
+  },
+  {
+    "name": "N Langah",
+    "departments": [
+      "ENGL"
+    ],
+    "current_courses": [
+      {
+        "course_code": "ENGL 550",
+        "section": "A",
+        "course_name": "Muslim Women's Voice",
+        "schedule": "R | 16:00 - 19:00",
+        "classroom": "EBLOCKE202",
+        "unique": "ENGL 550/A"
+      }
+    ],
+    "all_courses": [
+      "ENGL 550"
+    ]
   }
 ]

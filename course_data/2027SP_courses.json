@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1013,
+  "total_courses": 1014,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -6268,6 +6268,18 @@
       "available": "28"
     },
     {
+      "course_code": "ENGL 550",
+      "section": "A",
+      "unique": "ENGL 550/A",
+      "course_name": "Muslim Women's Voice",
+      "credits": "3.00",
+      "classroom": "EBLOCKE202",
+      "schedule_raw": "R | 16:00 - 19:00",
+      "instructor": "N Langah",
+      "capacity": "35",
+      "available": "35"
+    },
+    {
       "course_code": "ENGL 611",
       "section": "A",
       "unique": "ENGL 611/A",
@@ -11257,7 +11269,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "A Yasir",
       "capacity": "25",
-      "available": "6"
+      "available": "7"
     },
     {
       "course_code": "SOCL 319",
