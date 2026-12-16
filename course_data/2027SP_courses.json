@@ -841,7 +841,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50",
       "instructor": "A Ali Shah",
       "capacity": "35",
-      "available": "26"
+      "available": "25"
     },
     {
       "course_code": "BUSN 206",
@@ -6313,7 +6313,7 @@
       "schedule_raw": "T | 16:00 - 19:00",
       "instructor": "S Maqbool",
       "capacity": "25",
-      "available": "24"
+      "available": "25"
     },
     {
       "course_code": "ENGL 620",
@@ -6325,7 +6325,7 @@
       "schedule_raw": "T | 16:00 - 19:00",
       "instructor": "M Saleh",
       "capacity": "25",
-      "available": "21"
+      "available": "20"
     },
     {
       "course_code": "ENGL 699A",
