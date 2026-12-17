@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1016,
+  "total_courses": 1017,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -9586,7 +9586,7 @@
       "course_name": "*Electrodynamics",
       "credits": "4.00",
       "classroom": "SBLOCKS016B | SBLOCKS016A",
-      "schedule_raw": "M | 11:00 - 12:50 | T R | 11:00 - 12:15",
+      "schedule_raw": "M | 08:00 - 09:50 | T R | 11:00 - 12:15",
       "instructor": "L Kahlon",
       "capacity": "35",
       "available": "30"
@@ -9626,6 +9626,18 @@
       "instructor": "S Zaheer",
       "capacity": "20",
       "available": "17"
+    },
+    {
+      "course_code": "PHYS 483",
+      "section": "A",
+      "unique": "PHYS 483/A",
+      "course_name": "Materials Science",
+      "credits": "3.00",
+      "classroom": "SBLOCKS016",
+      "schedule_raw": "T R | 08:00 - 09:15",
+      "instructor": "K Javed",
+      "capacity": "35",
+      "available": "35"
     },
     {
       "course_code": "PHYS 499A",
