@@ -1926,17 +1926,9 @@
         "course_code": "CRST 498",
         "section": "A",
         "course_name": "Christian Capstone",
-        "schedule": "M W F | 09:00 - 09:50",
-        "classroom": "XBLOCKX002",
-        "unique": "CRST 498/A"
-      },
-      {
-        "course_code": "CRST 499",
-        "section": "A",
-        "course_name": "Research Project",
         "schedule": "MTWRF",
         "classroom": "XBLOCKX002",
-        "unique": "CRST 499/A"
+        "unique": "CRST 498/A"
       }
     ],
     "all_courses": [

@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1017,
+  "total_courses": 1016,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -3658,22 +3658,10 @@
       "course_name": "Christian Capstone",
       "credits": "3.00",
       "classroom": "XBLOCKX002",
-      "schedule_raw": "M W F | 09:00 - 09:50",
+      "schedule_raw": "MTWRF",
       "instructor": "D Ephraim",
       "capacity": "35",
       "available": "34"
-    },
-    {
-      "course_code": "CRST 499",
-      "section": "A",
-      "unique": "CRST 499/A",
-      "course_name": "Research Project",
-      "credits": "3.00",
-      "classroom": "XBLOCKX002",
-      "schedule_raw": "MTWRF",
-      "instructor": "D Ephraim",
-      "capacity": "24",
-      "available": "24"
     },
     {
       "course_code": "CRST 535B",
@@ -10033,7 +10021,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "29"
+      "available": "28"
     },
     {
       "course_code": "PLSC 323",
