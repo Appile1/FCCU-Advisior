@@ -4902,5 +4902,13 @@
     "section": "A",
     "instructor": "TBD",
     "timestamp": "2026-12-17T05:14:40.852647+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for ENGL 403 (A): TBD → F Zaheer",
+    "course_code": "ENGL 403",
+    "section": "A",
+    "instructor": "F Zaheer",
+    "timestamp": "2026-12-17T05:28:34.409684+00:00"
   }
 ]

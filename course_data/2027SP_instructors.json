@@ -10452,6 +10452,14 @@
         "unique": "ENGL 301/A"
       },
       {
+        "course_code": "ENGL 403",
+        "section": "A",
+        "course_name": "Cont Liter. Criticis",
+        "schedule": "T R | 09:30 - 10:45",
+        "classroom": "EBLOCKE222",
+        "unique": "ENGL 403/A"
+      },
+      {
         "course_code": "ENGL 499",
         "section": "A",
         "course_name": "Thesis",
@@ -10470,6 +10478,7 @@
     ],
     "all_courses": [
       "ENGL 301",
+      "ENGL 403",
       "ENGL 499",
       "ENGL 520"
     ]
@@ -10575,14 +10584,6 @@
         "schedule": "T R | 14:00 - 15:15",
         "classroom": "EBLOCKE222",
         "unique": "ENGL 400/A"
-      },
-      {
-        "course_code": "ENGL 403",
-        "section": "A",
-        "course_name": "Cont Liter. Criticis",
-        "schedule": "T R | 09:30 - 10:45",
-        "classroom": "EBLOCKE222",
-        "unique": "ENGL 403/A"
       },
       {
         "course_code": "ENGL 615",

@@ -2665,7 +2665,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "M Wei",
       "capacity": "20",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "COMP 102",
@@ -6191,7 +6191,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE222",
       "schedule_raw": "T R | 09:30 - 10:45",
-      "instructor": "TBD",
+      "instructor": "F Zaheer",
       "capacity": "35",
       "available": "29"
     },
