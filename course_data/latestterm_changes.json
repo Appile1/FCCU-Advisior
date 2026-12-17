@@ -4934,5 +4934,13 @@
     "section": "A",
     "instructor": "K Javed",
     "timestamp": "2026-12-17T06:34:38.762071+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CRST 498 (A): TBD → D Ephraim",
+    "course_code": "CRST 498",
+    "section": "A",
+    "instructor": "D Ephraim",
+    "timestamp": "2026-12-17T10:40:49.108543+00:00"
   }
 ]

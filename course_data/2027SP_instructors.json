@@ -1923,6 +1923,14 @@
         "unique": "CRST 471E/A"
       },
       {
+        "course_code": "CRST 498",
+        "section": "A",
+        "course_name": "Christian Capstone",
+        "schedule": "M W F | 09:00 - 09:50",
+        "classroom": "XBLOCKX002",
+        "unique": "CRST 498/A"
+      },
+      {
         "course_code": "CRST 499",
         "section": "A",
         "course_name": "Research Project",
@@ -1935,6 +1943,7 @@
       "CRST 152",
       "CRST 381",
       "CRST 471E",
+      "CRST 498",
       "CRST 499"
     ]
   },
@@ -1979,14 +1988,6 @@
         "schedule": "F | 12:00 - 12:50",
         "classroom": "EBLOCKE243",
         "unique": "CRST 213/A"
-      },
-      {
-        "course_code": "CRST 498",
-        "section": "A",
-        "course_name": "Christian Capstone",
-        "schedule": "M W F | 09:00 - 09:50",
-        "classroom": "TBDTBD",
-        "unique": "CRST 498/A"
       }
     ],
     "all_courses": [
