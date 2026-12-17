@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1015,
+  "total_courses": 1016,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -6352,6 +6352,18 @@
       "available": "21"
     },
     {
+      "course_code": "ENGL 802",
+      "section": "A",
+      "unique": "ENGL 802/A",
+      "course_name": "Violence andTrauma in Contemporary",
+      "credits": "3.00",
+      "classroom": "TBDTBD",
+      "schedule_raw": "MTWRF",
+      "instructor": "N Langah",
+      "capacity": "25",
+      "available": "25"
+    },
+    {
       "course_code": "ENVR 101",
       "section": "A",
       "unique": "ENVR 101/A",
@@ -6901,7 +6913,7 @@
       "schedule_raw": "W | 16:00 - 19:00",
       "instructor": "I John",
       "capacity": "25",
-      "available": "17"
+      "available": "16"
     },
     {
       "course_code": "FSQM 603",
@@ -6913,7 +6925,7 @@
       "schedule_raw": "R | 16:00 - 19:00",
       "instructor": "I Ul Haq",
       "capacity": "25",
-      "available": "17"
+      "available": "16"
     },
     {
       "course_code": "FSQM 606",
@@ -6925,7 +6937,7 @@
       "schedule_raw": "M | 16:00 - 19:00",
       "instructor": "I Ul Haq",
       "capacity": "25",
-      "available": "17"
+      "available": "16"
     },
     {
       "course_code": "FSQM 607",
@@ -6937,7 +6949,7 @@
       "schedule_raw": "T | 16:00 - 19:00",
       "instructor": "K Muaz",
       "capacity": "25",
-      "available": "17"
+      "available": "16"
     },
     {
       "course_code": "FSQM 699A",

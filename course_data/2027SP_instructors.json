@@ -13420,10 +13420,19 @@
         "schedule": "R | 16:00 - 19:00",
         "classroom": "EBLOCKE202",
         "unique": "ENGL 550/A"
+      },
+      {
+        "course_code": "ENGL 802",
+        "section": "A",
+        "course_name": "Violence andTrauma in Contemporary",
+        "schedule": "MTWRF",
+        "classroom": "TBDTBD",
+        "unique": "ENGL 802/A"
       }
     ],
     "all_courses": [
-      "ENGL 550"
+      "ENGL 550",
+      "ENGL 802"
     ]
   },
   {
