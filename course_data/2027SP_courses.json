@@ -805,7 +805,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "A Rashid",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "BUSN 206",
@@ -8413,7 +8413,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "R Malik",
       "capacity": "35",
-      "available": "16"
+      "available": "17"
     },
     {
       "course_code": "MATH 101",
