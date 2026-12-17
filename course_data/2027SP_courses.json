@@ -8461,7 +8461,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "N Shahid",
       "capacity": "30",
-      "available": "5"
+      "available": "6"
     },
     {
       "course_code": "MATH 102",
@@ -9517,7 +9517,7 @@
       "schedule_raw": "T R | 11:00 - 12:15 | W | 11:00 - 12:50",
       "instructor": "H Latif",
       "capacity": "35",
-      "available": "14"
+      "available": "13"
     },
     {
       "course_code": "PHYS 104",
