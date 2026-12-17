@@ -2557,7 +2557,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "S Azeem",
       "capacity": "25",
-      "available": "20"
+      "available": "18"
     },
     {
       "course_code": "CHEM 699A",
@@ -2581,7 +2581,7 @@
       "schedule_raw": "MTWRF",
       "instructor": "S Azeem",
       "capacity": "35",
-      "available": "32"
+      "available": "30"
     },
     {
       "course_code": "CHEM 799A",
@@ -5161,7 +5161,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "J Hassan",
       "capacity": "35",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "EDUC 110",
