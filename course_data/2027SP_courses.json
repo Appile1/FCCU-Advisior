@@ -1345,7 +1345,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Hamid",
       "capacity": "35",
-      "available": "28"
+      "available": "27"
     },
     {
       "course_code": "BUSN 305",
@@ -1357,7 +1357,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "S Hamid",
       "capacity": "35",
-      "available": "9"
+      "available": "10"
     },
     {
       "course_code": "BUSN 305",
@@ -5701,7 +5701,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "A  Khalid",
       "capacity": "25",
-      "available": "1"
+      "available": "0"
     },
     {
       "course_code": "ENGL 108",
@@ -11617,7 +11617,7 @@
       "schedule_raw": "T R | 09:30 - 10:45",
       "instructor": "S Bashir",
       "capacity": "15",
-      "available": "3"
+      "available": "2"
     },
     {
       "course_code": "STAT 206",
@@ -12085,7 +12085,7 @@
       "schedule_raw": "M | 16:00 - 19:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "13"
+      "available": "12"
     },
     {
       "course_code": "URDU 502",
@@ -12097,7 +12097,7 @@
       "schedule_raw": "T | 16:00 - 19:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "13"
+      "available": "12"
     },
     {
       "course_code": "URDU 504",
@@ -12109,7 +12109,7 @@
       "schedule_raw": "W | 16:00 - 19:00",
       "instructor": "A Samuel",
       "capacity": "25",
-      "available": "13"
+      "available": "12"
     },
     {
       "course_code": "URDU 505",
@@ -12169,7 +12169,7 @@
       "schedule_raw": "R | 17:00 - 20:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "14"
+      "available": "13"
     },
     {
       "course_code": "URDU 517",
