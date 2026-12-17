@@ -337,7 +337,7 @@
       "schedule_raw": "M W F | 10:00 - 10:50 | F | 14:00 - 15:50",
       "instructor": "M Yousaf",
       "capacity": "35",
-      "available": "6"
+      "available": "5"
     },
     {
       "course_code": "BIOT 314",
@@ -409,7 +409,7 @@
       "schedule_raw": "M W | 14:00 - 15:15",
       "instructor": "S Hanook",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "BIOT 511",
@@ -421,7 +421,7 @@
       "schedule_raw": "W | 09:00 - 11:00",
       "instructor": "Team",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "BIOT 605",
@@ -433,7 +433,7 @@
       "schedule_raw": "F | 11:00 - 11:50",
       "instructor": "B Usman",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "BIOT 609",
@@ -445,7 +445,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "A  Arshad",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "BIOT 611",
@@ -457,7 +457,7 @@
       "schedule_raw": "W F | 12:00 - 01:15",
       "instructor": "R Hassan",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "BIOT 710",
@@ -1345,7 +1345,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Hamid",
       "capacity": "35",
-      "available": "29"
+      "available": "28"
     },
     {
       "course_code": "BUSN 305",
@@ -1405,7 +1405,7 @@
       "schedule_raw": "M W F | 12:00 - 12:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "22"
+      "available": "21"
     },
     {
       "course_code": "BUSN 353",
@@ -1585,7 +1585,7 @@
       "schedule_raw": "M W F | 11:00 - 11:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "5"
+      "available": "4"
     },
     {
       "course_code": "BUSN 370",
@@ -7225,7 +7225,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "K Shafiqu",
       "capacity": "35",
-      "available": "14"
+      "available": "15"
     },
     {
       "course_code": "GEOG 101",
