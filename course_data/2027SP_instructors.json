@@ -6507,6 +6507,14 @@
         "unique": "PHYS 100/A"
       },
       {
+        "course_code": "PHYS 100",
+        "section": "B",
+        "course_name": "*Intro. to Physics",
+        "schedule": "T R | 11:00 - 11:50 | F | 14:00 - 16:00",
+        "classroom": "SBLOCKS039 | SBLOCKS027A",
+        "unique": "PHYS 100/B"
+      },
+      {
         "course_code": "PHYS 234",
         "section": "A",
         "course_name": "Heat & Thermodynamic",
@@ -6656,14 +6664,6 @@
       "PHYS"
     ],
     "current_courses": [
-      {
-        "course_code": "PHYS 100",
-        "section": "B",
-        "course_name": "*Intro. to Physics",
-        "schedule": "T R | 11:00 - 11:50 | F | 14:00 - 16:00",
-        "classroom": "SBLOCKS039 | SBLOCKS027A",
-        "unique": "PHYS 100/B"
-      },
       {
         "course_code": "PHYS 699A",
         "section": "A",
