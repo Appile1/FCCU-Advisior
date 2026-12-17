@@ -409,7 +409,7 @@
       "schedule_raw": "M W | 14:00 - 15:15",
       "instructor": "S Hanook",
       "capacity": "25",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "BIOT 511",
@@ -421,7 +421,7 @@
       "schedule_raw": "W | 09:00 - 11:00",
       "instructor": "Team",
       "capacity": "25",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "BIOT 605",
@@ -433,7 +433,7 @@
       "schedule_raw": "F | 11:00 - 11:50",
       "instructor": "B Usman",
       "capacity": "25",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "BIOT 609",
@@ -445,7 +445,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "A  Arshad",
       "capacity": "25",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "BIOT 611",
@@ -457,7 +457,7 @@
       "schedule_raw": "W F | 12:00 - 01:15",
       "instructor": "R Hassan",
       "capacity": "25",
-      "available": "25"
+      "available": "24"
     },
     {
       "course_code": "BIOT 710",
