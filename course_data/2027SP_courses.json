@@ -2929,7 +2929,7 @@
       "schedule_raw": "M W | 11:00 - 12:50",
       "instructor": "I Iqbal",
       "capacity": "25",
-      "available": "21"
+      "available": "20"
     },
     {
       "course_code": "COMP 301",
@@ -5245,7 +5245,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "2"
+      "available": "1"
     },
     {
       "course_code": "EDUC 120",
