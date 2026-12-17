@@ -11475,6 +11475,14 @@
         "unique": "BUSN 469/A"
       },
       {
+        "course_code": "BUSN 480",
+        "section": "A",
+        "course_name": "Marketing Research",
+        "schedule": "M W F | 16:00 - 16:50",
+        "classroom": "EBLOCKE222",
+        "unique": "BUSN 480/A"
+      },
+      {
         "course_code": "BUSN 484",
         "section": "D",
         "course_name": "Brand Management",
@@ -11624,6 +11632,7 @@
       "BUSN 370",
       "BUSN 401",
       "BUSN 469",
+      "BUSN 480",
       "BUSN 484",
       "BUSN 490",
       "BUSN 498",
