@@ -10710,12 +10710,21 @@
         "schedule": "W | 16:00 - 19:00",
         "classroom": "EBLOCKE206",
         "unique": "ENGL 516/A"
+      },
+      {
+        "course_code": "ENGL 805",
+        "section": "A",
+        "course_name": "Literature & Human Rights",
+        "schedule": "W | 10:00 - 13:00",
+        "classroom": "EBLOCKE206",
+        "unique": "ENGL 805/A"
       }
     ],
     "all_courses": [
       "ENGL 328",
       "ENGL 407",
-      "ENGL 516"
+      "ENGL 516",
+      "ENGL 805"
     ]
   },
   {
@@ -10747,12 +10756,21 @@
         "schedule": "W | 16:00 - 19:00",
         "classroom": "EBLOCKE202",
         "unique": "ENGL 513/A"
+      },
+      {
+        "course_code": "ENGL 801",
+        "section": "A",
+        "course_name": "Application of Modern and Contempor",
+        "schedule": "M | 10:00 - 13:00",
+        "classroom": "EBLOCKE206",
+        "unique": "ENGL 801/A"
       }
     ],
     "all_courses": [
       "ENGL 108",
       "ENGL 331",
-      "ENGL 513"
+      "ENGL 513",
+      "ENGL 801"
     ]
   },
   {

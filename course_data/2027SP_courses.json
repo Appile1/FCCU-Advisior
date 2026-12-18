@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1015,
+  "total_courses": 1017,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -5533,7 +5533,7 @@
       "schedule_raw": "M W F | 08:00 - 08:50",
       "instructor": "A Fareed",
       "capacity": "25",
-      "available": "1"
+      "available": "2"
     },
     {
       "course_code": "ENGL 108",
@@ -5905,7 +5905,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "TBD",
       "capacity": "25",
-      "available": "5"
+      "available": "4"
     },
     {
       "course_code": "ENGL 108",
@@ -6328,6 +6328,18 @@
       "available": "20"
     },
     {
+      "course_code": "ENGL 801",
+      "section": "A",
+      "unique": "ENGL 801/A",
+      "course_name": "Application of Modern and Contempor",
+      "credits": "3.00",
+      "classroom": "EBLOCKE206",
+      "schedule_raw": "M | 10:00 - 13:00",
+      "instructor": "S Mir",
+      "capacity": "30",
+      "available": "30"
+    },
+    {
       "course_code": "ENGL 802",
       "section": "A",
       "unique": "ENGL 802/A",
@@ -6336,6 +6348,18 @@
       "classroom": "TBDTBD",
       "schedule_raw": "MTWRF",
       "instructor": "N Langah",
+      "capacity": "30",
+      "available": "30"
+    },
+    {
+      "course_code": "ENGL 805",
+      "section": "A",
+      "unique": "ENGL 805/A",
+      "course_name": "Literature & Human Rights",
+      "credits": "3.00",
+      "classroom": "EBLOCKE206",
+      "schedule_raw": "W | 10:00 - 13:00",
+      "instructor": "F Syeda",
       "capacity": "30",
       "available": "30"
     },
