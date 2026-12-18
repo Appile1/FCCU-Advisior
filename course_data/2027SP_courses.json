@@ -2257,7 +2257,7 @@
       "schedule_raw": "M | 11:00 - 12:50 | T R | 09:30 - 10:20",
       "instructor": "M Rashida",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "CHEM 100",
@@ -7513,7 +7513,7 @@
       "schedule_raw": "T R | 14:00 - 15:15",
       "instructor": "M Shafqat",
       "capacity": "35",
-      "available": "14"
+      "available": "13"
     },
     {
       "course_code": "HIST 301",
@@ -8461,7 +8461,7 @@
       "schedule_raw": "M W F | 09:00 - 09:50",
       "instructor": "F Ibraheem",
       "capacity": "30",
-      "available": "14"
+      "available": "15"
     },
     {
       "course_code": "MATH 103",
@@ -8473,7 +8473,7 @@
       "schedule_raw": "M W F | 15:00 - 15:50",
       "instructor": "A  Nadeem",
       "capacity": "20",
-      "available": "5"
+      "available": "6"
     },
     {
       "course_code": "MATH 105",
