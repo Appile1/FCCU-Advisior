@@ -6240,8 +6240,8 @@
       "classroom": "EBLOCKE202",
       "schedule_raw": "W | 16:00 - 19:00",
       "instructor": "S Mir",
-      "capacity": "25",
-      "available": "23"
+      "capacity": "30",
+      "available": "28"
     },
     {
       "course_code": "ENGL 516",
@@ -6252,8 +6252,8 @@
       "classroom": "EBLOCKE206",
       "schedule_raw": "W | 16:00 - 19:00",
       "instructor": "F Syeda",
-      "capacity": "25",
-      "available": "15"
+      "capacity": "30",
+      "available": "20"
     },
     {
       "course_code": "ENGL 520",
@@ -6264,8 +6264,8 @@
       "classroom": "EBLOCKE206",
       "schedule_raw": "M | 16:00 - 19:00",
       "instructor": "F Zaheer",
-      "capacity": "25",
-      "available": "13"
+      "capacity": "30",
+      "available": "18"
     },
     {
       "course_code": "ENGL 550",
@@ -6276,8 +6276,8 @@
       "classroom": "EBLOCKE202",
       "schedule_raw": "R | 16:00 - 19:00",
       "instructor": "N Langah",
-      "capacity": "25",
-      "available": "25"
+      "capacity": "30",
+      "available": "30"
     },
     {
       "course_code": "ENGL 611",
@@ -6288,8 +6288,8 @@
       "classroom": "EBLOCKE206",
       "schedule_raw": "R | 16:00 - 19:00",
       "instructor": "Quratulaen",
-      "capacity": "25",
-      "available": "15"
+      "capacity": "30",
+      "available": "20"
     },
     {
       "course_code": "ENGL 618",
@@ -6300,8 +6300,8 @@
       "classroom": "EBLOCKE206",
       "schedule_raw": "T | 16:00 - 19:00",
       "instructor": "S Maqbool",
-      "capacity": "25",
-      "available": "25"
+      "capacity": "30",
+      "available": "30"
     },
     {
       "course_code": "ENGL 620",
@@ -6312,8 +6312,8 @@
       "classroom": "EBLOCKE202",
       "schedule_raw": "T | 16:00 - 19:00",
       "instructor": "M Saleh",
-      "capacity": "25",
-      "available": "16"
+      "capacity": "30",
+      "available": "21"
     },
     {
       "course_code": "ENGL 699A",
@@ -6324,8 +6324,8 @@
       "classroom": "TBDTBD",
       "schedule_raw": "MTWRF",
       "instructor": "Quratulaen",
-      "capacity": "25",
-      "available": "15"
+      "capacity": "30",
+      "available": "20"
     },
     {
       "course_code": "ENGL 802",
@@ -6336,8 +6336,8 @@
       "classroom": "TBDTBD",
       "schedule_raw": "MTWRF",
       "instructor": "N Langah",
-      "capacity": "25",
-      "available": "25"
+      "capacity": "30",
+      "available": "30"
     },
     {
       "course_code": "ENVR 101",
@@ -9889,7 +9889,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Awan",
       "capacity": "35",
-      "available": "14"
+      "available": "13"
     },
     {
       "course_code": "PLSC 203",
