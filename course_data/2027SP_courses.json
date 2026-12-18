@@ -1,7 +1,7 @@
 {
   "term_code": "2027SP",
   "term_name": "2027 Spring",
-  "total_courses": 1016,
+  "total_courses": 1015,
   "courses": [
     {
       "course_code": "ARTS 101",
@@ -3239,7 +3239,7 @@
       "credits": "3.00",
       "classroom": "EBLOCKE121",
       "schedule_raw": "M W F | 16:00 - 16:50",
-      "instructor": "A Khoso",
+      "instructor": "W Azim",
       "capacity": "35",
       "available": "24"
     },
@@ -3275,7 +3275,7 @@
       "credits": "3.00",
       "classroom": "SBLOCKS213",
       "schedule_raw": "M W F | 12:00 - 12:50",
-      "instructor": "W Azim",
+      "instructor": "A Khoso",
       "capacity": "35",
       "available": "35"
     },
@@ -6290,18 +6290,6 @@
       "instructor": "Quratulaen",
       "capacity": "35",
       "available": "25"
-    },
-    {
-      "course_code": "ENGL 615",
-      "section": "A",
-      "unique": "ENGL 615/A",
-      "course_name": "British Women Writer",
-      "credits": "3.00",
-      "classroom": "EBLOCKE222",
-      "schedule_raw": "T | 16:00 - 19:00",
-      "instructor": "TBD",
-      "capacity": "35",
-      "available": "35"
     },
     {
       "course_code": "ENGL 618",

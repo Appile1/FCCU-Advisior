@@ -4942,5 +4942,21 @@
     "section": "A",
     "instructor": "D Ephraim",
     "timestamp": "2026-12-17T10:40:49.108543+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CPPG 111 (A): A Khoso → W Azim",
+    "course_code": "CPPG 111",
+    "section": "A",
+    "instructor": "W Azim",
+    "timestamp": "2026-12-18T05:36:57.770792+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for CPPG 211 (A): W Azim → A Khoso",
+    "course_code": "CPPG 211",
+    "section": "A",
+    "instructor": "A Khoso",
+    "timestamp": "2026-12-18T05:36:57.770810+00:00"
   }
 ]

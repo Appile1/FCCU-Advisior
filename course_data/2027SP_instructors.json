@@ -1732,12 +1732,12 @@
     ],
     "current_courses": [
       {
-        "course_code": "CPPG 111",
+        "course_code": "CPPG 211",
         "section": "A",
-        "course_name": "Intro. to Public Adm",
-        "schedule": "M W F | 16:00 - 16:50",
-        "classroom": "EBLOCKE121",
-        "unique": "CPPG 111/A"
+        "course_name": "Public Administration in Pakistan",
+        "schedule": "M W F | 12:00 - 12:50",
+        "classroom": "SBLOCKS213",
+        "unique": "CPPG 211/A"
       },
       {
         "course_code": "CPPG 604",
@@ -1758,6 +1758,7 @@
     ],
     "all_courses": [
       "CPPG 111",
+      "CPPG 211",
       "CPPG 604",
       "CPPG 701",
       "CPPG 725"
@@ -1770,12 +1771,12 @@
     ],
     "current_courses": [
       {
-        "course_code": "CPPG 211",
+        "course_code": "CPPG 111",
         "section": "A",
-        "course_name": "Public Administration in Pakistan",
-        "schedule": "M W F | 12:00 - 12:50",
-        "classroom": "SBLOCKS213",
-        "unique": "CPPG 211/A"
+        "course_name": "Intro. to Public Adm",
+        "schedule": "M W F | 16:00 - 16:50",
+        "classroom": "EBLOCKE121",
+        "unique": "CPPG 111/A"
       },
       {
         "course_code": "CPPG 619",
@@ -1787,6 +1788,7 @@
       }
     ],
     "all_courses": [
+      "CPPG 111",
       "CPPG 211",
       "CPPG 606",
       "CPPG 619",
@@ -10585,14 +10587,6 @@
         "schedule": "T R | 14:00 - 15:15",
         "classroom": "EBLOCKE222",
         "unique": "ENGL 400/A"
-      },
-      {
-        "course_code": "ENGL 615",
-        "section": "A",
-        "course_name": "British Women Writer",
-        "schedule": "T | 16:00 - 19:00",
-        "classroom": "EBLOCKE222",
-        "unique": "ENGL 615/A"
       }
     ],
     "all_courses": [
