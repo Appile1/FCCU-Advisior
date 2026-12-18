@@ -5413,7 +5413,7 @@
       "schedule_raw": "F | 16:00 - 19:00",
       "instructor": "M. Thomas",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "EDUC 545",
@@ -5425,7 +5425,7 @@
       "schedule_raw": "T | 16:00 - 19:00",
       "instructor": "A Khokhar",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "EDUC 640",
@@ -5437,7 +5437,7 @@
       "schedule_raw": "M | 16:00 - 19:00",
       "instructor": "S Burhan",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "EDUC 645",
@@ -5449,7 +5449,7 @@
       "schedule_raw": "W | 16:00 - 19:00",
       "instructor": "M Raza",
       "capacity": "25",
-      "available": "23"
+      "available": "22"
     },
     {
       "course_code": "ENGL 106",
@@ -11233,7 +11233,7 @@
       "schedule_raw": "M W F | 14:00 - 14:50",
       "instructor": "S Shahid",
       "capacity": "35",
-      "available": "1"
+      "available": "2"
     },
     {
       "course_code": "SOCL 201",
@@ -11305,7 +11305,7 @@
       "schedule_raw": "T R | 12:30 - 13:45",
       "instructor": "T Ashraf",
       "capacity": "35",
-      "available": "18"
+      "available": "19"
     },
     {
       "course_code": "SOCL 350",
