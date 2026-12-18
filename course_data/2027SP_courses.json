@@ -937,7 +937,7 @@
       "schedule_raw": "M W | 12:00 - 12:50",
       "instructor": "TBD",
       "capacity": "35",
-      "available": "3"
+      "available": "2"
     },
     {
       "course_code": "BUSN 220",
@@ -7777,7 +7777,7 @@
       "schedule_raw": "T | 14:00 - 14:50",
       "instructor": "H Ahmad",
       "capacity": "35",
-      "available": "15"
+      "available": "14"
     },
     {
       "course_code": "ISLM 100B",
@@ -12073,7 +12073,7 @@
       "schedule_raw": "M | 16:00 - 19:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "12"
+      "available": "11"
     },
     {
       "course_code": "URDU 502",
@@ -12085,7 +12085,7 @@
       "schedule_raw": "T | 16:00 - 19:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "12"
+      "available": "11"
     },
     {
       "course_code": "URDU 504",
@@ -12097,7 +12097,7 @@
       "schedule_raw": "W | 16:00 - 19:00",
       "instructor": "A Samuel",
       "capacity": "25",
-      "available": "12"
+      "available": "11"
     },
     {
       "course_code": "URDU 505",
@@ -12157,7 +12157,7 @@
       "schedule_raw": "R | 17:00 - 20:00",
       "instructor": "N Jamal",
       "capacity": "25",
-      "available": "13"
+      "available": "12"
     },
     {
       "course_code": "URDU 517",
