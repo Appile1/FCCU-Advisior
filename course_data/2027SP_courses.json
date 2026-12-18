@@ -2493,7 +2493,7 @@
       "unique": "CHEM 524/A",
       "course_name": "IN ELEC SPECTROSCOPY",
       "credits": "3.00",
-      "classroom": "SBLOCKS210",
+      "classroom": "SBLOCKS412",
       "schedule_raw": "T R | 17:00 - 18:15",
       "instructor": "M Iqbal",
       "capacity": "35",
@@ -2541,7 +2541,7 @@
       "unique": "CHEM 563/A",
       "course_name": "Mathematics for Chem",
       "credits": "3.00",
-      "classroom": "SBLOCKS126",
+      "classroom": "SBLOCKS412",
       "schedule_raw": "M W | 17:00 - 18:15",
       "instructor": "M Qamar",
       "capacity": "35",
@@ -3589,7 +3589,7 @@
       "schedule_raw": "M W | 15:30 - 16:45",
       "instructor": "W Davey",
       "capacity": "35",
-      "available": "35"
+      "available": "34"
     },
     {
       "course_code": "CRST 381",
