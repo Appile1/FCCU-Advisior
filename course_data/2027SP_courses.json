@@ -3961,7 +3961,7 @@
       "schedule_raw": "M W | 12:00 - 12:50 | F | 12:00 - 12:50",
       "instructor": "Q Quraishi",
       "capacity": "35",
-      "available": "25"
+      "available": "23"
     },
     {
       "course_code": "CSCS 363",
@@ -3973,7 +3973,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "M Butt",
       "capacity": "35",
-      "available": "0"
+      "available": "1"
     },
     {
       "course_code": "CSCS 366",
@@ -6264,8 +6264,8 @@
       "classroom": "EBLOCKE206",
       "schedule_raw": "M | 16:00 - 19:00",
       "instructor": "F Zaheer",
-      "capacity": "35",
-      "available": "23"
+      "capacity": "25",
+      "available": "13"
     },
     {
       "course_code": "ENGL 550",
@@ -6276,8 +6276,8 @@
       "classroom": "EBLOCKE202",
       "schedule_raw": "R | 16:00 - 19:00",
       "instructor": "N Langah",
-      "capacity": "35",
-      "available": "35"
+      "capacity": "25",
+      "available": "25"
     },
     {
       "course_code": "ENGL 611",
@@ -6288,8 +6288,8 @@
       "classroom": "EBLOCKE206",
       "schedule_raw": "R | 16:00 - 19:00",
       "instructor": "Quratulaen",
-      "capacity": "35",
-      "available": "25"
+      "capacity": "25",
+      "available": "15"
     },
     {
       "course_code": "ENGL 618",
@@ -6324,8 +6324,8 @@
       "classroom": "TBDTBD",
       "schedule_raw": "MTWRF",
       "instructor": "Quratulaen",
-      "capacity": "30",
-      "available": "20"
+      "capacity": "25",
+      "available": "15"
     },
     {
       "course_code": "ENGL 802",
@@ -9889,7 +9889,7 @@
       "schedule_raw": "T R | 11:00 - 12:15",
       "instructor": "S Awan",
       "capacity": "35",
-      "available": "15"
+      "available": "14"
     },
     {
       "course_code": "PLSC 203",
