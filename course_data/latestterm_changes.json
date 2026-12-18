@@ -4958,5 +4958,21 @@
     "section": "A",
     "instructor": "A Khoso",
     "timestamp": "2026-12-18T05:36:57.770810+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for ARTS 111 (A): TBD → S Naeem",
+    "course_code": "ARTS 111",
+    "section": "A",
+    "instructor": "S Naeem",
+    "timestamp": "2026-12-18T06:48:44.131569+00:00"
+  },
+  {
+    "type": "INSTRUCTOR_CHANGED",
+    "message": "Instructor changed for MUSC 101 (A): M Shaggan → TBD",
+    "course_code": "MUSC 101",
+    "section": "A",
+    "instructor": "TBD",
+    "timestamp": "2026-12-18T06:48:44.131788+00:00"
   }
 ]

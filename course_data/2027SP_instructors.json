@@ -51,6 +51,14 @@
         "unique": "ARTS 102/A"
       },
       {
+        "course_code": "ARTS 111",
+        "section": "A",
+        "course_name": "Fundam. of Drawing I",
+        "schedule": "T R | 15:30 - 16:45",
+        "classroom": "JTCCJTCC",
+        "unique": "ARTS 111/A"
+      },
+      {
         "course_code": "ARTS 121",
         "section": "A",
         "course_name": "Draawing II",
@@ -69,6 +77,7 @@
     ],
     "all_courses": [
       "ARTS 102",
+      "ARTS 111",
       "ARTS 121",
       "ARTS 201"
     ]
@@ -6390,16 +6399,7 @@
     "departments": [
       "MUSC"
     ],
-    "current_courses": [
-      {
-        "course_code": "MUSC 101",
-        "section": "A",
-        "course_name": "Musc Pract I - Vocal",
-        "schedule": "T R | 14:00 - 15:15",
-        "classroom": "EBLOCKE137",
-        "unique": "MUSC 101/A"
-      }
-    ],
+    "current_courses": [],
     "all_courses": [
       "MUSC 101",
       "MUSC 250"
@@ -13104,14 +13104,6 @@
         "schedule": "T R | 15:30 - 16:45",
         "classroom": "SBLOCKS008",
         "unique": "ARTS 103/A"
-      },
-      {
-        "course_code": "ARTS 111",
-        "section": "A",
-        "course_name": "Fundam. of Drawing I",
-        "schedule": "T R | 15:30 - 16:45",
-        "classroom": "JTCCJTCC",
-        "unique": "ARTS 111/A"
       }
     ],
     "all_courses": [
@@ -13447,6 +13439,25 @@
     ],
     "all_courses": [
       "DATA 104"
+    ]
+  },
+  {
+    "name": "TBD",
+    "departments": [
+      "MUSC"
+    ],
+    "current_courses": [
+      {
+        "course_code": "MUSC 101",
+        "section": "A",
+        "course_name": "Musc Pract I - Vocal",
+        "schedule": "T R | 14:00 - 15:15",
+        "classroom": "EBLOCKE137",
+        "unique": "MUSC 101/A"
+      }
+    ],
+    "all_courses": [
+      "MUSC 101"
     ]
   }
 ]
